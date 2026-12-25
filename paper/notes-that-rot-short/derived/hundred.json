@@ -1,0 +1,181 @@
+{
+ "became": "A year later",
+ "n_label": "statements",
+ "keep": [
+  "still"
+ ],
+ "states": {
+  "true": {
+   "label": "still there and true",
+   "style": "calm"
+  },
+  "out": {
+   "label": "taken out or reworded before it was stale",
+   "style": "open"
+  },
+  "once": {
+   "label": "corrected in that commit",
+   "style": "mended"
+  },
+  "while": {
+   "label": "stale for a while",
+   "style": "late"
+  },
+  "still": {
+   "label": "still stale",
+   "style": "alert"
+  }
+ },
+ "key": [
+  {
+   "states": [
+    "true",
+    "out"
+   ]
+  },
+  {
+   "lead": "A later commit made it false:",
+   "states": [
+    "once",
+    "while",
+    "still"
+   ]
+  }
+ ],
+ "count": {
+  "state": "still",
+  "label": "still stale"
+ },
+ "followed": [
+  "{n} statements in {all} repositories",
+  "{followed} in {groups} of them followed for a full year"
+ ],
+ "brief": "{n} in {all} repositories, {followed} in {groups} for a full year",
+ "rows": [
+  {
+   "label": "Versions",
+   "like": "Use Node 20",
+   "n": 4159,
+   "all": 1315,
+   "followed": 250,
+   "groups": 166,
+   "shares": {
+    "true": {
+     "v": 35.196,
+     "lo": 31.076,
+     "hi": 39.353,
+     "dp": 1
+    },
+    "out": {
+     "v": 28.716,
+     "lo": 25.459,
+     "hi": 32.29,
+     "dp": 1
+    },
+    "once": {
+     "v": 16.109,
+     "lo": 13.612,
+     "hi": 18.891,
+     "dp": 1
+    },
+    "while": {
+     "v": 11.03,
+     "lo": 9.208,
+     "hi": 12.899,
+     "dp": 1
+    },
+    "still": {
+     "v": 8.949,
+     "lo": 6.979,
+     "hi": 11.155,
+     "dp": 1
+    }
+   }
+  },
+  {
+   "label": "File paths",
+   "like": "Tests live in tests/unit",
+   "n": 199113,
+   "all": 3529,
+   "followed": 14121,
+   "groups": 881,
+   "shares": {
+    "true": {
+     "v": 53.604,
+     "lo": 50.555,
+     "hi": 56.631,
+     "dp": 1
+    },
+    "out": {
+     "v": 36.321,
+     "lo": 33.789,
+     "hi": 39.047,
+     "dp": 1
+    },
+    "once": {
+     "v": 6.765,
+     "lo": 5.984,
+     "hi": 7.654,
+     "dp": 1
+    },
+    "while": {
+     "v": 2.311,
+     "lo": 1.923,
+     "hi": 2.78,
+     "dp": 1
+    },
+    "still": {
+     "v": 0.999,
+     "lo": 0.803,
+     "hi": 1.205,
+     "dp": 2
+    }
+   }
+  },
+  {
+   "label": "Commands",
+   "like": "Run make test",
+   "n": 30950,
+   "all": 2613,
+   "followed": 4161,
+   "groups": 611,
+   "shares": {
+    "true": {
+     "v": 66.21933781,
+     "lo": 63.512,
+     "hi": 69.079,
+     "dp": 1
+    },
+    "out": {
+     "v": 26.32473675,
+     "lo": 23.857,
+     "hi": 28.812,
+     "dp": 1
+    },
+    "once": {
+     "v": 5.260947391,
+     "lo": 4.343,
+     "hi": 6.308,
+     "dp": 1
+    },
+    "while": {
+     "v": 1.47398526,
+     "lo": 1.121,
+     "hi": 1.873,
+     "dp": 1
+    },
+    "still": {
+     "v": 0.7209927901,
+     "lo": 0.35,
+     "hi": 1.283,
+     "dp": 2
+    }
+   }
+  }
+ ],
+ "social": {
+  "lead": "An estimate: of statements true when written, those stale a year later",
+  "file": "AGENTS.md",
+  "scope": "example lines, estimated numbers"
+ }
+}

@@ -1,0 +1,5964 @@
+{
+ "added": "added on 25 December 2026, after the results were known, in answer to a review (LOOKS-AFTER-REVIEW-3.md)",
+ "stale_uses_are_a_ceiling": "the records do not say when a statement of the second repair was put right, so it counts as stale at every later use",
+ "results": {
+  "RQ1 raw reading, share the checker flags false (not a result)": {
+   "path": {
+    "plan": {
+     "est": 0.06566,
+     "ci": [
+      0.05092,
+      0.08519
+     ]
+    },
+    "repaired": {
+     "est": 0.06566,
+     "ci": [
+      0.05092,
+      0.08519
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.02363,
+     "ci": [
+      0.01381,
+      0.03907
+     ]
+    },
+    "repaired": {
+     "est": 0.02363,
+     "ci": [
+      0.01381,
+      0.03907
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.15447,
+     "ci": [
+      0.13238,
+      0.17957
+     ]
+    },
+    "repaired": {
+     "est": 0.15447,
+     "ci": [
+      0.13238,
+      0.17957
+     ]
+    }
+   }
+  },
+  "RQ1 share of claims that are false, corrected with the labels": {
+   "path": {
+    "plan": {
+     "est": 0.05916,
+     "ci": [
+      0.03813,
+      0.12248
+     ]
+    },
+    "repaired": {
+     "est": 0.0592,
+     "ci": [
+      0.03818,
+      0.12252
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.01491,
+     "ci": [
+      0.01227,
+      0.07752
+     ]
+    },
+    "repaired": {
+     "est": 0.01493,
+     "ci": [
+      0.01228,
+      0.07754
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.11315,
+     "ci": [
+      0.09918,
+      0.21626
+     ]
+    },
+    "repaired": {
+     "est": 0.11335,
+     "ci": [
+      0.09938,
+      0.21663
+     ]
+    }
+   }
+  },
+  "RQ2 gone stale per 100 claim-months, all follow-up, corrected with the labels": {
+   "path": {
+    "plan": {
+     "est": 0.46254,
+     "ci": [
+      0.43685,
+      1.26769
+     ]
+    },
+    "repaired": {
+     "est": 0.48424,
+     "ci": [
+      0.45649,
+      1.29332
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.23383,
+     "ci": [
+      0.218,
+      0.98831
+     ]
+    },
+    "repaired": {
+     "est": 0.24326,
+     "ci": [
+      0.22434,
+      1.00675
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 2.7043,
+     "ci": [
+      2.33314,
+      4.19443
+     ]
+    },
+    "repaired": {
+     "est": 2.72285,
+     "ci": [
+      2.34817,
+      4.21395
+     ]
+    }
+   }
+  },
+  "RQ2 gone stale per 100 claim-months, 2026": {
+   "path": {
+    "plan": {
+     "est": 0.57188,
+     "ci": [
+      0.47451,
+      0.68621
+     ]
+    },
+    "repaired": {
+     "est": 0.59445,
+     "ci": [
+      0.49461,
+      0.71108
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.247,
+     "ci": [
+      0.1816,
+      0.32299
+     ]
+    },
+    "repaired": {
+     "est": 0.25397,
+     "ci": [
+      0.18831,
+      0.32995
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 2.79225,
+     "ci": [
+      2.39834,
+      3.20831
+     ]
+    },
+    "repaired": {
+     "est": 2.80837,
+     "ci": [
+      2.41264,
+      3.22531
+     ]
+    }
+   }
+  },
+  "RQ2 gone stale per 100 claim-months, 2026, by repository": {
+   "path": {
+    "plan": {
+     "est": 0.38791,
+     "ci": [
+      0.34063,
+      0.43829
+     ]
+    },
+    "repaired": {
+     "est": 0.40038,
+     "ci": [
+      0.35257,
+      0.45131
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.21922,
+     "ci": [
+      0.16537,
+      0.27873
+     ]
+    },
+    "repaired": {
+     "est": 0.23093,
+     "ci": [
+      0.17589,
+      0.29179
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 2.46003,
+     "ci": [
+      2.14687,
+      2.79153
+     ]
+    },
+    "repaired": {
+     "est": 2.46948,
+     "ci": [
+      2.15621,
+      2.8015
+     ]
+    }
+   }
+  },
+  "RQ2 gone stale per 100 claim-months, all follow-up": {
+   "path": {
+    "plan": {
+     "est": 0.51997,
+     "ci": [
+      0.44688,
+      0.60415
+     ]
+    },
+    "repaired": {
+     "est": 0.54586,
+     "ci": [
+      0.46943,
+      0.63321
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.2709,
+     "ci": [
+      0.21188,
+      0.33703
+     ]
+    },
+    "repaired": {
+     "est": 0.28246,
+     "ci": [
+      0.22069,
+      0.35153
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 3.00478,
+     "ci": [
+      2.61759,
+      3.40523
+     ]
+    },
+    "repaired": {
+     "est": 3.02539,
+     "ci": [
+      2.63662,
+      3.42736
+     ]
+    }
+   }
+  },
+  "RQ2 gone stale per 100 claim-months, all follow-up, capped": {
+   "path": {
+    "plan": {
+     "est": 0.39249,
+     "ci": [
+      0.35627,
+      0.43039
+     ]
+    },
+    "repaired": {
+     "est": 0.40958,
+     "ci": [
+      0.37171,
+      0.44933
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.25806,
+     "ci": [
+      0.20646,
+      0.31508
+     ]
+    },
+    "repaired": {
+     "est": 0.26715,
+     "ci": [
+      0.21388,
+      0.32587
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 3.04923,
+     "ci": [
+      2.68585,
+      3.42839
+     ]
+    },
+    "repaired": {
+     "est": 3.07019,
+     "ci": [
+      2.70551,
+      3.45065
+     ]
+    }
+   }
+  },
+  "RQ2 hazard ratio, first 30 days against days 31 to 180": {
+   "path": {
+    "plan": {
+     "est": 3.4674,
+     "ci": [
+      2.6094,
+      4.6075
+     ]
+    },
+    "repaired": {
+     "est": 3.3684,
+     "ci": [
+      2.5733,
+      4.4092
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 2.4795,
+     "ci": [
+      1.3433,
+      4.5769
+     ]
+    },
+    "repaired": {
+     "est": 2.6809,
+     "ci": [
+      1.4956,
+      4.8057
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 1.7212,
+     "ci": [
+      1.2641,
+      2.3436
+     ]
+    },
+    "repaired": {
+     "est": 1.7071,
+     "ci": [
+      1.2528,
+      2.3261
+     ]
+    }
+   }
+  },
+  "RQ2 hazard ratio, README and CONTRIBUTING against instruction files": {
+   "path": {
+    "plan": {
+     "est": 1.2108,
+     "ci": [
+      0.9319,
+      1.573
+     ]
+    },
+    "repaired": {
+     "est": 1.156,
+     "ci": [
+      0.8984,
+      1.4874
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 1.5802,
+     "ci": [
+      1.1599,
+      2.1529
+     ]
+    },
+    "repaired": {
+     "est": 1.5147,
+     "ci": [
+      1.1189,
+      2.0504
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.8193,
+     "ci": [
+      0.6304,
+      1.0647
+     ]
+    },
+    "repaired": {
+     "est": 0.8114,
+     "ci": [
+      0.6247,
+      1.0538
+     ]
+    }
+   }
+  },
+  "RQ2 hazard ratio, README and CONTRIBUTING against instruction files, inside repositories": {
+   "path": {
+    "plan": {
+     "est": 1.1463,
+     "ci": [
+      0.8497,
+      1.5464
+     ]
+    },
+    "repaired": {
+     "est": 1.0879,
+     "ci": [
+      0.8244,
+      1.4357
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 1.4464,
+     "ci": [
+      0.9865,
+      2.1207
+     ]
+    },
+    "repaired": {
+     "est": 1.3759,
+     "ci": [
+      0.9565,
+      1.9792
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.5706,
+     "ci": [
+      0.3739,
+      0.8708
+     ]
+    },
+    "repaired": {
+     "est": 0.5596,
+     "ci": [
+      0.3673,
+      0.8525
+     ]
+    }
+   }
+  },
+  "RQ3 share corrected in the breaking commit": {
+   "path": {
+    "plan": {
+     "est": 0.66363,
+     "ci": [
+      0.63318,
+      0.6939
+     ]
+    },
+    "repaired": {
+     "est": 0.66501,
+     "ci": [
+      0.63453,
+      0.69523
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.70415,
+     "ci": [
+      0.64907,
+      0.75516
+     ]
+    },
+    "repaired": {
+     "est": 0.70157,
+     "ci": [
+      0.64582,
+      0.75331
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.39959,
+     "ci": [
+      0.35383,
+      0.44599
+     ]
+    },
+    "repaired": {
+     "est": 0.39547,
+     "ci": [
+      0.35017,
+      0.44146
+     ]
+    }
+   }
+  },
+  "RQ3 share corrected in the breaking commit, by repository": {
+   "path": {
+    "plan": {
+     "est": 0.58347,
+     "ci": [
+      0.56161,
+      0.6052
+     ]
+    },
+    "repaired": {
+     "est": 0.58994,
+     "ci": [
+      0.56845,
+      0.61129
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.67038,
+     "ci": [
+      0.63017,
+      0.70989
+     ]
+    },
+    "repaired": {
+     "est": 0.66967,
+     "ci": [
+      0.62987,
+      0.7088
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.38768,
+     "ci": [
+      0.34805,
+      0.42766
+     ]
+    },
+    "repaired": {
+     "est": 0.3854,
+     "ci": [
+      0.34589,
+      0.42526
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit)": {
+   "path": {
+    "plan": {
+     "est": -12.53,
+     "ci": [
+      -14.9,
+      -10.17
+     ]
+    },
+    "repaired": {
+     "est": -12.79,
+     "ci": [
+      -15.09,
+      -10.49
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -9.04,
+     "ci": [
+      -12.7,
+      -5.37
+     ]
+    },
+    "repaired": {
+     "est": -9.68,
+     "ci": [
+      -13.43,
+      -5.93
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -13.12,
+     "ci": [
+      -16.11,
+      -10.14
+     ]
+    },
+    "repaired": {
+     "est": -12.86,
+     "ci": [
+      -15.83,
+      -9.89
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit, crude)": {
+   "path": {
+    "plan": {
+     "est": -12.22,
+     "ci": [
+      -14.59,
+      -9.86
+     ]
+    },
+    "repaired": {
+     "est": -12.47,
+     "ci": [
+      -14.76,
+      -10.19
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -9.13,
+     "ci": [
+      -12.84,
+      -5.42
+     ]
+    },
+    "repaired": {
+     "est": -9.65,
+     "ci": [
+      -13.43,
+      -5.87
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -13.07,
+     "ci": [
+      -15.87,
+      -10.27
+     ]
+    },
+    "repaired": {
+     "est": -12.9,
+     "ci": [
+      -15.7,
+      -10.1
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit, inside repositories)": {
+   "path": {
+    "plan": {
+     "est": -11.76,
+     "ci": [
+      -16.35,
+      -7.16
+     ]
+    },
+    "repaired": {
+     "est": -11.68,
+     "ci": [
+      -15.88,
+      -7.48
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -4.11,
+     "ci": [
+      -11.04,
+      2.82
+     ]
+    },
+    "repaired": {
+     "est": -4.36,
+     "ci": [
+      -11.07,
+      2.34
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -13.07,
+     "ci": [
+      -17.0,
+      -9.15
+     ]
+    },
+    "repaired": {
+     "est": -12.62,
+     "ci": [
+      -16.7,
+      -8.53
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 1 day)": {
+   "path": {
+    "plan": {
+     "est": -11.25,
+     "ci": [
+      -13.58,
+      -8.93
+     ]
+    },
+    "repaired": {
+     "est": -11.57,
+     "ci": [
+      -13.87,
+      -9.28
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -8.04,
+     "ci": [
+      -11.39,
+      -4.68
+     ]
+    },
+    "repaired": {
+     "est": -8.76,
+     "ci": [
+      -12.33,
+      -5.19
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -12.8,
+     "ci": [
+      -15.92,
+      -9.68
+     ]
+    },
+    "repaired": {
+     "est": -12.52,
+     "ci": [
+      -15.63,
+      -9.41
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 1 day, crude)": {
+   "path": {
+    "plan": {
+     "est": -10.75,
+     "ci": [
+      -13.15,
+      -8.34
+     ]
+    },
+    "repaired": {
+     "est": -11.07,
+     "ci": [
+      -13.41,
+      -8.72
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -8.03,
+     "ci": [
+      -11.53,
+      -4.53
+     ]
+    },
+    "repaired": {
+     "est": -8.59,
+     "ci": [
+      -12.27,
+      -4.91
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -12.5,
+     "ci": [
+      -15.4,
+      -9.59
+     ]
+    },
+    "repaired": {
+     "est": -12.32,
+     "ci": [
+      -15.23,
+      -9.42
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 1 day, inside repositories)": {
+   "path": {
+    "plan": {
+     "est": -10.43,
+     "ci": [
+      -14.35,
+      -6.51
+     ]
+    },
+    "repaired": {
+     "est": -10.33,
+     "ci": [
+      -13.93,
+      -6.72
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -5.01,
+     "ci": [
+      -9.83,
+      -0.2
+     ]
+    },
+    "repaired": {
+     "est": -5.15,
+     "ci": [
+      -9.91,
+      -0.39
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -11.37,
+     "ci": [
+      -16.86,
+      -5.88
+     ]
+    },
+    "repaired": {
+     "est": -10.89,
+     "ci": [
+      -16.44,
+      -5.35
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 7 days)": {
+   "path": {
+    "plan": {
+     "est": -9.8,
+     "ci": [
+      -12.15,
+      -7.45
+     ]
+    },
+    "repaired": {
+     "est": -10.22,
+     "ci": [
+      -12.56,
+      -7.88
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -6.37,
+     "ci": [
+      -9.76,
+      -2.97
+     ]
+    },
+    "repaired": {
+     "est": -7.27,
+     "ci": [
+      -10.97,
+      -3.57
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -10.86,
+     "ci": [
+      -14.08,
+      -7.64
+     ]
+    },
+    "repaired": {
+     "est": -10.56,
+     "ci": [
+      -13.77,
+      -7.36
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 7 days, crude)": {
+   "path": {
+    "plan": {
+     "est": -9.23,
+     "ci": [
+      -11.66,
+      -6.8
+     ]
+    },
+    "repaired": {
+     "est": -9.64,
+     "ci": [
+      -12.02,
+      -7.26
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -6.28,
+     "ci": [
+      -9.85,
+      -2.71
+     ]
+    },
+    "repaired": {
+     "est": -6.99,
+     "ci": [
+      -10.81,
+      -3.16
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -10.41,
+     "ci": [
+      -13.45,
+      -7.37
+     ]
+    },
+    "repaired": {
+     "est": -10.22,
+     "ci": [
+      -13.25,
+      -7.19
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 7 days, inside repositories)": {
+   "path": {
+    "plan": {
+     "est": -8.47,
+     "ci": [
+      -12.3,
+      -4.64
+     ]
+    },
+    "repaired": {
+     "est": -8.51,
+     "ci": [
+      -12.04,
+      -4.98
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -2.65,
+     "ci": [
+      -8.14,
+      2.83
+     ]
+    },
+    "repaired": {
+     "est": -2.89,
+     "ci": [
+      -8.27,
+      2.49
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -9.78,
+     "ci": [
+      -15.56,
+      -4.0
+     ]
+    },
+    "repaired": {
+     "est": -9.28,
+     "ci": [
+      -15.12,
+      -3.43
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 30 days)": {
+   "path": {
+    "plan": {
+     "est": -8.23,
+     "ci": [
+      -10.67,
+      -5.78
+     ]
+    },
+    "repaired": {
+     "est": -8.82,
+     "ci": [
+      -11.27,
+      -6.37
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -6.16,
+     "ci": [
+      -9.27,
+      -3.04
+     ]
+    },
+    "repaired": {
+     "est": -7.1,
+     "ci": [
+      -10.58,
+      -3.62
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -10.17,
+     "ci": [
+      -13.91,
+      -6.42
+     ]
+    },
+    "repaired": {
+     "est": -9.97,
+     "ci": [
+      -13.71,
+      -6.24
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 30 days, crude)": {
+   "path": {
+    "plan": {
+     "est": -7.55,
+     "ci": [
+      -10.09,
+      -5.0
+     ]
+    },
+    "repaired": {
+     "est": -8.15,
+     "ci": [
+      -10.65,
+      -5.65
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -6.05,
+     "ci": [
+      -9.21,
+      -2.89
+     ]
+    },
+    "repaired": {
+     "est": -6.8,
+     "ci": [
+      -10.31,
+      -3.29
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -9.96,
+     "ci": [
+      -13.41,
+      -6.5
+     ]
+    },
+    "repaired": {
+     "est": -9.85,
+     "ci": [
+      -13.3,
+      -6.4
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 30 days, inside repositories)": {
+   "path": {
+    "plan": {
+     "est": -6.6,
+     "ci": [
+      -9.9,
+      -3.29
+     ]
+    },
+    "repaired": {
+     "est": -6.74,
+     "ci": [
+      -9.82,
+      -3.65
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -1.08,
+     "ci": [
+      -5.01,
+      2.85
+     ]
+    },
+    "repaired": {
+     "est": -1.42,
+     "ci": [
+      -5.35,
+      2.51
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -8.73,
+     "ci": [
+      -15.49,
+      -1.98
+     ]
+    },
+    "repaired": {
+     "est": -8.57,
+     "ci": [
+      -15.28,
+      -1.85
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 60 days)": {
+   "path": {
+    "plan": {
+     "est": -6.92,
+     "ci": [
+      -9.21,
+      -4.63
+     ]
+    },
+    "repaired": {
+     "est": -7.6,
+     "ci": [
+      -10.04,
+      -5.16
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -5.07,
+     "ci": [
+      -8.31,
+      -1.83
+     ]
+    },
+    "repaired": {
+     "est": -5.99,
+     "ci": [
+      -9.92,
+      -2.06
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -8.78,
+     "ci": [
+      -13.12,
+      -4.44
+     ]
+    },
+    "repaired": {
+     "est": -8.48,
+     "ci": [
+      -12.8,
+      -4.15
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 60 days, crude)": {
+   "path": {
+    "plan": {
+     "est": -5.87,
+     "ci": [
+      -8.55,
+      -3.18
+     ]
+    },
+    "repaired": {
+     "est": -6.61,
+     "ci": [
+      -9.38,
+      -3.84
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -4.74,
+     "ci": [
+      -8.16,
+      -1.32
+     ]
+    },
+    "repaired": {
+     "est": -5.52,
+     "ci": [
+      -9.58,
+      -1.46
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -8.54,
+     "ci": [
+      -12.6,
+      -4.49
+     ]
+    },
+    "repaired": {
+     "est": -8.34,
+     "ci": [
+      -12.38,
+      -4.29
+     ]
+    }
+   }
+  },
+  "RQ3 trend of the share left stale, points per quarter (not corrected within 60 days, inside repositories)": {
+   "path": {
+    "plan": {
+     "est": -2.76,
+     "ci": [
+      -6.24,
+      0.71
+     ]
+    },
+    "repaired": {
+     "est": -3.36,
+     "ci": [
+      -6.66,
+      -0.06
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -0.09,
+     "ci": [
+      -4.31,
+      4.13
+     ]
+    },
+    "repaired": {
+     "est": -0.16,
+     "ci": [
+      -4.27,
+      3.95
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": -8.12,
+     "ci": [
+      -16.82,
+      0.57
+     ]
+    },
+    "repaired": {
+     "est": -7.85,
+     "ci": [
+      -16.56,
+      0.86
+     ]
+    }
+   }
+  },
+  "RQ3 share of stale claims repaired": {
+   "path": {
+    "plan": {
+     "est": 0.68153,
+     "ci": [
+      0.62824,
+      0.72978
+     ]
+    },
+    "repaired": {
+     "est": 0.68064,
+     "ci": [
+      0.62762,
+      0.72856
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.66057,
+     "ci": [
+      0.56289,
+      0.75281
+     ]
+    },
+    "repaired": {
+     "est": 0.65923,
+     "ci": [
+      0.56171,
+      0.7513
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.52144,
+     "ci": [
+      0.4611,
+      0.58158
+     ]
+    },
+    "repaired": {
+     "est": 0.523,
+     "ci": [
+      0.46278,
+      0.58296
+     ]
+    }
+   }
+  },
+  "RQ3 share of stale claims repaired, the end of a note not counted": {
+   "path": {
+    "plan": {
+     "est": 0.59125,
+     "ci": [
+      0.53796,
+      0.64225
+     ]
+    },
+    "repaired": {
+     "est": 0.59097,
+     "ci": [
+      0.53777,
+      0.64168
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.60569,
+     "ci": [
+      0.51476,
+      0.69335
+     ]
+    },
+    "repaired": {
+     "est": 0.60446,
+     "ci": [
+      0.51369,
+      0.69193
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.44425,
+     "ci": [
+      0.38736,
+      0.5019
+     ]
+    },
+    "repaired": {
+     "est": 0.44634,
+     "ci": [
+      0.38944,
+      0.50391
+     ]
+    }
+   }
+  },
+  "RQ4 stale uses per 1,000": {
+   "path": {
+    "plan": {
+     "est": 11.28806,
+     "ci": [
+      9.0701,
+      14.16456
+     ]
+    },
+    "repaired": {
+     "est": 14.15046,
+     "ci": [
+      10.51502,
+      19.05388
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 4.78293,
+     "ci": [
+      3.04404,
+      6.92644
+     ]
+    },
+    "repaired": {
+     "est": 5.4392,
+     "ci": [
+      3.37181,
+      8.04156
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 97.91703,
+     "ci": [
+      72.43127,
+      126.86903
+     ]
+    },
+    "repaired": {
+     "est": 98.1153,
+     "ci": [
+      72.62921,
+      127.07123
+     ]
+    }
+   }
+  },
+  "RQ4 stale uses per 1,000, by repository": {
+   "path": {
+    "plan": {
+     "est": 11.68931,
+     "ci": [
+      10.13354,
+      13.37757
+     ]
+    },
+    "repaired": {
+     "est": 12.68227,
+     "ci": [
+      11.05918,
+      14.43485
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 6.69227,
+     "ci": [
+      4.90174,
+      8.71848
+     ]
+    },
+    "repaired": {
+     "est": 7.07223,
+     "ci": [
+      5.23689,
+      9.13727
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 87.13337,
+     "ci": [
+      76.18086,
+      98.48045
+     ]
+    },
+    "repaired": {
+     "est": 87.82886,
+     "ci": [
+      76.83388,
+      99.2167
+     ]
+    }
+   }
+  },
+  "RQ4 recall, file older than 30 days": {
+   "path": {
+    "plan": {
+     "est": 0.80076,
+     "ci": [
+      0.75078,
+      0.84294
+     ]
+    },
+    "repaired": {
+     "est": 0.83199,
+     "ci": [
+      0.80617,
+      0.85833
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.82123,
+     "ci": [
+      0.70897,
+      0.91038
+     ]
+    },
+    "repaired": {
+     "est": 0.82268,
+     "ci": [
+      0.72202,
+      0.903
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.89552,
+     "ci": [
+      0.86157,
+      0.92656
+     ]
+    },
+    "repaired": {
+     "est": 0.89575,
+     "ci": [
+      0.86191,
+      0.92672
+     ]
+    }
+   }
+  },
+  "RQ4 recall, file older than 30 days, by repository": {
+   "path": {
+    "plan": {
+     "est": 0.67039,
+     "ci": [
+      0.64538,
+      0.69505
+     ]
+    },
+    "repaired": {
+     "est": 0.6783,
+     "ci": [
+      0.65371,
+      0.70253
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.6595,
+     "ci": [
+      0.60046,
+      0.71707
+     ]
+    },
+    "repaired": {
+     "est": 0.66772,
+     "ci": [
+      0.60983,
+      0.72409
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.84633,
+     "ci": [
+      0.81436,
+      0.87658
+     ]
+    },
+    "repaired": {
+     "est": 0.84718,
+     "ci": [
+      0.81534,
+      0.87731
+     ]
+    }
+   }
+  },
+  "RQ4 recall, structural touch": {
+   "path": {
+    "plan": {
+     "est": 0.8564,
+     "ci": [
+      0.81144,
+      0.89293
+     ]
+    },
+    "repaired": {
+     "est": 0.88233,
+     "ci": [
+      0.84607,
+      0.90879
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.9737,
+     "ci": [
+      0.94539,
+      0.99158
+     ]
+    },
+    "repaired": {
+     "est": 0.97637,
+     "ci": [
+      0.95099,
+      0.99194
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.99573,
+     "ci": [
+      0.99287,
+      0.99784
+     ]
+    },
+    "repaired": {
+     "est": 0.99574,
+     "ci": [
+      0.99289,
+      0.99785
+     ]
+    }
+   }
+  },
+  "RQ4 recall, structural touch, by repository": {
+   "path": {
+    "plan": {
+     "est": 0.85877,
+     "ci": [
+      0.8391,
+      0.87779
+     ]
+    },
+    "repaired": {
+     "est": 0.8601,
+     "ci": [
+      0.84067,
+      0.87889
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.95308,
+     "ci": [
+      0.92589,
+      0.97638
+     ]
+    },
+    "repaired": {
+     "est": 0.95232,
+     "ci": [
+      0.9253,
+      0.97554
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.99183,
+     "ci": [
+      0.98523,
+      0.99679
+     ]
+    },
+    "repaired": {
+     "est": 0.99202,
+     "ci": [
+      0.98549,
+      0.99688
+     ]
+    }
+   }
+  },
+  "RQ4 recall, check every 50 commits": {
+   "path": {
+    "plan": {
+     "est": 0.94902,
+     "ci": [
+      0.93186,
+      0.96069
+     ]
+    },
+    "repaired": {
+     "est": 0.9567,
+     "ci": [
+      0.93986,
+      0.96753
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.92443,
+     "ci": [
+      0.88767,
+      0.94583
+     ]
+    },
+    "repaired": {
+     "est": 0.92926,
+     "ci": [
+      0.89582,
+      0.94797
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.93995,
+     "ci": [
+      0.91783,
+      0.95493
+     ]
+    },
+    "repaired": {
+     "est": 0.93984,
+     "ci": [
+      0.91775,
+      0.95482
+     ]
+    }
+   }
+  },
+  "RQ4 recall, check every 50 commits, by repository": {
+   "path": {
+    "plan": {
+     "est": 0.60214,
+     "ci": [
+      0.57676,
+      0.62725
+     ]
+    },
+    "repaired": {
+     "est": 0.61328,
+     "ci": [
+      0.58829,
+      0.63797
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.54317,
+     "ci": [
+      0.48464,
+      0.60091
+     ]
+    },
+    "repaired": {
+     "est": 0.55211,
+     "ci": [
+      0.49447,
+      0.6089
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.56549,
+     "ci": [
+      0.52281,
+      0.60763
+     ]
+    },
+    "repaired": {
+     "est": 0.56822,
+     "ci": [
+      0.52573,
+      0.61015
+     ]
+    }
+   }
+  },
+  "RQ4 recall, 30-day time-to-live": {
+   "path": {
+    "plan": {
+     "est": 0.75833,
+     "ci": [
+      0.70222,
+      0.79748
+     ]
+    },
+    "repaired": {
+     "est": 0.79002,
+     "ci": [
+      0.76774,
+      0.81317
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.77289,
+     "ci": [
+      0.65833,
+      0.85433
+     ]
+    },
+    "repaired": {
+     "est": 0.77859,
+     "ci": [
+      0.6754,
+      0.85085
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.85178,
+     "ci": [
+      0.82177,
+      0.87521
+     ]
+    },
+    "repaired": {
+     "est": 0.85115,
+     "ci": [
+      0.82106,
+      0.87461
+     ]
+    }
+   }
+  },
+  "RQ4 recall, 30-day time-to-live, by repository": {
+   "path": {
+    "plan": {
+     "est": 0.55426,
+     "ci": [
+      0.52943,
+      0.5789
+     ]
+    },
+    "repaired": {
+     "est": 0.56821,
+     "ci": [
+      0.54371,
+      0.5925
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.50044,
+     "ci": [
+      0.44316,
+      0.55738
+     ]
+    },
+    "repaired": {
+     "est": 0.50505,
+     "ci": [
+      0.4485,
+      0.56121
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.65815,
+     "ci": [
+      0.61909,
+      0.69625
+     ]
+    },
+    "repaired": {
+     "est": 0.65807,
+     "ci": [
+      0.61912,
+      0.69607
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 30 days": {
+   "path": {
+    "plan": {
+     "est": -0.41413,
+     "ci": [
+      -0.45316,
+      -0.36988
+     ]
+    },
+    "repaired": {
+     "est": -0.41413,
+     "ci": [
+      -0.45316,
+      -0.36988
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.06061,
+     "ci": [
+      0.02787,
+      0.09175
+     ]
+    },
+    "repaired": {
+     "est": 0.06061,
+     "ci": [
+      0.02787,
+      0.09175
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.24049,
+     "ci": [
+      0.207,
+      0.2777
+     ]
+    },
+    "repaired": {
+     "est": 0.24049,
+     "ci": [
+      0.207,
+      0.2777
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 30 days, by repository": {
+   "path": {
+    "plan": {
+     "est": -0.39983,
+     "ci": [
+      -0.41051,
+      -0.38912
+     ]
+    },
+    "repaired": {
+     "est": -0.39983,
+     "ci": [
+      -0.41051,
+      -0.38912
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -0.08722,
+     "ci": [
+      -0.10513,
+      -0.06935
+     ]
+    },
+    "repaired": {
+     "est": -0.08722,
+     "ci": [
+      -0.10513,
+      -0.06935
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.2723,
+     "ci": [
+      0.25285,
+      0.29169
+     ]
+    },
+    "repaired": {
+     "est": 0.2723,
+     "ci": [
+      0.25285,
+      0.29169
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 90 days": {
+   "path": {
+    "plan": {
+     "est": -0.12462,
+     "ci": [
+      -0.16968,
+      -0.0843
+     ]
+    },
+    "repaired": {
+     "est": -0.12462,
+     "ci": [
+      -0.16968,
+      -0.0843
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.32852,
+     "ci": [
+      0.28977,
+      0.36429
+     ]
+    },
+    "repaired": {
+     "est": 0.32852,
+     "ci": [
+      0.28977,
+      0.36429
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.5419,
+     "ci": [
+      0.5006,
+      0.58083
+     ]
+    },
+    "repaired": {
+     "est": 0.5419,
+     "ci": [
+      0.5006,
+      0.58083
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 90 days, by repository": {
+   "path": {
+    "plan": {
+     "est": -0.18211,
+     "ci": [
+      -0.19252,
+      -0.17172
+     ]
+    },
+    "repaired": {
+     "est": -0.18211,
+     "ci": [
+      -0.19252,
+      -0.17172
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.13375,
+     "ci": [
+      0.11573,
+      0.15171
+     ]
+    },
+    "repaired": {
+     "est": 0.13375,
+     "ci": [
+      0.11573,
+      0.15171
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.50405,
+     "ci": [
+      0.48437,
+      0.52354
+     ]
+    },
+    "repaired": {
+     "est": 0.50405,
+     "ci": [
+      0.48437,
+      0.52354
+     ]
+    }
+   }
+  },
+  "RQ4 checks per use, structural trigger minus 7-day time-to-live": {
+   "path": {
+    "plan": {
+     "est": 0.00772,
+     "ci": [
+      0.00388,
+      0.0131
+     ]
+    },
+    "repaired": {
+     "est": 0.00768,
+     "ci": [
+      0.00386,
+      0.01304
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.02966,
+     "ci": [
+      0.02391,
+      0.03635
+     ]
+    },
+    "repaired": {
+     "est": 0.02964,
+     "ci": [
+      0.02389,
+      0.03632
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.08993,
+     "ci": [
+      0.07423,
+      0.10776
+     ]
+    },
+    "repaired": {
+     "est": 0.08992,
+     "ci": [
+      0.07423,
+      0.10774
+     ]
+    }
+   }
+  },
+  "RQ4 checks per use, structural trigger minus 7-day time-to-live, by repository": {
+   "path": {
+    "plan": {
+     "est": -0.05411,
+     "ci": [
+      -0.05961,
+      -0.04863
+     ]
+    },
+    "repaired": {
+     "est": -0.05412,
+     "ci": [
+      -0.05962,
+      -0.04864
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.01534,
+     "ci": [
+      0.00819,
+      0.02253
+     ]
+    },
+    "repaired": {
+     "est": 0.01532,
+     "ci": [
+      0.00817,
+      0.02251
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.11571,
+     "ci": [
+      0.1038,
+      0.12771
+     ]
+    },
+    "repaired": {
+     "est": 0.11545,
+     "ci": [
+      0.10355,
+      0.12744
+     ]
+    }
+   }
+  },
+  "RQ4 stale uses per 1,000 [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": 10.08837,
+     "ci": [
+      8.01043,
+      13.07583
+     ]
+    },
+    "repaired": {
+     "est": 15.94775,
+     "ci": [
+      9.83436,
+      24.97265
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 4.73503,
+     "ci": [
+      2.2496,
+      7.94026
+     ]
+    },
+    "repaired": {
+     "est": 7.35901,
+     "ci": [
+      2.68504,
+      14.54419
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 84.88424,
+     "ci": [
+      49.59923,
+      134.0068
+     ]
+    },
+    "repaired": {
+     "est": 85.0179,
+     "ci": [
+      49.71485,
+      134.15975
+     ]
+    }
+   }
+  },
+  "RQ4 stale uses per 1,000, by repository [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": 13.15156,
+     "ci": [
+      10.9355,
+      15.59866
+     ]
+    },
+    "repaired": {
+     "est": 14.33237,
+     "ci": [
+      11.99329,
+      16.89887
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 6.87701,
+     "ci": [
+      4.61962,
+      9.47952
+     ]
+    },
+    "repaired": {
+     "est": 7.40756,
+     "ci": [
+      5.04731,
+      10.1028
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 99.05246,
+     "ci": [
+      83.55814,
+      115.22761
+     ]
+    },
+    "repaired": {
+     "est": 99.28993,
+     "ci": [
+      83.79596,
+      115.46387
+     ]
+    }
+   }
+  },
+  "RQ4 recall, file older than 30 days [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": 0.77306,
+     "ci": [
+      0.69926,
+      0.83494
+     ]
+    },
+    "repaired": {
+     "est": 0.83695,
+     "ci": [
+      0.80225,
+      0.8625
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.81365,
+     "ci": [
+      0.59287,
+      0.94428
+     ]
+    },
+    "repaired": {
+     "est": 0.82813,
+     "ci": [
+      0.64246,
+      0.92916
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.90284,
+     "ci": [
+      0.84667,
+      0.94667
+     ]
+    },
+    "repaired": {
+     "est": 0.90301,
+     "ci": [
+      0.84699,
+      0.94675
+     ]
+    }
+   }
+  },
+  "RQ4 recall, file older than 30 days, by repository [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": 0.72122,
+     "ci": [
+      0.68983,
+      0.75195
+     ]
+    },
+    "repaired": {
+     "est": 0.73286,
+     "ci": [
+      0.70242,
+      0.76262
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.7662,
+     "ci": [
+      0.69479,
+      0.83341
+     ]
+    },
+    "repaired": {
+     "est": 0.76618,
+     "ci": [
+      0.696,
+      0.83234
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.88707,
+     "ci": [
+      0.85105,
+      0.92007
+     ]
+    },
+    "repaired": {
+     "est": 0.88759,
+     "ci": [
+      0.85172,
+      0.92046
+     ]
+    }
+   }
+  },
+  "RQ4 recall, structural touch [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": 0.83395,
+     "ci": [
+      0.77277,
+      0.88788
+     ]
+    },
+    "repaired": {
+     "est": 0.89407,
+     "ci": [
+      0.84428,
+      0.92254
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.9799,
+     "ci": [
+      0.94314,
+      0.99663
+     ]
+    },
+    "repaired": {
+     "est": 0.9871,
+     "ci": [
+      0.96154,
+      0.99682
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.99744,
+     "ci": [
+      0.99519,
+      0.99892
+     ]
+    },
+    "repaired": {
+     "est": 0.99745,
+     "ci": [
+      0.9952,
+      0.99892
+     ]
+    }
+   }
+  },
+  "RQ4 recall, structural touch, by repository [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": 0.84066,
+     "ci": [
+      0.81353,
+      0.86677
+     ]
+    },
+    "repaired": {
+     "est": 0.84286,
+     "ci": [
+      0.81618,
+      0.86853
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.92382,
+     "ci": [
+      0.8756,
+      0.9654
+     ]
+    },
+    "repaired": {
+     "est": 0.93014,
+     "ci": [
+      0.88517,
+      0.96879
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.99091,
+     "ci": [
+      0.97901,
+      0.99876
+     ]
+    },
+    "repaired": {
+     "est": 0.99095,
+     "ci": [
+      0.97911,
+      0.99876
+     ]
+    }
+   }
+  },
+  "RQ4 recall, check every 50 commits [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": 0.93497,
+     "ci": [
+      0.89558,
+      0.9604
+     ]
+    },
+    "repaired": {
+     "est": 0.95623,
+     "ci": [
+      0.91796,
+      0.97614
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.93398,
+     "ci": [
+      0.88663,
+      0.95877
+     ]
+    },
+    "repaired": {
+     "est": 0.94797,
+     "ci": [
+      0.90223,
+      0.96305
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.95666,
+     "ci": [
+      0.93295,
+      0.97139
+     ]
+    },
+    "repaired": {
+     "est": 0.95666,
+     "ci": [
+      0.933,
+      0.97136
+     ]
+    }
+   }
+  },
+  "RQ4 recall, check every 50 commits, by repository [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": 0.72552,
+     "ci": [
+      0.69449,
+      0.75581
+     ]
+    },
+    "repaired": {
+     "est": 0.7298,
+     "ci": [
+      0.6994,
+      0.75948
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.67052,
+     "ci": [
+      0.59501,
+      0.7432
+     ]
+    },
+    "repaired": {
+     "est": 0.67372,
+     "ci": [
+      0.59994,
+      0.74469
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.67582,
+     "ci": [
+      0.62168,
+      0.72842
+     ]
+    },
+    "repaired": {
+     "est": 0.68127,
+     "ci": [
+      0.62761,
+      0.73335
+     ]
+    }
+   }
+  },
+  "RQ4 recall, 30-day time-to-live [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": 0.74057,
+     "ci": [
+      0.65728,
+      0.80348
+     ]
+    },
+    "repaired": {
+     "est": 0.81442,
+     "ci": [
+      0.77974,
+      0.83801
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.78945,
+     "ci": [
+      0.55747,
+      0.92738
+     ]
+    },
+    "repaired": {
+     "est": 0.81138,
+     "ci": [
+      0.61591,
+      0.91482
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.85533,
+     "ci": [
+      0.78554,
+      0.91452
+     ]
+    },
+    "repaired": {
+     "est": 0.85399,
+     "ci": [
+      0.78418,
+      0.913
+     ]
+    }
+   }
+  },
+  "RQ4 recall, 30-day time-to-live, by repository [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": 0.68106,
+     "ci": [
+      0.64908,
+      0.71244
+     ]
+    },
+    "repaired": {
+     "est": 0.69313,
+     "ci": [
+      0.66206,
+      0.7236
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.71529,
+     "ci": [
+      0.64036,
+      0.78664
+     ]
+    },
+    "repaired": {
+     "est": 0.71221,
+     "ci": [
+      0.63838,
+      0.78266
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.80408,
+     "ci": [
+      0.75977,
+      0.84597
+     ]
+    },
+    "repaired": {
+     "est": 0.80498,
+     "ci": [
+      0.76084,
+      0.84672
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 30 days [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": -0.37124,
+     "ci": [
+      -0.45673,
+      -0.26003
+     ]
+    },
+    "repaired": {
+     "est": -0.37124,
+     "ci": [
+      -0.45673,
+      -0.26003
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.06556,
+     "ci": [
+      0.02096,
+      0.11179
+     ]
+    },
+    "repaired": {
+     "est": 0.06556,
+     "ci": [
+      0.02096,
+      0.11179
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.22396,
+     "ci": [
+      0.15879,
+      0.3193
+     ]
+    },
+    "repaired": {
+     "est": 0.22396,
+     "ci": [
+      0.15879,
+      0.3193
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 30 days, by repository [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": -0.43799,
+     "ci": [
+      -0.45218,
+      -0.42375
+     ]
+    },
+    "repaired": {
+     "est": -0.43799,
+     "ci": [
+      -0.45218,
+      -0.42375
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -0.12925,
+     "ci": [
+      -0.15182,
+      -0.10677
+     ]
+    },
+    "repaired": {
+     "est": -0.12925,
+     "ci": [
+      -0.15182,
+      -0.10677
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.23133,
+     "ci": [
+      0.20635,
+      0.25635
+     ]
+    },
+    "repaired": {
+     "est": 0.23133,
+     "ci": [
+      0.20635,
+      0.25635
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 90 days [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": -0.10461,
+     "ci": [
+      -0.18275,
+      -0.0221
+     ]
+    },
+    "repaired": {
+     "est": -0.10461,
+     "ci": [
+      -0.18275,
+      -0.0221
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.31319,
+     "ci": [
+      0.26751,
+      0.35895
+     ]
+    },
+    "repaired": {
+     "est": 0.31319,
+     "ci": [
+      0.26751,
+      0.35895
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.53328,
+     "ci": [
+      0.46506,
+      0.59098
+     ]
+    },
+    "repaired": {
+     "est": 0.53328,
+     "ci": [
+      0.46506,
+      0.59098
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 90 days, by repository [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": -0.22356,
+     "ci": [
+      -0.23841,
+      -0.20875
+     ]
+    },
+    "repaired": {
+     "est": -0.22356,
+     "ci": [
+      -0.23841,
+      -0.20875
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.08882,
+     "ci": [
+      0.06524,
+      0.11229
+     ]
+    },
+    "repaired": {
+     "est": 0.08882,
+     "ci": [
+      0.06524,
+      0.11229
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.46987,
+     "ci": [
+      0.44203,
+      0.49753
+     ]
+    },
+    "repaired": {
+     "est": 0.46987,
+     "ci": [
+      0.44203,
+      0.49753
+     ]
+    }
+   }
+  },
+  "RQ4 checks per use, structural trigger minus 7-day time-to-live [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": 0.01712,
+     "ci": [
+      0.00899,
+      0.02895
+     ]
+    },
+    "repaired": {
+     "est": 0.01699,
+     "ci": [
+      0.00892,
+      0.02871
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.05965,
+     "ci": [
+      0.04552,
+      0.07709
+     ]
+    },
+    "repaired": {
+     "est": 0.05948,
+     "ci": [
+      0.04538,
+      0.07686
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.11086,
+     "ci": [
+      0.07779,
+      0.15169
+     ]
+    },
+    "repaired": {
+     "est": 0.11085,
+     "ci": [
+      0.07779,
+      0.15166
+     ]
+    }
+   }
+  },
+  "RQ4 checks per use, structural trigger minus 7-day time-to-live, by repository [uses: agent]": {
+   "path": {
+    "plan": {
+     "est": -0.10941,
+     "ci": [
+      -0.12115,
+      -0.09771
+     ]
+    },
+    "repaired": {
+     "est": -0.10953,
+     "ci": [
+      -0.12126,
+      -0.09784
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -0.00527,
+     "ci": [
+      -0.01799,
+      0.00744
+     ]
+    },
+    "repaired": {
+     "est": -0.00527,
+     "ci": [
+      -0.01799,
+      0.00743
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.12959,
+     "ci": [
+      0.11246,
+      0.14675
+     ]
+    },
+    "repaired": {
+     "est": 0.12952,
+     "ci": [
+      0.11238,
+      0.14669
+     ]
+    }
+   }
+  },
+  "RQ4 stale uses per 1,000 [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": 10.22075,
+     "ci": [
+      8.07483,
+      13.12265
+     ]
+    },
+    "repaired": {
+     "est": 14.66474,
+     "ci": [
+      9.81442,
+      21.45565
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 4.19759,
+     "ci": [
+      2.3172,
+      6.64418
+     ]
+    },
+    "repaired": {
+     "est": 5.82542,
+     "ci": [
+      2.66125,
+      10.50181
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 102.77389,
+     "ci": [
+      68.0116,
+      144.59027
+     ]
+    },
+    "repaired": {
+     "est": 102.88283,
+     "ci": [
+      68.11506,
+      144.70205
+     ]
+    }
+   }
+  },
+  "RQ4 stale uses per 1,000, by repository [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": 12.31077,
+     "ci": [
+      10.37139,
+      14.44015
+     ]
+    },
+    "repaired": {
+     "est": 13.35221,
+     "ci": [
+      11.30284,
+      15.59147
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 6.45874,
+     "ci": [
+      4.40414,
+      8.81865
+     ]
+    },
+    "repaired": {
+     "est": 6.93383,
+     "ci": [
+      4.78845,
+      9.37606
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 100.37276,
+     "ci": [
+      86.12374,
+      115.18823
+     ]
+    },
+    "repaired": {
+     "est": 100.58774,
+     "ci": [
+      86.33728,
+      115.40397
+     ]
+    }
+   }
+  },
+  "RQ4 recall, file older than 30 days [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": 0.8079,
+     "ci": [
+      0.74342,
+      0.86072
+     ]
+    },
+    "repaired": {
+     "est": 0.85065,
+     "ci": [
+      0.81892,
+      0.87845
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.83327,
+     "ci": [
+      0.67523,
+      0.94041
+     ]
+    },
+    "repaired": {
+     "est": 0.83901,
+     "ci": [
+      0.70634,
+      0.9262
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.91005,
+     "ci": [
+      0.86622,
+      0.94588
+     ]
+    },
+    "repaired": {
+     "est": 0.91016,
+     "ci": [
+      0.8664,
+      0.94594
+     ]
+    }
+   }
+  },
+  "RQ4 recall, file older than 30 days, by repository [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": 0.73389,
+     "ci": [
+      0.70551,
+      0.76165
+     ]
+    },
+    "repaired": {
+     "est": 0.74314,
+     "ci": [
+      0.71553,
+      0.77013
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.77242,
+     "ci": [
+      0.70689,
+      0.83422
+     ]
+    },
+    "repaired": {
+     "est": 0.77226,
+     "ci": [
+      0.70769,
+      0.83322
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.87571,
+     "ci": [
+      0.84192,
+      0.90703
+     ]
+    },
+    "repaired": {
+     "est": 0.87734,
+     "ci": [
+      0.84386,
+      0.90833
+     ]
+    }
+   }
+  },
+  "RQ4 recall, structural touch [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": 0.84304,
+     "ci": [
+      0.78376,
+      0.89131
+     ]
+    },
+    "repaired": {
+     "est": 0.88857,
+     "ci": [
+      0.84058,
+      0.91859
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.9753,
+     "ci": [
+      0.94175,
+      0.99316
+     ]
+    },
+    "repaired": {
+     "est": 0.98223,
+     "ci": [
+      0.95529,
+      0.99428
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.99814,
+     "ci": [
+      0.9967,
+      0.99912
+     ]
+    },
+    "repaired": {
+     "est": 0.99815,
+     "ci": [
+      0.99671,
+      0.99912
+     ]
+    }
+   }
+  },
+  "RQ4 recall, structural touch, by repository [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": 0.84611,
+     "ci": [
+      0.82138,
+      0.86995
+     ]
+    },
+    "repaired": {
+     "est": 0.84766,
+     "ci": [
+      0.82324,
+      0.87118
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.93552,
+     "ci": [
+      0.89453,
+      0.97076
+     ]
+    },
+    "repaired": {
+     "est": 0.9408,
+     "ci": [
+      0.90263,
+      0.97353
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.99303,
+     "ci": [
+      0.98321,
+      0.99901
+     ]
+    },
+    "repaired": {
+     "est": 0.99303,
+     "ci": [
+      0.98321,
+      0.99901
+     ]
+    }
+   }
+  },
+  "RQ4 recall, check every 50 commits [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": 0.94576,
+     "ci": [
+      0.91422,
+      0.96574
+     ]
+    },
+    "repaired": {
+     "est": 0.95963,
+     "ci": [
+      0.93079,
+      0.97577
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.933,
+     "ci": [
+      0.89993,
+      0.95126
+     ]
+    },
+    "repaired": {
+     "est": 0.94422,
+     "ci": [
+      0.91124,
+      0.95776
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.94588,
+     "ci": [
+      0.92127,
+      0.96219
+     ]
+    },
+    "repaired": {
+     "est": 0.94579,
+     "ci": [
+      0.92119,
+      0.96211
+     ]
+    }
+   }
+  },
+  "RQ4 recall, check every 50 commits, by repository [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": 0.71335,
+     "ci": [
+      0.68452,
+      0.74157
+     ]
+    },
+    "repaired": {
+     "est": 0.72112,
+     "ci": [
+      0.69286,
+      0.74876
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.7014,
+     "ci": [
+      0.63444,
+      0.76548
+     ]
+    },
+    "repaired": {
+     "est": 0.70349,
+     "ci": [
+      0.6379,
+      0.76624
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.66448,
+     "ci": [
+      0.6165,
+      0.71119
+     ]
+    },
+    "repaired": {
+     "est": 0.66504,
+     "ci": [
+      0.6174,
+      0.71141
+     ]
+    }
+   }
+  },
+  "RQ4 recall, 30-day time-to-live [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": 0.77589,
+     "ci": [
+      0.70926,
+      0.82333
+     ]
+    },
+    "repaired": {
+     "est": 0.82509,
+     "ci": [
+      0.79884,
+      0.84589
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.76369,
+     "ci": [
+      0.62573,
+      0.8628
+     ]
+    },
+    "repaired": {
+     "est": 0.78801,
+     "ci": [
+      0.66058,
+      0.85893
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.85709,
+     "ci": [
+      0.80504,
+      0.89679
+     ]
+    },
+    "repaired": {
+     "est": 0.85621,
+     "ci": [
+      0.80404,
+      0.89595
+     ]
+    }
+   }
+  },
+  "RQ4 recall, 30-day time-to-live, by repository [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": 0.67889,
+     "ci": [
+      0.64982,
+      0.70744
+     ]
+    },
+    "repaired": {
+     "est": 0.69099,
+     "ci": [
+      0.66271,
+      0.71873
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.70071,
+     "ci": [
+      0.63222,
+      0.76625
+     ]
+    },
+    "repaired": {
+     "est": 0.69833,
+     "ci": [
+      0.6307,
+      0.76315
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.77713,
+     "ci": [
+      0.73737,
+      0.81501
+     ]
+    },
+    "repaired": {
+     "est": 0.77615,
+     "ci": [
+      0.73643,
+      0.81399
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 30 days [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": -0.40955,
+     "ci": [
+      -0.47397,
+      -0.32868
+     ]
+    },
+    "repaired": {
+     "est": -0.40955,
+     "ci": [
+      -0.47397,
+      -0.32868
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.05133,
+     "ci": [
+      0.01692,
+      0.08683
+     ]
+    },
+    "repaired": {
+     "est": 0.05133,
+     "ci": [
+      0.01692,
+      0.08683
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.22593,
+     "ci": [
+      0.17492,
+      0.29017
+     ]
+    },
+    "repaired": {
+     "est": 0.22593,
+     "ci": [
+      0.17492,
+      0.29017
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 30 days, by repository [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": -0.44445,
+     "ci": [
+      -0.45737,
+      -0.43148
+     ]
+    },
+    "repaired": {
+     "est": -0.44445,
+     "ci": [
+      -0.45737,
+      -0.43148
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -0.12418,
+     "ci": [
+      -0.14519,
+      -0.10323
+     ]
+    },
+    "repaired": {
+     "est": -0.12418,
+     "ci": [
+      -0.14519,
+      -0.10323
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.25164,
+     "ci": [
+      0.22827,
+      0.27499
+     ]
+    },
+    "repaired": {
+     "est": 0.25164,
+     "ci": [
+      0.22827,
+      0.27499
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 90 days [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": -0.13822,
+     "ci": [
+      -0.20371,
+      -0.07467
+     ]
+    },
+    "repaired": {
+     "est": -0.13822,
+     "ci": [
+      -0.20371,
+      -0.07467
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.30211,
+     "ci": [
+      0.25701,
+      0.34657
+     ]
+    },
+    "repaired": {
+     "est": 0.30211,
+     "ci": [
+      0.25701,
+      0.34657
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.52654,
+     "ci": [
+      0.47134,
+      0.57579
+     ]
+    },
+    "repaired": {
+     "est": 0.52654,
+     "ci": [
+      0.47134,
+      0.57579
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 90 days, by repository [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": -0.22071,
+     "ci": [
+      -0.23407,
+      -0.20738
+     ]
+    },
+    "repaired": {
+     "est": -0.22071,
+     "ci": [
+      -0.23407,
+      -0.20738
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.10394,
+     "ci": [
+      0.08192,
+      0.12586
+     ]
+    },
+    "repaired": {
+     "est": 0.10394,
+     "ci": [
+      0.08192,
+      0.12586
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.50238,
+     "ci": [
+      0.47712,
+      0.52739
+     ]
+    },
+    "repaired": {
+     "est": 0.50238,
+     "ci": [
+      0.47712,
+      0.52739
+     ]
+    }
+   }
+  },
+  "RQ4 checks per use, structural trigger minus 7-day time-to-live [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": 0.0078,
+     "ci": [
+      0.00184,
+      0.01515
+     ]
+    },
+    "repaired": {
+     "est": 0.00774,
+     "ci": [
+      0.0018,
+      0.01504
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.05126,
+     "ci": [
+      0.04014,
+      0.06448
+     ]
+    },
+    "repaired": {
+     "est": 0.05116,
+     "ci": [
+      0.04007,
+      0.06436
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.14878,
+     "ci": [
+      0.11138,
+      0.19556
+     ]
+    },
+    "repaired": {
+     "est": 0.14877,
+     "ci": [
+      0.11137,
+      0.19554
+     ]
+    }
+   }
+  },
+  "RQ4 checks per use, structural trigger minus 7-day time-to-live, by repository [uses: agent_or_bot]": {
+   "path": {
+    "plan": {
+     "est": -0.10297,
+     "ci": [
+      -0.11255,
+      -0.09342
+     ]
+    },
+    "repaired": {
+     "est": -0.10307,
+     "ci": [
+      -0.11264,
+      -0.09353
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.00245,
+     "ci": [
+      -0.0095,
+      0.01443
+     ]
+    },
+    "repaired": {
+     "est": 0.00245,
+     "ci": [
+      -0.00951,
+      0.01443
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.17174,
+     "ci": [
+      0.15399,
+      0.18953
+     ]
+    },
+    "repaired": {
+     "est": 0.17169,
+     "ci": [
+      0.15393,
+      0.18947
+     ]
+    }
+   }
+  },
+  "RQ4 stale uses per 1,000 [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": 11.35017,
+     "ci": [
+      9.94903,
+      12.85265
+     ]
+    },
+    "repaired": {
+     "est": 12.40316,
+     "ci": [
+      10.84051,
+      14.0854
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 6.67119,
+     "ci": [
+      5.12915,
+      8.35862
+     ]
+    },
+    "repaired": {
+     "est": 7.30981,
+     "ci": [
+      5.43258,
+      9.50457
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 86.56641,
+     "ci": [
+      74.54304,
+      99.11051
+     ]
+    },
+    "repaired": {
+     "est": 87.00874,
+     "ci": [
+      74.96544,
+      99.57108
+     ]
+    }
+   }
+  },
+  "RQ4 stale uses per 1,000, by repository [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": 11.72661,
+     "ci": [
+      10.13689,
+      13.44095
+     ]
+    },
+    "repaired": {
+     "est": 12.43769,
+     "ci": [
+      10.81314,
+      14.18408
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 6.19193,
+     "ci": [
+      4.43155,
+      8.21732
+     ]
+    },
+    "repaired": {
+     "est": 6.56656,
+     "ci": [
+      4.75034,
+      8.64106
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 88.48604,
+     "ci": [
+      76.98224,
+      100.41751
+     ]
+    },
+    "repaired": {
+     "est": 89.08107,
+     "ci": [
+      77.55111,
+      101.03604
+     ]
+    }
+   }
+  },
+  "RQ4 recall, file older than 30 days [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": 0.75626,
+     "ci": [
+      0.71666,
+      0.79164
+     ]
+    },
+    "repaired": {
+     "est": 0.7696,
+     "ci": [
+      0.73216,
+      0.80276
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.79124,
+     "ci": [
+      0.70802,
+      0.86174
+     ]
+    },
+    "repaired": {
+     "est": 0.80316,
+     "ci": [
+      0.7207,
+      0.86909
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.86658,
+     "ci": [
+      0.83293,
+      0.89722
+     ]
+    },
+    "repaired": {
+     "est": 0.86732,
+     "ci": [
+      0.83385,
+      0.89781
+     ]
+    }
+   }
+  },
+  "RQ4 recall, file older than 30 days, by repository [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": 0.72592,
+     "ci": [
+      0.7006,
+      0.75073
+     ]
+    },
+    "repaired": {
+     "est": 0.73187,
+     "ci": [
+      0.70709,
+      0.75615
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.75924,
+     "ci": [
+      0.70009,
+      0.81544
+     ]
+    },
+    "repaired": {
+     "est": 0.76383,
+     "ci": [
+      0.70625,
+      0.81853
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.86733,
+     "ci": [
+      0.8359,
+      0.89673
+     ]
+    },
+    "repaired": {
+     "est": 0.86777,
+     "ci": [
+      0.83643,
+      0.89708
+     ]
+    }
+   }
+  },
+  "RQ4 recall, structural touch [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": 0.87841,
+     "ci": [
+      0.85382,
+      0.9011
+     ]
+    },
+    "repaired": {
+     "est": 0.88283,
+     "ci": [
+      0.85874,
+      0.90483
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.95373,
+     "ci": [
+      0.90999,
+      0.98605
+     ]
+    },
+    "repaired": {
+     "est": 0.95715,
+     "ci": [
+      0.91585,
+      0.98669
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.99507,
+     "ci": [
+      0.98874,
+      0.99911
+     ]
+    },
+    "repaired": {
+     "est": 0.9951,
+     "ci": [
+      0.9888,
+      0.99911
+     ]
+    }
+   }
+  },
+  "RQ4 recall, structural touch, by repository [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": 0.84954,
+     "ci": [
+      0.82733,
+      0.87099
+     ]
+    },
+    "repaired": {
+     "est": 0.85251,
+     "ci": [
+      0.83081,
+      0.87345
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.94908,
+     "ci": [
+      0.91388,
+      0.97875
+     ]
+    },
+    "repaired": {
+     "est": 0.94505,
+     "ci": [
+      0.90922,
+      0.97564
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.99396,
+     "ci": [
+      0.98683,
+      0.99909
+     ]
+    },
+    "repaired": {
+     "est": 0.99398,
+     "ci": [
+      0.98688,
+      0.9991
+     ]
+    }
+   }
+  },
+  "RQ4 recall, check every 50 commits [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": 0.72793,
+     "ci": [
+      0.68352,
+      0.77022
+     ]
+    },
+    "repaired": {
+     "est": 0.735,
+     "ci": [
+      0.69022,
+      0.77688
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.74603,
+     "ci": [
+      0.6521,
+      0.82981
+     ]
+    },
+    "repaired": {
+     "est": 0.76482,
+     "ci": [
+      0.66722,
+      0.84682
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.69846,
+     "ci": [
+      0.64797,
+      0.7448
+     ]
+    },
+    "repaired": {
+     "est": 0.69991,
+     "ci": [
+      0.64971,
+      0.74601
+     ]
+    }
+   }
+  },
+  "RQ4 recall, check every 50 commits, by repository [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": 0.6859,
+     "ci": [
+      0.65879,
+      0.71255
+     ]
+    },
+    "repaired": {
+     "est": 0.68944,
+     "ci": [
+      0.66287,
+      0.71556
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.72656,
+     "ci": [
+      0.66493,
+      0.78535
+     ]
+    },
+    "repaired": {
+     "est": 0.73389,
+     "ci": [
+      0.67397,
+      0.79099
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.62165,
+     "ci": [
+      0.57472,
+      0.66773
+     ]
+    },
+    "repaired": {
+     "est": 0.62269,
+     "ci": [
+      0.57587,
+      0.66866
+     ]
+    }
+   }
+  },
+  "RQ4 recall, 30-day time-to-live [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": 0.74381,
+     "ci": [
+      0.70377,
+      0.77997
+     ]
+    },
+    "repaired": {
+     "est": 0.75515,
+     "ci": [
+      0.71738,
+      0.78889
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.77676,
+     "ci": [
+      0.70267,
+      0.84239
+     ]
+    },
+    "repaired": {
+     "est": 0.78963,
+     "ci": [
+      0.71423,
+      0.85238
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.85583,
+     "ci": [
+      0.82486,
+      0.88333
+     ]
+    },
+    "repaired": {
+     "est": 0.85597,
+     "ci": [
+      0.82516,
+      0.88332
+     ]
+    }
+   }
+  },
+  "RQ4 recall, 30-day time-to-live, by repository [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": 0.70548,
+     "ci": [
+      0.68042,
+      0.73005
+     ]
+    },
+    "repaired": {
+     "est": 0.70973,
+     "ci": [
+      0.68519,
+      0.73379
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.7447,
+     "ci": [
+      0.68708,
+      0.79945
+     ]
+    },
+    "repaired": {
+     "est": 0.74268,
+     "ci": [
+      0.68574,
+      0.79686
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.8075,
+     "ci": [
+      0.77128,
+      0.84189
+     ]
+    },
+    "repaired": {
+     "est": 0.80752,
+     "ci": [
+      0.77141,
+      0.8418
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 30 days [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": -0.39882,
+     "ci": [
+      -0.42084,
+      -0.37603
+     ]
+    },
+    "repaired": {
+     "est": -0.39882,
+     "ci": [
+      -0.42084,
+      -0.37603
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.04031,
+     "ci": [
+      0.01682,
+      0.06372
+     ]
+    },
+    "repaired": {
+     "est": 0.04031,
+     "ci": [
+      0.01682,
+      0.06372
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.24661,
+     "ci": [
+      0.22131,
+      0.27208
+     ]
+    },
+    "repaired": {
+     "est": 0.24661,
+     "ci": [
+      0.22131,
+      0.27208
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 30 days, by repository [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": -0.41383,
+     "ci": [
+      -0.42469,
+      -0.40295
+     ]
+    },
+    "repaired": {
+     "est": -0.41383,
+     "ci": [
+      -0.42469,
+      -0.40295
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -0.10174,
+     "ci": [
+      -0.12013,
+      -0.08338
+     ]
+    },
+    "repaired": {
+     "est": -0.10174,
+     "ci": [
+      -0.12013,
+      -0.08338
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.25298,
+     "ci": [
+      0.23209,
+      0.27387
+     ]
+    },
+    "repaired": {
+     "est": 0.25298,
+     "ci": [
+      0.23209,
+      0.27387
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 90 days [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": -0.12723,
+     "ci": [
+      -0.14661,
+      -0.10853
+     ]
+    },
+    "repaired": {
+     "est": -0.12723,
+     "ci": [
+      -0.14661,
+      -0.10853
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.30614,
+     "ci": [
+      0.28265,
+      0.33036
+     ]
+    },
+    "repaired": {
+     "est": 0.30614,
+     "ci": [
+      0.28265,
+      0.33036
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.5204,
+     "ci": [
+      0.49662,
+      0.54424
+     ]
+    },
+    "repaired": {
+     "est": 0.5204,
+     "ci": [
+      0.49662,
+      0.54424
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 90 days, by repository [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": -0.16441,
+     "ci": [
+      -0.17453,
+      -0.15431
+     ]
+    },
+    "repaired": {
+     "est": -0.16441,
+     "ci": [
+      -0.17453,
+      -0.15431
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.15191,
+     "ci": [
+      0.13374,
+      0.17004
+     ]
+    },
+    "repaired": {
+     "est": 0.15191,
+     "ci": [
+      0.13374,
+      0.17004
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.52432,
+     "ci": [
+      0.50389,
+      0.54458
+     ]
+    },
+    "repaired": {
+     "est": 0.52432,
+     "ci": [
+      0.50389,
+      0.54458
+     ]
+    }
+   }
+  },
+  "RQ4 checks per use, structural trigger minus 7-day time-to-live [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": -0.17641,
+     "ci": [
+      -0.19487,
+      -0.15707
+     ]
+    },
+    "repaired": {
+     "est": -0.1765,
+     "ci": [
+      -0.19495,
+      -0.15717
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -0.06409,
+     "ci": [
+      -0.08026,
+      -0.04754
+     ]
+    },
+    "repaired": {
+     "est": -0.06424,
+     "ci": [
+      -0.08041,
+      -0.0477
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.02754,
+     "ci": [
+      0.01138,
+      0.04388
+     ]
+    },
+    "repaired": {
+     "est": 0.02749,
+     "ci": [
+      0.01134,
+      0.04382
+     ]
+    }
+   }
+  },
+  "RQ4 checks per use, structural trigger minus 7-day time-to-live, by repository [uses: uniform]": {
+   "path": {
+    "plan": {
+     "est": -0.21834,
+     "ci": [
+      -0.22587,
+      -0.21082
+     ]
+    },
+    "repaired": {
+     "est": -0.21834,
+     "ci": [
+      -0.22588,
+      -0.21082
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -0.1144,
+     "ci": [
+      -0.12402,
+      -0.10479
+     ]
+    },
+    "repaired": {
+     "est": -0.11446,
+     "ci": [
+      -0.12408,
+      -0.10485
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.02301,
+     "ci": [
+      0.01083,
+      0.03527
+     ]
+    },
+    "repaired": {
+     "est": 0.02289,
+     "ci": [
+      0.01071,
+      0.03515
+     ]
+    }
+   }
+  },
+  "RQ4 stale uses per 1,000 [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 7.5077,
+     "ci": [
+      4.59234,
+      10.94339
+     ]
+    },
+    "repaired": {
+     "est": 8.44371,
+     "ci": [
+      5.33755,
+      12.03031
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 7.92821,
+     "ci": [
+      3.65557,
+      13.9702
+     ]
+    },
+    "repaired": {
+     "est": 8.59734,
+     "ci": [
+      4.11995,
+      14.85274
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 49.58464,
+     "ci": [
+      28.41802,
+      73.25284
+     ]
+    },
+    "repaired": {
+     "est": 49.58464,
+     "ci": [
+      28.41802,
+      73.25284
+     ]
+    }
+   }
+  },
+  "RQ4 stale uses per 1,000, by repository [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 7.57238,
+     "ci": [
+      5.52926,
+      9.9012
+     ]
+    },
+    "repaired": {
+     "est": 8.04974,
+     "ci": [
+      5.97003,
+      10.4086
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 6.88558,
+     "ci": [
+      3.97038,
+      10.31541
+     ]
+    },
+    "repaired": {
+     "est": 7.1844,
+     "ci": [
+      4.2316,
+      10.64458
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 33.17681,
+     "ci": [
+      23.71682,
+      43.50587
+     ]
+    },
+    "repaired": {
+     "est": 33.17681,
+     "ci": [
+      23.71682,
+      43.50587
+     ]
+    }
+   }
+  },
+  "RQ4 recall, file older than 30 days [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 0.61826,
+     "ci": [
+      0.42074,
+      0.8198
+     ]
+    },
+    "repaired": {
+     "est": 0.6411,
+     "ci": [
+      0.45544,
+      0.82185
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.81252,
+     "ci": [
+      0.61089,
+      0.92119
+     ]
+    },
+    "repaired": {
+     "est": 0.81206,
+     "ci": [
+      0.6331,
+      0.91427
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.72045,
+     "ci": [
+      0.47446,
+      0.89611
+     ]
+    },
+    "repaired": {
+     "est": 0.72045,
+     "ci": [
+      0.47446,
+      0.89611
+     ]
+    }
+   }
+  },
+  "RQ4 recall, file older than 30 days, by repository [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 0.53387,
+     "ci": [
+      0.48009,
+      0.58729
+     ]
+    },
+    "repaired": {
+     "est": 0.53487,
+     "ci": [
+      0.48183,
+      0.58754
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.51658,
+     "ci": [
+      0.41092,
+      0.62141
+     ]
+    },
+    "repaired": {
+     "est": 0.52491,
+     "ci": [
+      0.41963,
+      0.62915
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.70601,
+     "ci": [
+      0.61528,
+      0.79186
+     ]
+    },
+    "repaired": {
+     "est": 0.70601,
+     "ci": [
+      0.61528,
+      0.79186
+     ]
+    }
+   }
+  },
+  "RQ4 recall, structural touch [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 0.95471,
+     "ci": [
+      0.90883,
+      0.98147
+     ]
+    },
+    "repaired": {
+     "est": 0.96129,
+     "ci": [
+      0.92394,
+      0.98438
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.98893,
+     "ci": [
+      0.96735,
+      0.99803
+     ]
+    },
+    "repaired": {
+     "est": 0.98979,
+     "ci": [
+      0.97063,
+      0.99819
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.99464,
+     "ci": [
+      0.98573,
+      0.99901
+     ]
+    },
+    "repaired": {
+     "est": 0.99464,
+     "ci": [
+      0.98573,
+      0.99901
+     ]
+    }
+   }
+  },
+  "RQ4 recall, structural touch, by repository [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 0.93748,
+     "ci": [
+      0.90913,
+      0.96283
+     ]
+    },
+    "repaired": {
+     "est": 0.93424,
+     "ci": [
+      0.90523,
+      0.96026
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.9645,
+     "ci": [
+      0.91752,
+      0.99807
+     ]
+    },
+    "repaired": {
+     "est": 0.96501,
+     "ci": [
+      0.9187,
+      0.99809
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.98055,
+     "ci": [
+      0.95809,
+      0.99591
+     ]
+    },
+    "repaired": {
+     "est": 0.98055,
+     "ci": [
+      0.95809,
+      0.99591
+     ]
+    }
+   }
+  },
+  "RQ4 recall, check every 50 commits [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 0.92457,
+     "ci": [
+      0.88839,
+      0.94776
+     ]
+    },
+    "repaired": {
+     "est": 0.93059,
+     "ci": [
+      0.90025,
+      0.95052
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.93377,
+     "ci": [
+      0.882,
+      0.95733
+     ]
+    },
+    "repaired": {
+     "est": 0.93624,
+     "ci": [
+      0.89298,
+      0.95755
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.92463,
+     "ci": [
+      0.87767,
+      0.94959
+     ]
+    },
+    "repaired": {
+     "est": 0.92463,
+     "ci": [
+      0.87767,
+      0.94959
+     ]
+    }
+   }
+  },
+  "RQ4 recall, check every 50 commits, by repository [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 0.48913,
+     "ci": [
+      0.43708,
+      0.54091
+     ]
+    },
+    "repaired": {
+     "est": 0.49072,
+     "ci": [
+      0.43911,
+      0.54207
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.47608,
+     "ci": [
+      0.375,
+      0.5767
+     ]
+    },
+    "repaired": {
+     "est": 0.4929,
+     "ci": [
+      0.39207,
+      0.59278
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.58625,
+     "ci": [
+      0.49775,
+      0.67174
+     ]
+    },
+    "repaired": {
+     "est": 0.58625,
+     "ci": [
+      0.49775,
+      0.67174
+     ]
+    }
+   }
+  },
+  "RQ4 recall, 30-day time-to-live [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 0.55694,
+     "ci": [
+      0.37008,
+      0.74245
+     ]
+    },
+    "repaired": {
+     "est": 0.58208,
+     "ci": [
+      0.40628,
+      0.74833
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.76777,
+     "ci": [
+      0.56378,
+      0.87523
+     ]
+    },
+    "repaired": {
+     "est": 0.7708,
+     "ci": [
+      0.5906,
+      0.87073
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.64367,
+     "ci": [
+      0.41202,
+      0.82096
+     ]
+    },
+    "repaired": {
+     "est": 0.64367,
+     "ci": [
+      0.41202,
+      0.82096
+     ]
+    }
+   }
+  },
+  "RQ4 recall, 30-day time-to-live, by repository [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 0.38524,
+     "ci": [
+      0.33719,
+      0.43362
+     ]
+    },
+    "repaired": {
+     "est": 0.39778,
+     "ci": [
+      0.35009,
+      0.44573
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.38127,
+     "ci": [
+      0.28577,
+      0.47861
+     ]
+    },
+    "repaired": {
+     "est": 0.3915,
+     "ci": [
+      0.29545,
+      0.48918
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.48053,
+     "ci": [
+      0.38814,
+      0.57252
+     ]
+    },
+    "repaired": {
+     "est": 0.48053,
+     "ci": [
+      0.38814,
+      0.57252
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 30 days [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": -0.36186,
+     "ci": [
+      -0.40686,
+      -0.31364
+     ]
+    },
+    "repaired": {
+     "est": -0.36186,
+     "ci": [
+      -0.40686,
+      -0.31364
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.09643,
+     "ci": [
+      -0.00108,
+      0.1854
+     ]
+    },
+    "repaired": {
+     "est": 0.09643,
+     "ci": [
+      -0.00108,
+      0.1854
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.4061,
+     "ci": [
+      0.33813,
+      0.48155
+     ]
+    },
+    "repaired": {
+     "est": 0.4061,
+     "ci": [
+      0.33813,
+      0.48155
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 30 days, by repository [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": -0.37301,
+     "ci": [
+      -0.38741,
+      -0.35858
+     ]
+    },
+    "repaired": {
+     "est": -0.37301,
+     "ci": [
+      -0.38741,
+      -0.35858
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": -0.00621,
+     "ci": [
+      -0.03181,
+      0.0193
+     ]
+    },
+    "repaired": {
+     "est": -0.00621,
+     "ci": [
+      -0.03181,
+      0.0193
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.37719,
+     "ci": [
+      0.34903,
+      0.40515
+     ]
+    },
+    "repaired": {
+     "est": 0.37719,
+     "ci": [
+      0.34903,
+      0.40515
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 90 days [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": -0.06762,
+     "ci": [
+      -0.10834,
+      -0.03007
+     ]
+    },
+    "repaired": {
+     "est": -0.06762,
+     "ci": [
+      -0.10834,
+      -0.03007
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.39002,
+     "ci": [
+      0.28101,
+      0.49208
+     ]
+    },
+    "repaired": {
+     "est": 0.39002,
+     "ci": [
+      0.28101,
+      0.49208
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.72672,
+     "ci": [
+      0.67422,
+      0.77712
+     ]
+    },
+    "repaired": {
+     "est": 0.72672,
+     "ci": [
+      0.67422,
+      0.77712
+     ]
+    }
+   }
+  },
+  "RQ4 false-alarm rate, structural touch minus age limit of 90 days, by repository [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": -0.12543,
+     "ci": [
+      -0.13785,
+      -0.11306
+     ]
+    },
+    "repaired": {
+     "est": -0.12543,
+     "ci": [
+      -0.13785,
+      -0.11306
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.22952,
+     "ci": [
+      0.2045,
+      0.25444
+     ]
+    },
+    "repaired": {
+     "est": 0.22952,
+     "ci": [
+      0.2045,
+      0.25444
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.62394,
+     "ci": [
+      0.5976,
+      0.64988
+     ]
+    },
+    "repaired": {
+     "est": 0.62394,
+     "ci": [
+      0.5976,
+      0.64988
+     ]
+    }
+   }
+  },
+  "RQ4 checks per use, structural trigger minus 7-day time-to-live [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 0.0234,
+     "ci": [
+      0.01744,
+      0.03096
+     ]
+    },
+    "repaired": {
+     "est": 0.0234,
+     "ci": [
+      0.01743,
+      0.03098
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.04038,
+     "ci": [
+      0.03168,
+      0.05287
+     ]
+    },
+    "repaired": {
+     "est": 0.04034,
+     "ci": [
+      0.03165,
+      0.05281
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.10612,
+     "ci": [
+      0.08765,
+      0.12751
+     ]
+    },
+    "repaired": {
+     "est": 0.10612,
+     "ci": [
+      0.08765,
+      0.12751
+     ]
+    }
+   }
+  },
+  "RQ4 checks per use, structural trigger minus 7-day time-to-live, by repository [README and CONTRIBUTING]": {
+   "path": {
+    "plan": {
+     "est": 0.01132,
+     "ci": [
+      0.00319,
+      0.01951
+     ]
+    },
+    "repaired": {
+     "est": 0.01133,
+     "ci": [
+      0.00321,
+      0.01953
+     ]
+    }
+   },
+   "command": {
+    "plan": {
+     "est": 0.07329,
+     "ci": [
+      0.06204,
+      0.08468
+     ]
+    },
+    "repaired": {
+     "est": 0.07326,
+     "ci": [
+      0.06201,
+      0.08466
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.16867,
+     "ci": [
+      0.15163,
+      0.18603
+     ]
+    },
+    "repaired": {
+     "est": 0.16867,
+     "ci": [
+      0.15163,
+      0.18603
+     ]
+    }
+   }
+  },
+  "RQ2 hazard ratio against path claims": {
+   "command": {
+    "plan": {
+     "est": 0.5861,
+     "ci": [
+      0.4722,
+      0.7273
+     ]
+    },
+    "repaired": {
+     "est": 0.5826,
+     "ci": [
+      0.4731,
+      0.7174
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 5.4589,
+     "ci": [
+      4.5005,
+      6.6214
+     ]
+    },
+    "repaired": {
+     "est": 5.214,
+     "ci": [
+      4.3046,
+      6.3155
+     ]
+    }
+   }
+  },
+  "RQ2 hazard ratio against path claims, inside repositories": {
+   "command": {
+    "plan": {
+     "est": 0.5893,
+     "ci": [
+      0.4785,
+      0.7259
+     ]
+    },
+    "repaired": {
+     "est": 0.5867,
+     "ci": [
+      0.4785,
+      0.7194
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 6.384,
+     "ci": [
+      5.1526,
+      7.9097
+     ]
+    },
+    "repaired": {
+     "est": 6.0238,
+     "ci": [
+      4.8473,
+      7.4859
+     ]
+    }
+   }
+  },
+  "RQ3 hazard ratio of repair against path claims": {
+   "command": {
+    "plan": {
+     "est": 0.9947,
+     "ci": [
+      0.7484,
+      1.3221
+     ]
+    },
+    "repaired": {
+     "est": 0.9971,
+     "ci": [
+      0.7507,
+      1.3244
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.6387,
+     "ci": [
+      0.516,
+      0.7906
+     ]
+    },
+    "repaired": {
+     "est": 0.6426,
+     "ci": [
+      0.5201,
+      0.7939
+     ]
+    }
+   }
+  },
+  "RQ3 hazard ratio of repair against path claims, without the age of the file": {
+   "command": {
+    "plan": {
+     "est": 0.9456,
+     "ci": [
+      0.7181,
+      1.2452
+     ]
+    },
+    "repaired": {
+     "est": 0.9478,
+     "ci": [
+      0.7202,
+      1.2474
+     ]
+    }
+   },
+   "version": {
+    "plan": {
+     "est": 0.6024,
+     "ci": [
+      0.4797,
+      0.7565
+     ]
+    },
+    "repaired": {
+     "est": 0.607,
+     "ci": [
+      0.4841,
+      0.7611
+     ]
+    }
+   }
+  }
+ },
+ "still wrong after a year": {
+  "path": {
+   "plan": {
+    "est": 0.00999,
+    "ci": [
+     0.00803,
+     0.01205
+    ]
+   },
+   "repaired": {
+    "est": 0.01083,
+    "ci": [
+     0.00837,
+     0.01396
+    ]
+   }
+  },
+  "command": {
+   "plan": {
+    "est": 0.00721,
+    "ci": [
+     0.0035,
+     0.01283
+    ]
+   },
+   "repaired": {
+    "est": 0.00744,
+    "ci": [
+     0.00366,
+     0.01304
+    ]
+   }
+  },
+  "version": {
+   "plan": {
+    "est": 0.08949,
+    "ci": [
+     0.06979,
+     0.11155
+    ]
+   },
+   "repaired": {
+    "est": 0.0896,
+    "ci": [
+     0.06984,
+     0.11162
+    ]
+   }
+  }
+ },
+ "corrected in the same commit": {
+  "path": {
+   "2025Q4": {
+    "plan": {
+     "est": 0.38062,
+     "ci": [
+      0.27513,
+      0.48495
+     ],
+     "k": 271,
+     "n": 712
+    },
+    "repaired": {
+     "est": 0.35825,
+     "ci": [
+      0.24989,
+      0.46864
+     ],
+     "k": 278,
+     "n": 776
+    }
+   },
+   "2026Q1": {
+    "plan": {
+     "est": 0.49589,
+     "ci": [
+      0.41285,
+      0.57989
+     ],
+     "k": 1145,
+     "n": 2309
+    },
+    "repaired": {
+     "est": 0.49626,
+     "ci": [
+      0.41553,
+      0.57743
+     ],
+     "k": 1194,
+     "n": 2406
+    }
+   },
+   "2026Q2": {
+    "plan": {
+     "est": 0.55095,
+     "ci": [
+      0.48274,
+      0.61626
+     ],
+     "k": 1449,
+     "n": 2630
+    },
+    "repaired": {
+     "est": 0.56093,
+     "ci": [
+      0.4944,
+      0.62474
+     ],
+     "k": 1588,
+     "n": 2831
+    }
+   },
+   "2026Q3": {
+    "plan": {
+     "est": 0.70672,
+     "ci": [
+      0.65377,
+      0.76097
+     ],
+     "k": 2294,
+     "n": 3246
+    },
+    "repaired": {
+     "est": 0.71324,
+     "ci": [
+      0.66185,
+      0.76579
+     ],
+     "k": 2435,
+     "n": 3414
+    }
+   },
+   "2026Q4": {
+    "plan": {
+     "est": 0.85295,
+     "ci": [
+      0.81687,
+      0.88423
+     ],
+     "k": 3834,
+     "n": 4495
+    },
+    "repaired": {
+     "est": 0.85626,
+     "ci": [
+      0.82196,
+      0.88616
+     ],
+     "k": 4009,
+     "n": 4682
+    }
+   }
+  },
+  "command": {
+   "2025Q4": {
+    "plan": {
+     "est": 0.5814,
+     "ci": [
+      0.41476,
+      0.71668
+     ],
+     "k": 125,
+     "n": 215
+    },
+    "repaired": {
+     "est": 0.55507,
+     "ci": [
+      0.38184,
+      0.70591
+     ],
+     "k": 126,
+     "n": 227
+    }
+   },
+   "2026Q1": {
+    "plan": {
+     "est": 0.55939,
+     "ci": [
+      0.41326,
+      0.70511
+     ],
+     "k": 146,
+     "n": 261
+    },
+    "repaired": {
+     "est": 0.55431,
+     "ci": [
+      0.41129,
+      0.69678
+     ],
+     "k": 148,
+     "n": 267
+    }
+   },
+   "2026Q2": {
+    "plan": {
+     "est": 0.63585,
+     "ci": [
+      0.49984,
+      0.76125
+     ],
+     "k": 227,
+     "n": 357
+    },
+    "repaired": {
+     "est": 0.6351,
+     "ci": [
+      0.49978,
+      0.75985
+     ],
+     "k": 228,
+     "n": 359
+    }
+   },
+   "2026Q3": {
+    "plan": {
+     "est": 0.79412,
+     "ci": [
+      0.69314,
+      0.87195
+     ],
+     "k": 270,
+     "n": 340
+    },
+    "repaired": {
+     "est": 0.79037,
+     "ci": [
+      0.69217,
+      0.86653
+     ],
+     "k": 279,
+     "n": 353
+    }
+   },
+   "2026Q4": {
+    "plan": {
+     "est": 0.89356,
+     "ci": [
+      0.82369,
+      0.94423
+     ],
+     "k": 361,
+     "n": 404
+    },
+    "repaired": {
+     "est": 0.89671,
+     "ci": [
+      0.829,
+      0.94529
+     ],
+     "k": 382,
+     "n": 426
+    }
+   }
+  },
+  "version": {
+   "2025Q4": {
+    "plan": {
+     "est": 0.23636,
+     "ci": [
+      0.13383,
+      0.34786
+     ],
+     "k": 26,
+     "n": 110
+    },
+    "repaired": {
+     "est": 0.23636,
+     "ci": [
+      0.13383,
+      0.34786
+     ],
+     "k": 26,
+     "n": 110
+    }
+   },
+   "2026Q1": {
+    "plan": {
+     "est": 0.20261,
+     "ci": [
+      0.12694,
+      0.28846
+     ],
+     "k": 31,
+     "n": 153
+    },
+    "repaired": {
+     "est": 0.20261,
+     "ci": [
+      0.12694,
+      0.28846
+     ],
+     "k": 31,
+     "n": 153
+    }
+   },
+   "2026Q2": {
+    "plan": {
+     "est": 0.26943,
+     "ci": [
+      0.18207,
+      0.36001
+     ],
+     "k": 52,
+     "n": 193
+    },
+    "repaired": {
+     "est": 0.26943,
+     "ci": [
+      0.18207,
+      0.36001
+     ],
+     "k": 52,
+     "n": 193
+    }
+   },
+   "2026Q3": {
+    "plan": {
+     "est": 0.447,
+     "ci": [
+      0.34827,
+      0.55144
+     ],
+     "k": 97,
+     "n": 217
+    },
+    "repaired": {
+     "est": 0.43779,
+     "ci": [
+      0.34143,
+      0.53997
+     ],
+     "k": 95,
+     "n": 217
+    }
+   },
+   "2026Q4": {
+    "plan": {
+     "est": 0.69261,
+     "ci": [
+      0.61455,
+      0.76568
+     ],
+     "k": 178,
+     "n": 257
+    },
+    "repaired": {
+     "est": 0.68872,
+     "ci": [
+      0.6111,
+      0.76148
+     ],
+     "k": 177,
+     "n": 257
+    }
+   }
+  }
+ },
+ "gone stale": {
+  "path": {
+   "plan": 4619,
+   "repaired": 4849
+  },
+  "command": {
+   "plan": 492,
+   "repaired": 513
+  },
+  "version": {
+   "plan": 583,
+   "repaired": 587
+  }
+ }
+}

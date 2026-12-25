@@ -1,0 +1,478 @@
+{
+ "added": "added on 25 December 2026, after the results were known, in answer to a review (LOOKS-AFTER-REVIEW-3.md)",
+ "readers": {
+  "A": "claude-sonnet-5-6",
+  "B": "claude-opus-5-6, the model that finished the program",
+  "third": "claude-haiku-5-5"
+ },
+ "agreement": {
+  "items": 180,
+  "same_answer": 179,
+  "kappa": 0.9814,
+  "same_answer_on_corrections": 149,
+  "kappa_on_corrections": 0.7976
+ },
+ "each_pass_alone": {
+  "A": {
+   "put_right": 148,
+   "of": 150,
+   "by_quarter": {
+    "2025Q4": 29,
+    "2026Q1": 30,
+    "2026Q2": 30,
+    "2026Q3": 29,
+    "2026Q4": 30
+   }
+  },
+  "B": {
+   "put_right": 147,
+   "of": 150,
+   "by_quarter": {
+    "2025Q4": 29,
+    "2026Q1": 29,
+    "2026Q2": 30,
+    "2026Q3": 29,
+    "2026Q4": 30
+   }
+  }
+ },
+ "how_it_was_put_right": {
+  "both_put_right": 147,
+  "same_how": 144,
+  "A": {
+   "taken_out": 57,
+   "new_place": 90
+  },
+  "B": {
+   "taken_out": 56,
+   "new_place": 91
+  }
+ },
+ "low_confidence": {
+  "A": {
+   "items": 13,
+   "corrections": 13
+  },
+  "B": {
+   "items": 12,
+   "corrections": 12
+  }
+ },
+ "corrections": {
+  "2025Q4": {
+   "items": 30,
+   "put_right": {
+    "k": 29,
+    "n": 30,
+    "share": 0.9667,
+    "ci": [
+     0.8278,
+     0.9992
+    ]
+   },
+   "still_wrong": {
+    "k": 0,
+    "n": 30,
+    "share": 0.0,
+    "ci": [
+     0.0,
+     0.1157
+    ]
+   },
+   "other_reason": {
+    "k": 1,
+    "n": 30,
+    "share": 0.0333,
+    "ci": [
+     0.0008,
+     0.1722
+    ]
+   },
+   "cannot_tell": 0
+  },
+  "2026Q1": {
+   "items": 30,
+   "put_right": {
+    "k": 29,
+    "n": 30,
+    "share": 0.9667,
+    "ci": [
+     0.8278,
+     0.9992
+    ]
+   },
+   "still_wrong": {
+    "k": 1,
+    "n": 30,
+    "share": 0.0333,
+    "ci": [
+     0.0008,
+     0.1722
+    ]
+   },
+   "other_reason": {
+    "k": 0,
+    "n": 30,
+    "share": 0.0,
+    "ci": [
+     0.0,
+     0.1157
+    ]
+   },
+   "cannot_tell": 0
+  },
+  "2026Q2": {
+   "items": 30,
+   "put_right": {
+    "k": 30,
+    "n": 30,
+    "share": 1.0,
+    "ci": [
+     0.8843,
+     1.0
+    ]
+   },
+   "still_wrong": {
+    "k": 0,
+    "n": 30,
+    "share": 0.0,
+    "ci": [
+     0.0,
+     0.1157
+    ]
+   },
+   "other_reason": {
+    "k": 0,
+    "n": 30,
+    "share": 0.0,
+    "ci": [
+     0.0,
+     0.1157
+    ]
+   },
+   "cannot_tell": 0
+  },
+  "2026Q3": {
+   "items": 30,
+   "put_right": {
+    "k": 29,
+    "n": 30,
+    "share": 0.9667,
+    "ci": [
+     0.8278,
+     0.9992
+    ]
+   },
+   "still_wrong": {
+    "k": 1,
+    "n": 30,
+    "share": 0.0333,
+    "ci": [
+     0.0008,
+     0.1722
+    ]
+   },
+   "other_reason": {
+    "k": 0,
+    "n": 30,
+    "share": 0.0,
+    "ci": [
+     0.0,
+     0.1157
+    ]
+   },
+   "cannot_tell": 0
+  },
+  "2026Q4": {
+   "items": 30,
+   "put_right": {
+    "k": 30,
+    "n": 30,
+    "share": 1.0,
+    "ci": [
+     0.8843,
+     1.0
+    ]
+   },
+   "still_wrong": {
+    "k": 0,
+    "n": 30,
+    "share": 0.0,
+    "ci": [
+     0.0,
+     0.1157
+    ]
+   },
+   "other_reason": {
+    "k": 0,
+    "n": 30,
+    "share": 0.0,
+    "ci": [
+     0.0,
+     0.1157
+    ]
+   },
+   "cannot_tell": 0
+  },
+  "all": {
+   "items": 150,
+   "put_right": {
+    "k": 147,
+    "n": 150,
+    "share": 0.98,
+    "ci": [
+     0.9427,
+     0.9959
+    ]
+   },
+   "still_wrong": {
+    "k": 2,
+    "n": 150,
+    "share": 0.0133,
+    "ci": [
+     0.0016,
+     0.0473
+    ]
+   },
+   "other_reason": {
+    "k": 1,
+    "n": 150,
+    "share": 0.0067,
+    "ci": [
+     0.0002,
+     0.0366
+    ]
+   },
+   "cannot_tell": 0
+  },
+  "first sample": {
+   "items": 71,
+   "put_right": {
+    "k": 69,
+    "n": 71,
+    "share": 0.9718,
+    "ci": [
+     0.9019,
+     0.9966
+    ]
+   },
+   "still_wrong": {
+    "k": 1,
+    "n": 71,
+    "share": 0.0141,
+    "ci": [
+     0.0004,
+     0.076
+    ]
+   },
+   "other_reason": {
+    "k": 1,
+    "n": 71,
+    "share": 0.0141,
+    "ci": [
+     0.0004,
+     0.076
+    ]
+   },
+   "cannot_tell": 0
+  },
+  "second sample": {
+   "items": 79,
+   "put_right": {
+    "k": 78,
+    "n": 79,
+    "share": 0.9873,
+    "ci": [
+     0.9315,
+     0.9997
+    ]
+   },
+   "still_wrong": {
+    "k": 1,
+    "n": 79,
+    "share": 0.0127,
+    "ci": [
+     0.0003,
+     0.0685
+    ]
+   },
+   "other_reason": {
+    "k": 0,
+    "n": 79,
+    "share": 0.0,
+    "ci": [
+     0.0,
+     0.0456
+    ]
+   },
+   "cannot_tell": 0
+  }
+ },
+ "controls": {
+  "items": 30,
+  "put_right": {
+   "k": 0,
+   "n": 30,
+   "share": 0.0,
+   "ci": [
+    0.0,
+    0.1157
+   ]
+  },
+  "still_wrong": {
+   "k": 0,
+   "n": 30,
+   "share": 0.0,
+   "ci": [
+    0.0,
+    0.1157
+   ]
+  },
+  "other_reason": {
+   "k": 30,
+   "n": 30,
+   "share": 1.0,
+   "ci": [
+    0.8843,
+    1.0
+   ]
+  },
+  "cannot_tell": 0
+ },
+ "share_by_the_labels": {
+  "by_quarter": {
+   "2025Q4": {
+    "program": 0.3806,
+    "by_labels": 0.3679,
+    "ci": [
+     0.2602,
+     0.463
+    ]
+   },
+   "2026Q1": {
+    "program": 0.4959,
+    "by_labels": 0.4794,
+    "ci": [
+     0.386,
+     0.5615
+    ]
+   },
+   "2026Q2": {
+    "program": 0.551,
+    "by_labels": 0.551,
+    "ci": [
+     0.4741,
+     0.6073
+    ]
+   },
+   "2026Q3": {
+    "program": 0.7067,
+    "by_labels": 0.6832,
+    "ci": [
+     0.5935,
+     0.7398
+    ]
+   },
+   "2026Q4": {
+    "program": 0.8529,
+    "by_labels": 0.8529,
+    "ci": [
+     0.7763,
+     0.8795
+    ]
+   }
+  },
+  "rise_first_to_last_quarter": {
+   "program": 0.4723,
+   "by_labels": 0.485,
+   "ci": [
+    0.355,
+    0.5933
+   ]
+  }
+ },
+ "outcome": "'corrects' stays, with the numbers",
+ "not_put_right": [
+  {
+   "item": "K035",
+   "quarter": "2025Q4",
+   "sample": "cohort",
+   "repo": "dotnet/maui",
+   "sha": "505f9709e58a4400a321f7194bc9e0a55e4b53d3",
+   "target": ".github/instructions/instrumentation.md",
+   "answer": "other_reason",
+   "note_A": "whole resources list cut in a large simplification, links to existing docs went too; but the file was deleted",
+   "note_B": "file deleted, but the whole resource list left in a big simplification, with entries that still exist (DEVELOPMENT.md, UITesting-Guide)"
+  },
+  {
+   "item": "K073",
+   "quarter": "2026Q3",
+   "sample": "fresh",
+   "repo": "willregelmann/database-of-things",
+   "sha": "d8d3f3fc47faa2297a0ad0ec190e23c3bbc22827",
+   "target": "template.schema.json",
+   "answer": "still_wrong",
+   "note_A": "template.schema.json became schema.json, but new text also names ../../../../../schema.json (root) which does not exist; power-rangers/schema.json is right",
+   "note_B": "the name was replaced by ../../../../../schema.json, which does not exist (no root schema.json); the shared power-rangers/schema.json on the next line is right"
+  },
+  {
+   "item": "K164",
+   "quarter": "2026Q1",
+   "sample": "cohort",
+   "repo": "project-oak/oak",
+   "sha": "55b479dfcd6c45b9499be9c73e39aeceb23563b9",
+   "target": "bazel/crates/oak_crates.bzl",
+   "answer": "still_wrong",
+   "note_A": "",
+   "note_B": "new line names bazel/crates/oak_crate_specs.MODULE.bazel, which is not in the list of files; the specs went into MODULE.bazel"
+  }
+ ],
+ "controls_not_other_reason": [],
+ "if_every_unsure_item_were_not_put_right": {
+  "2025Q4": {
+   "k": 27,
+   "n": 30,
+   "share": 0.9,
+   "ci": [
+    0.7347,
+    0.9789
+   ]
+  },
+  "2026Q1": {
+   "k": 23,
+   "n": 30,
+   "share": 0.7667,
+   "ci": [
+    0.5772,
+    0.9007
+   ]
+  },
+  "2026Q2": {
+   "k": 27,
+   "n": 30,
+   "share": 0.9,
+   "ci": [
+    0.7347,
+    0.9789
+   ]
+  },
+  "2026Q3": {
+   "k": 29,
+   "n": 30,
+   "share": 0.9667,
+   "ci": [
+    0.8278,
+    0.9992
+   ]
+  },
+  "2026Q4": {
+   "k": 23,
+   "n": 30,
+   "share": 0.7667,
+   "ci": [
+    0.5772,
+    0.9007
+   ]
+  }
+ }
+}

@@ -1,0 +1,591 @@
+{
+ "n_labelled": 120,
+ "is_claim_about_this_repo__all": {
+  "k": 87,
+  "n": 120,
+  "share": 0.725,
+  "wilson95": [
+   0.6390703410093946,
+   0.7969710338888117
+  ]
+ },
+ "is_claim_about_this_repo__decided_true_or_false": {
+  "k": 61,
+  "n": 76,
+  "share": 0.8026315789473685,
+  "wilson95": [
+   0.6995616493569194,
+   0.8765801276663479
+  ]
+ },
+ "type_right": {
+  "k": 104,
+  "n": 120,
+  "share": 0.8666666666666667,
+  "wilson95": [
+   0.7943520335972863,
+   0.9162339106812721
+  ]
+ },
+ "verdict_right__all": {
+  "k": 86,
+  "n": 120,
+  "share": 0.7166666666666667,
+  "wilson95": [
+   0.6302979747536237,
+   0.7895937195927973
+  ]
+ },
+ "verdict_right__true": {
+  "k": 40,
+  "n": 42,
+  "share": 0.9523809523809523,
+  "wilson95": [
+   0.8421014748159644,
+   0.986842475209687
+  ]
+ },
+ "verdict_right__false": {
+  "k": 13,
+  "n": 34,
+  "share": 0.38235294117647056,
+  "wilson95": [
+   0.23900183230727143,
+   0.5495898278320742
+  ]
+ },
+ "verdict_right__nc": {
+  "k": 33,
+  "n": 44,
+  "share": 0.75,
+  "wilson95": [
+   0.6055943351936777,
+   0.8542578623445767
+  ]
+ },
+ "verdict_right_by_stratum": {
+  "cmd_just_task_cargo_composer_deno/false": {
+   "k": 2,
+   "n": 5,
+   "share": 0.4,
+   "wilson95": [
+    0.11762077314099711,
+    0.7692757205908813
+   ]
+  },
+  "cmd_just_task_cargo_composer_deno/nc": {
+   "k": 5,
+   "n": 5,
+   "share": 1.0,
+   "wilson95": [
+    0.5655175313406071,
+    1.0
+   ]
+  },
+  "cmd_just_task_cargo_composer_deno/true": {
+   "k": 5,
+   "n": 5,
+   "share": 1.0,
+   "wilson95": [
+    0.5655175313406071,
+    1.0
+   ]
+  },
+  "cmd_make/false": {
+   "k": 0,
+   "n": 1,
+   "share": 0.0,
+   "wilson95": [
+    0.0,
+    0.7934506882081973
+   ]
+  },
+  "cmd_make/nc": {
+   "k": 4,
+   "n": 5,
+   "share": 0.8,
+   "wilson95": [
+    0.375534627029995,
+    0.9637758917743693
+   ]
+  },
+  "cmd_make/true": {
+   "k": 5,
+   "n": 5,
+   "share": 1.0,
+   "wilson95": [
+    0.5655175313406071,
+    1.0
+   ]
+  },
+  "cmd_pkg_script/false": {
+   "k": 3,
+   "n": 4,
+   "share": 0.75,
+   "wilson95": [
+    0.3006418400969081,
+    0.954412739704631
+   ]
+  },
+  "cmd_pkg_script/nc": {
+   "k": 3,
+   "n": 5,
+   "share": 0.6,
+   "wilson95": [
+    0.23072427940911855,
+    0.8823792268590028
+   ]
+  },
+  "cmd_pkg_script/true": {
+   "k": 5,
+   "n": 5,
+   "share": 1.0,
+   "wilson95": [
+    0.5655175313406071,
+    1.0
+   ]
+  },
+  "cmd_script_go_module/false": {
+   "k": 1,
+   "n": 5,
+   "share": 0.2,
+   "wilson95": [
+    0.03622410822563066,
+    0.6244653729700049
+   ]
+  },
+  "cmd_script_go_module/nc": {
+   "k": 4,
+   "n": 5,
+   "share": 0.8,
+   "wilson95": [
+    0.375534627029995,
+    0.9637758917743693
+   ]
+  },
+  "cmd_script_go_module/true": {
+   "k": 4,
+   "n": 4,
+   "share": 1.0,
+   "wilson95": [
+    0.5101091596030786,
+    0.9999999999999999
+   ]
+  },
+  "path_bare/nc": {
+   "k": 4,
+   "n": 5,
+   "share": 0.8,
+   "wilson95": [
+    0.375534627029995,
+    0.9637758917743693
+   ]
+  },
+  "path_bare/true": {
+   "k": 5,
+   "n": 5,
+   "share": 1.0,
+   "wilson95": [
+    0.5655175313406071,
+    1.0
+   ]
+  },
+  "path_cmdarg/false": {
+   "k": 2,
+   "n": 5,
+   "share": 0.4,
+   "wilson95": [
+    0.11762077314099711,
+    0.7692757205908813
+   ]
+  },
+  "path_cmdarg/nc": {
+   "k": 5,
+   "n": 5,
+   "share": 1.0,
+   "wilson95": [
+    0.5655175313406071,
+    1.0
+   ]
+  },
+  "path_cmdarg/true": {
+   "k": 4,
+   "n": 5,
+   "share": 0.8,
+   "wilson95": [
+    0.375534627029995,
+    0.9637758917743693
+   ]
+  },
+  "path_inline/false": {
+   "k": 0,
+   "n": 5,
+   "share": 0.0,
+   "wilson95": [
+    0.0,
+    0.43448246865939283
+   ]
+  },
+  "path_inline/nc": {
+   "k": 4,
+   "n": 5,
+   "share": 0.8,
+   "wilson95": [
+    0.375534627029995,
+    0.9637758917743693
+   ]
+  },
+  "path_inline/true": {
+   "k": 5,
+   "n": 5,
+   "share": 1.0,
+   "wilson95": [
+    0.5655175313406071,
+    1.0
+   ]
+  },
+  "path_link/false": {
+   "k": 2,
+   "n": 5,
+   "share": 0.4,
+   "wilson95": [
+    0.11762077314099711,
+    0.7692757205908813
+   ]
+  },
+  "path_link/nc": {
+   "k": 0,
+   "n": 5,
+   "share": 0.0,
+   "wilson95": [
+    0.0,
+    0.43448246865939283
+   ]
+  },
+  "path_link/true": {
+   "k": 4,
+   "n": 4,
+   "share": 1.0,
+   "wilson95": [
+    0.5101091596030786,
+    0.9999999999999999
+   ]
+  },
+  "version/false": {
+   "k": 3,
+   "n": 4,
+   "share": 0.75,
+   "wilson95": [
+    0.3006418400969081,
+    0.954412739704631
+   ]
+  },
+  "version/nc": {
+   "k": 4,
+   "n": 4,
+   "share": 1.0,
+   "wilson95": [
+    0.5101091596030786,
+    0.9999999999999999
+   ]
+  },
+  "version/true": {
+   "k": 3,
+   "n": 4,
+   "share": 0.75,
+   "wilson95": [
+    0.3006418400969081,
+    0.954412739704631
+   ]
+  }
+ },
+ "by_kind": {
+  "path": {
+   "n": 54,
+   "is_claim_about_this_repo": {
+    "k": 35,
+    "n": 54,
+    "share": 0.6481481481481481,
+    "wilson95": [
+     0.5148483061425126,
+     0.7617698896888838
+    ]
+   },
+   "type_right": {
+    "k": 47,
+    "n": 54,
+    "share": 0.8703703703703703,
+    "wilson95": [
+     0.7557826967018287,
+     0.9357627928766622
+    ]
+   },
+   "verdict_right__true": {
+    "k": 18,
+    "n": 19,
+    "share": 0.9473684210526315,
+    "wilson95": [
+     0.7536126862526763,
+     0.9906480060413981
+    ]
+   },
+   "verdict_right__false": {
+    "k": 4,
+    "n": 15,
+    "share": 0.26666666666666666,
+    "wilson95": [
+     0.1089745324961737,
+     0.5195043425155202
+    ]
+   },
+   "verdict_right__nc": {
+    "k": 13,
+    "n": 20,
+    "share": 0.65,
+    "wilson95": [
+     0.4328542750684442,
+     0.818808176876017
+    ]
+   },
+   "verdict_right__decided": {
+    "k": 22,
+    "n": 34,
+    "share": 0.6470588235294118,
+    "wilson95": [
+     0.4791396298916258,
+     0.7851207949341923
+    ]
+   },
+   "verdict_right__true__weighted_by_stratum_size": {
+    "share": 0.9887268556447648,
+    "population": 6103
+   },
+   "verdict_right__false__weighted_by_stratum_size": {
+    "share": 0.04743083003952569,
+    "population": 253
+   },
+   "verdict_right__nc__weighted_by_stratum_size": {
+    "share": 0.7795497901564288,
+    "population": 2621
+   }
+  },
+  "command": {
+   "n": 54,
+   "is_claim_about_this_repo": {
+    "k": 43,
+    "n": 54,
+    "share": 0.7962962962962963,
+    "wilson95": [
+     0.6709769320218901,
+     0.8822594596409028
+    ]
+   },
+   "type_right": {
+    "k": 49,
+    "n": 54,
+    "share": 0.9074074074074074,
+    "wilson95": [
+     0.8009011730389517,
+     0.9597988654973886
+    ]
+   },
+   "verdict_right__true": {
+    "k": 19,
+    "n": 19,
+    "share": 1.0,
+    "wilson95": [
+     0.8318207737404363,
+     0.9999999999999999
+    ]
+   },
+   "verdict_right__false": {
+    "k": 6,
+    "n": 15,
+    "share": 0.4,
+    "wilson95": [
+     0.19824496026274246,
+     0.6425317004565552
+    ]
+   },
+   "verdict_right__nc": {
+    "k": 16,
+    "n": 20,
+    "share": 0.8,
+    "wilson95": [
+     0.583982565906683,
+     0.9193423379822393
+    ]
+   },
+   "verdict_right__decided": {
+    "k": 25,
+    "n": 34,
+    "share": 0.7352941176470589,
+    "wilson95": [
+     0.5688285857931482,
+     0.8539880939281604
+    ]
+   },
+   "verdict_right__true__weighted_by_stratum_size": {
+    "share": 1.0,
+    "population": 843
+   },
+   "verdict_right__false__weighted_by_stratum_size": {
+    "share": 0.3230769230769231,
+    "population": 26
+   },
+   "verdict_right__nc__weighted_by_stratum_size": {
+    "share": 0.7893805309734512,
+    "population": 113
+   }
+  },
+  "version": {
+   "n": 12,
+   "is_claim_about_this_repo": {
+    "k": 9,
+    "n": 12,
+    "share": 0.75,
+    "wilson95": [
+     0.4676946629183366,
+     0.9110583323051143
+    ]
+   },
+   "type_right": {
+    "k": 8,
+    "n": 12,
+    "share": 0.6666666666666666,
+    "wilson95": [
+     0.3906220869404939,
+     0.86187990987514
+    ]
+   },
+   "verdict_right__true": {
+    "k": 3,
+    "n": 4,
+    "share": 0.75,
+    "wilson95": [
+     0.3006418400969081,
+     0.954412739704631
+    ]
+   },
+   "verdict_right__false": {
+    "k": 3,
+    "n": 4,
+    "share": 0.75,
+    "wilson95": [
+     0.3006418400969081,
+     0.954412739704631
+    ]
+   },
+   "verdict_right__nc": {
+    "k": 4,
+    "n": 4,
+    "share": 1.0,
+    "wilson95": [
+     0.5101091596030786,
+     0.9999999999999999
+    ]
+   },
+   "verdict_right__decided": {
+    "k": 6,
+    "n": 8,
+    "share": 0.75,
+    "wilson95": [
+     0.40927542792725174,
+     0.9285207879020445
+    ]
+   },
+   "verdict_right__true__weighted_by_stratum_size": {
+    "share": 0.75,
+    "population": 94
+   },
+   "verdict_right__false__weighted_by_stratum_size": {
+    "share": 0.75,
+    "population": 28
+   },
+   "verdict_right__nc__weighted_by_stratum_size": {
+    "share": 1.0,
+    "population": 22
+   }
+  }
+ },
+ "population_by_stratum": {
+  "cmd_just_task_cargo_composer_deno/false": 6,
+  "cmd_just_task_cargo_composer_deno/nc": 9,
+  "cmd_just_task_cargo_composer_deno/true": 85,
+  "cmd_make/false": 1,
+  "cmd_make/nc": 7,
+  "cmd_make/true": 151,
+  "cmd_pkg_script/false": 4,
+  "cmd_pkg_script/nc": 15,
+  "cmd_pkg_script/true": 350,
+  "cmd_script_go_module/false": 15,
+  "cmd_script_go_module/nc": 82,
+  "cmd_script_go_module/true": 257,
+  "path_bare/nc": 592,
+  "path_bare/true": 1585,
+  "path_cmdarg/false": 8,
+  "path_cmdarg/nc": 72,
+  "path_cmdarg/true": 344,
+  "path_inline/false": 223,
+  "path_inline/nc": 1872,
+  "path_inline/true": 3668,
+  "path_link/false": 22,
+  "path_link/nc": 85,
+  "path_link/true": 506,
+  "version/false": 28,
+  "version/nc": 22,
+  "version/true": 94
+ },
+ "correct_verdict_when_wrong_by_kind": {
+  "path": {
+   "false->nc": 11,
+   "true->false": 1,
+   "nc->true": 6,
+   "nc->false": 1
+  },
+  "command": {
+   "false->nc": 6,
+   "nc->true": 2,
+   "false->true": 3,
+   "nc->false": 2
+  },
+  "version": {
+   "false->true": 1,
+   "true->nc": 1
+  }
+ },
+ "correct_verdict_when_wrong": {
+  "false->nc": 17,
+  "nc->true": 8,
+  "false->true": 4,
+  "nc->false": 3,
+  "true->nc": 1,
+  "true->false": 1
+ },
+ "error_patterns": {
+  "placeholder_name_in_path": 6,
+  "relative_link_from_tool_directory": 5,
+  "justfile_recipe_with_default_parameter": 3,
+  "markdown_link_syntax_inside_code_span": 2,
+  "make_target_provided_by_variable_include": 1,
+  "flag_after_double_dash_read_as_package_manager_flag": 1,
+  "continuation_line_argument_read_as_script": 1,
+  "version_mention_about_ci_job_not_manifest": 1,
+  "negated_statement": 1,
+  "makefile_dynamic_flag_too_coarse": 1,
+  "generic_advice_not_about_this_repo": 1,
+  "placeholder_prefix_before_real_path": 1,
+  "example_marker_not_english": 1,
+  "version_number_in_feature_name": 1,
+  "conditional_wording_treated_as_example": 1,
+  "pipe_inside_quoted_string": 1,
+  "suffix_match_hides_wrong_root_path": 1,
+  "path_inside_submodule": 1,
+  "api_route_not_file": 1,
+  "bare_filename_under_directory_named_in_text": 1,
+  "directory_created_on_demand": 1,
+  "example_inside_quoted_prompt": 1,
+  "leading_slash_means_repo_root": 1,
+  "pasted_external_documentation": 1
+ }
+}

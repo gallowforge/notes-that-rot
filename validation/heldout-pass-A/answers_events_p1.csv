@@ -1,0 +1,61 @@
+item,grammar,event,why_not,confidence,note
+E001,1.1,real,,high,
+E002,1.1,not_real,moved_note_still_right,high,"this commit renamed the tree root to steerability/, and steerability/evaluation exists"
+E003,1.1,real,,high,note still names restai/sync.py
+E004,1.1,real,,high,
+E005,1.1,real,,high,renamed to index.web.jsx; note still says index.web.js
+E006,1.1,real,,high,
+E007,1.1,real,,high,engines no longer allows Node 20; note still lists ^20
+E008,1.1,real,,high,
+E009,1.1,real,,high,
+E010,1.1,real,,high,
+E011,1.1,real,,high,moved to reporting/; note's tree is for utils/
+E012,1.1,real,,high,
+E013,1.1,real,,high,
+E014,1.1,real,,high,
+E015,1.1,real,,high,
+E016,1.1,real,,high,website source removed (moved to another project per commit subject); note does not say so and still refers to landing.css
+E017,1.1,real,,high,moved to .agents/skills; note still says .github/skills
+E018,1.1,real,,high,go.mod now go 1.27.0
+E019,1.1,real,,high,go.mod now go 1.25.0
+E020,1.1,not_real,moved_note_still_right,high,note no longer mentions npm run apidoc; it names generate-api-docs
+E021,1.1,real,,high,
+E022,1.1,real,,high,go.mod now go 1.25.0
+E023,1.1,real,,high,
+E024,1.1,real,,high,visualization/package.json now @angular/core ^21
+E025,1.1,real,,high,unshipped files replaced by PublicAPI.txt; note unchanged
+E026,1.1,real,,high,
+E027,1.1,real,,high,
+E028,1.1,real,,high,
+E029,1.1,not_real,still_there,high,root deno.json still defines test-kv
+E030,1.1,real,,high,note moved with the folder to docs/requirements/ but still says requirements/check-coverage.sh; script now scripts/check-requirements-coverage.sh
+E031,1.1,real,,high,
+E032,1.1,real,,high,renamed to serve:page
+E033,1.1,real,,high,
+E034,1.1,real,,high,
+E035,1.1,not_real,moved_note_still_right,high,"note was rewritten: the completion gate is now cargo, bun run check is no longer claimed"
+E036,1.1,real,,high,
+E037,1.1,not_real,not_a_claim,low,provider.py is the file a contributor creates inside a new provider folder
+E038,1.1,real,,high,vite pinned 7.3.1
+E039,1.1,real,,high,typescript ^5.9.3
+E040,1.1,real,,high,moved to crates/op-mcp/src/
+E041,1.1,real,,high,
+E042,1.1,not_real,still_there,high,root deno.json still defines test-obj
+E043,1.1,real,,high,file and sync workflow removed; note unchanged
+E044,1.1,real,,high,packageManager pnpm@10.18.3
+E045,1.1,real,,high,
+E046,1.1,real,,high,
+E047,1.1,real,,high,
+E048,1.1,real,,high,
+E049,1.1,real,,high,moved to .agents/skills; note unchanged
+E050,1.1,real,,high,package renamed viu -> viu_cli; note unchanged
+E051,1.1,real,,high,moved to frontend/; note tree unchanged
+E052,1.1,real,,high,
+E053,1.1,real,,high,
+E054,1.1,real,,high,
+E055,1.1,real,,high,
+E056,1.1,real,,high,package.json has no scripts section after the commit
+E057,1.1,real,,high,
+E058,1.1,real,,high,
+E059,1.1,real,,high,iris/ renamed to rikugan/; note still says iris/tools_bn
+E060,1.1,real,,high,

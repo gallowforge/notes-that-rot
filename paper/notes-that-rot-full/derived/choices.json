@@ -1,0 +1,717 @@
+{
+ "value": {
+  "dp": 1
+ },
+ "n_label": "paths",
+ "panels": [
+  {
+   "name": "Going stale",
+   "s": 3,
+   "x": {
+    "scale": "log",
+    "min": 0.8,
+    "max": 16,
+    "ticks": [
+     1,
+     2,
+     5,
+     10
+    ],
+    "label": "ratio, log scale",
+    "ref": {
+     "v": 1,
+     "label": "same rate"
+    }
+   }
+  },
+  {
+   "name": "Correction",
+   "s": 1,
+   "x": {
+    "min": -15,
+    "max": 25,
+    "ticks": [
+     0,
+     10,
+     20
+    ],
+    "label": "points per quarter",
+    "ref": {
+     "v": 0,
+     "label": "no rise"
+    }
+   }
+  },
+  {
+   "name": "Price",
+   "s": 1,
+   "x": {
+    "min": -4,
+    "max": 4,
+    "ticks": [
+     -4,
+     -2,
+     0,
+     2,
+     4
+    ],
+    "label": "per 100 uses",
+    "ref": {
+     "v": 2,
+     "label": "margin"
+    }
+   }
+  }
+ ],
+ "rows": [
+  {
+   "label": "Main analysis",
+   "n": 199113,
+   "est": [
+    {
+     "v": 5.4589,
+     "lo": 4.5005,
+     "hi": 6.6214
+    },
+    {
+     "v": 12.53,
+     "lo": 10.17,
+     "hi": 14.9
+    },
+    {
+     "v": 0.772,
+     "lo": 0.388,
+     "hi": 1.31
+    }
+   ],
+   "main": true
+  },
+  {
+   "group": "How much each project weighs",
+   "label": ""
+  },
+  {
+   "label": "Every project weighs the same",
+   "n": 199113,
+   "est": [
+    null,
+    null,
+    {
+     "v": -5.411,
+     "lo": -5.961,
+     "hi": -4.863
+    }
+   ]
+  },
+  {
+   "label": "Inside projects",
+   "n": 199113,
+   "est": [
+    {
+     "v": 6.384,
+     "lo": 5.1526,
+     "hi": 7.9097
+    },
+    {
+     "v": 11.76,
+     "lo": 7.16,
+     "hi": 16.35
+    },
+    null
+   ]
+  },
+  {
+   "label": "At most 50 per project and kind",
+   "n": 80204,
+   "est": [
+    {
+     "v": 7.255,
+     "lo": 6.2337,
+     "hi": 8.4436
+    },
+    {
+     "v": 13.64,
+     "lo": 11.72,
+     "hi": 15.55
+    },
+    {
+     "v": -0.5,
+     "lo": -0.697,
+     "hi": -0.312
+    }
+   ]
+  },
+  {
+   "group": "Which statements",
+   "label": ""
+  },
+  {
+   "label": "First sample alone",
+   "n": 100622,
+   "est": [
+    {
+     "v": 9.242,
+     "lo": 7.2691,
+     "hi": 11.7504
+    },
+    {
+     "v": 10.78,
+     "lo": 7.5,
+     "hi": 14.06
+    },
+    {
+     "v": -0.171,
+     "lo": -0.538,
+     "hi": 0.158
+    }
+   ]
+  },
+  {
+   "label": "Second sample alone",
+   "n": 98491,
+   "est": [
+    {
+     "v": 2.5762,
+     "lo": 1.8652,
+     "hi": 3.5581
+    },
+    {
+     "v": 14.22,
+     "lo": 11.47,
+     "hi": 16.98
+    },
+    {
+     "v": 1.78,
+     "lo": 0.921,
+     "hi": 3.382
+    }
+   ]
+  },
+  {
+   "label": "Trial data added",
+   "n": 240046,
+   "est": [
+    {
+     "v": 5.9846,
+     "lo": 5.0718,
+     "hi": 7.0616
+    },
+    {
+     "v": 12.51,
+     "lo": 10.43,
+     "hi": 14.58
+    },
+    {
+     "v": 0.751,
+     "lo": 0.379,
+     "hi": 1.252
+    }
+   ]
+  },
+  {
+   "label": "Copies kept",
+   "n": 203355,
+   "est": [
+    {
+     "v": 5.5275,
+     "lo": 4.5696,
+     "hi": 6.6861
+    },
+    {
+     "v": 12.52,
+     "lo": 10.2,
+     "hi": 14.83
+    },
+    {
+     "v": 0.731,
+     "lo": 0.363,
+     "hi": 1.243
+    }
+   ]
+  },
+  {
+   "label": "Without directory trees",
+   "n": 178069,
+   "est": [
+    {
+     "v": 6.0291,
+     "lo": 5.0162,
+     "hi": 7.2465
+    },
+    {
+     "v": 11.79,
+     "lo": 9.53,
+     "hi": 14.04
+    },
+    {
+     "v": 0.904,
+     "lo": 0.492,
+     "hi": 1.498
+    }
+   ]
+  },
+  {
+   "label": "Without generated notes",
+   "n": 193331,
+   "est": [
+    {
+     "v": 5.4189,
+     "lo": 4.4559,
+     "hi": 6.5899
+    },
+    {
+     "v": 12.57,
+     "lo": 10.17,
+     "hi": 14.98
+    },
+    {
+     "v": 0.782,
+     "lo": 0.389,
+     "hi": 1.334
+    }
+   ]
+  },
+  {
+   "label": "Followed for 90 days or more",
+   "n": 176716,
+   "est": [
+    {
+     "v": 5.6439,
+     "lo": 4.6288,
+     "hi": 6.8816
+    },
+    {
+     "v": 12.64,
+     "lo": 10.13,
+     "hi": 15.14
+    },
+    {
+     "v": 0.457,
+     "lo": 0.194,
+     "hi": 0.779
+    }
+   ]
+  },
+  {
+   "label": "Only files that still exist",
+   "n": 176945,
+   "est": [
+    {
+     "v": 5.7306,
+     "lo": 4.7079,
+     "hi": 6.9755
+    },
+    {
+     "v": 13.27,
+     "lo": 11.08,
+     "hi": 15.46
+    },
+    {
+     "v": 0.824,
+     "lo": 0.411,
+     "hi": 1.422
+    }
+   ]
+  },
+  {
+   "label": "README and CONTRIBUTING replayed",
+   "n": 39339,
+   "est": [
+    null,
+    null,
+    {
+     "v": 2.34,
+     "lo": 1.744,
+     "hi": 3.096
+    }
+   ]
+  },
+  {
+   "group": "What counts as stale",
+   "label": ""
+  },
+  {
+   "label": "Not checkable any more = stale",
+   "n": 199113,
+   "est": [
+    {
+     "v": 5.4717,
+     "lo": 4.6255,
+     "hi": 6.4727
+    },
+    {
+     "v": 12.72,
+     "lo": 10.12,
+     "hi": 15.32
+    },
+    {
+     "v": 0.767,
+     "lo": 0.385,
+     "hi": 1.302
+    }
+   ]
+  },
+  {
+   "label": "Only exact matches",
+   "n": 141929,
+   "est": [
+    {
+     "v": 5.4059,
+     "lo": 4.3701,
+     "hi": 6.6871
+    },
+    {
+     "v": 12.77,
+     "lo": 10.34,
+     "hi": 15.2
+    },
+    {
+     "v": 0.572,
+     "lo": 0.317,
+     "hi": 0.887
+    }
+   ]
+  },
+  {
+   "label": "Found only elsewhere = stale",
+   "n": 199113,
+   "est": [
+    {
+     "v": 4.4854,
+     "lo": 3.6739,
+     "hi": 5.4762
+    },
+    {
+     "v": 12.61,
+     "lo": 10.08,
+     "hi": 15.14
+    },
+    {
+     "v": 0.771,
+     "lo": 0.388,
+     "hi": 1.309
+    }
+   ]
+  },
+  {
+   "group": "What counts as a use",
+   "label": ""
+  },
+  {
+   "label": "Uses: commits with an agent's mark",
+   "n": 199113,
+   "est": [
+    null,
+    null,
+    {
+     "v": 1.712,
+     "lo": 0.899,
+     "hi": 2.895
+    }
+   ],
+   "show": "Commits with an agent's mark"
+  },
+  {
+   "label": "Uses: 20 moments spread in time",
+   "n": 199113,
+   "est": [
+    null,
+    null,
+    {
+     "v": -17.641,
+     "lo": -19.487,
+     "hi": -15.707
+    }
+   ],
+   "show": "20 moments spread in time"
+  },
+  {
+   "group": "Days allowed for the correction",
+   "label": ""
+  },
+  {
+   "label": "1 day allowed for the correction",
+   "n": 199113,
+   "est": [
+    null,
+    {
+     "v": 11.25,
+     "lo": 8.93,
+     "hi": 13.58
+    },
+    null
+   ],
+   "show": "1 day"
+  },
+  {
+   "label": "7 days allowed",
+   "n": 199113,
+   "est": [
+    null,
+    {
+     "v": 9.8,
+     "lo": 7.45,
+     "hi": 12.15
+    },
+    null
+   ],
+   "show": "7 days"
+  },
+  {
+   "label": "30 days allowed",
+   "n": 199113,
+   "est": [
+    null,
+    {
+     "v": 8.23,
+     "lo": 5.78,
+     "hi": 10.67
+    },
+    null
+   ],
+   "show": "30 days"
+  },
+  {
+   "label": "60 days allowed",
+   "n": 199113,
+   "est": [
+    null,
+    {
+     "v": 6.92,
+     "lo": 4.63,
+     "hi": 9.21
+    },
+    null
+   ],
+   "show": "60 days"
+  },
+  {
+   "group": "Inside projects, computed in other ways",
+   "label": ""
+  },
+  {
+   "label": "Inside projects: first sample",
+   "n": 5829,
+   "est": [
+    null,
+    {
+     "v": 7.48,
+     "lo": 2.17,
+     "hi": 12.8
+    },
+    null
+   ],
+   "show": "First sample"
+  },
+  {
+   "label": "Inside projects: first sample, 7 days allowed",
+   "n": 5653,
+   "est": [
+    null,
+    {
+     "v": 4.78,
+     "lo": 0.31,
+     "hi": 9.24
+    },
+    null
+   ],
+   "show": "First sample, 7 days"
+  },
+  {
+   "label": "Inside projects: first sample, 30 days allowed",
+   "n": 4795,
+   "est": [
+    null,
+    {
+     "v": 3.74,
+     "lo": -0.66,
+     "hi": 8.15
+    },
+    null
+   ],
+   "show": "First sample, 30 days"
+  },
+  {
+   "label": "Inside projects: first sample, 60 days allowed",
+   "n": 4065,
+   "est": [
+    null,
+    {
+     "v": 1.62,
+     "lo": -3.06,
+     "hi": 6.3
+    },
+    null
+   ],
+   "show": "First sample, 60 days"
+  },
+  {
+   "label": "Inside projects: second sample",
+   "n": 7563,
+   "est": [
+    null,
+    {
+     "v": 16.82,
+     "lo": 12.95,
+     "hi": 20.7
+    },
+    null
+   ],
+   "show": "Second sample"
+  },
+  {
+   "label": "Inside projects: second sample, 7 days allowed",
+   "n": 7035,
+   "est": [
+    null,
+    {
+     "v": 12.92,
+     "lo": 9.33,
+     "hi": 16.52
+    },
+    null
+   ],
+   "show": "Second sample, 7 days"
+  },
+  {
+   "label": "Inside projects: second sample, 30 days allowed",
+   "n": 6044,
+   "est": [
+    null,
+    {
+     "v": 9.58,
+     "lo": 6.39,
+     "hi": 12.76
+    },
+    null
+   ],
+   "show": "Second sample, 30 days"
+  },
+  {
+   "label": "Inside projects: second sample, 60 days allowed",
+   "n": 5065,
+   "est": [
+    null,
+    {
+     "v": 4.74,
+     "lo": 0.14,
+     "hi": 9.34
+    },
+    null
+   ],
+   "show": "Second sample, 60 days"
+  },
+  {
+   "label": "Inside projects: single direct commits",
+   "n": 5003,
+   "est": [
+    null,
+    {
+     "v": 8.06,
+     "lo": -1.11,
+     "hi": 17.23
+    },
+    null
+   ],
+   "show": "Single direct commits"
+  },
+  {
+   "label": "Inside projects: commits with a pull-request number",
+   "n": 5310,
+   "est": [
+    null,
+    {
+     "v": 10.37,
+     "lo": 6.11,
+     "hi": 14.64
+    },
+    null
+   ],
+   "show": "Commits with a pull-request number"
+  },
+  {
+   "label": "Inside projects: merge commits",
+   "n": 3079,
+   "est": [
+    null,
+    {
+     "v": 10.74,
+     "lo": 1.12,
+     "hi": 20.36
+    },
+    null
+   ],
+   "show": "Merge commits"
+  },
+  {
+   "label": "Inside projects: kind of commit held in the model",
+   "n": 13392,
+   "est": [
+    null,
+    {
+     "v": 10.61,
+     "lo": 5.96,
+     "hi": 15.26
+    },
+    null
+   ],
+   "show": "Kind of commit held in the model"
+  },
+  {
+   "label": "Inside projects: commits that edited the note",
+   "n": 9908,
+   "est": [
+    null,
+    {
+     "v": 5.73,
+     "lo": 1.55,
+     "hi": 9.9
+    },
+    null
+   ],
+   "show": "Commits that edited the note"
+  },
+  {
+   "label": "Inside projects: written before October 2025",
+   "n": 679,
+   "est": [
+    null,
+    {
+     "v": 1.54,
+     "lo": -12.2,
+     "hi": 15.29
+    },
+    null
+   ],
+   "show": "Written before October 2025"
+  },
+  {
+   "label": "Inside projects: one fixed set of projects",
+   "n": 3575,
+   "est": [
+    null,
+    {
+     "v": 6.09,
+     "lo": 0.39,
+     "hi": 11.79
+    },
+    null
+   ],
+   "show": "One fixed set of projects"
+  },
+  {
+   "label": "Inside projects: repaired program",
+   "n": 14109,
+   "est": [
+    null,
+    {
+     "v": 11.68,
+     "lo": 7.48,
+     "hi": 15.88
+    },
+    null
+   ],
+   "show": "Repaired program"
+  }
+ ]
+}

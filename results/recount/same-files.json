@@ -1,0 +1,4410 @@
+{
+ "same_and_compared": {
+  "count": [
+   47,
+   55
+  ],
+  "estimate": [
+   571,
+   573
+  ]
+ },
+ "rows": [
+  {
+   "what": "repositories analysed",
+   "type": "count",
+   "study_on_these_files": 3812,
+   "recount": 3786,
+   "same": false
+  },
+  {
+   "what": "statements, agent/path",
+   "type": "count",
+   "study_on_these_files": 199542,
+   "recount": 199542,
+   "same": true
+  },
+  {
+   "what": "projects with statements, agent/path",
+   "type": "count",
+   "study_on_these_files": 3538,
+   "recount": 3538,
+   "same": true
+  },
+  {
+   "what": "gone stale, agent/path",
+   "type": "count",
+   "study_on_these_files": 4623,
+   "recount": 4623,
+   "same": true
+  },
+  {
+   "what": "projects with a stale statement, agent/path",
+   "type": "count",
+   "study_on_these_files": 918,
+   "recount": 918,
+   "same": true
+  },
+  {
+   "what": "statement-months, agent/path",
+   "type": "count",
+   "study_on_these_files": 891075.2,
+   "recount": 891075.9477332458,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, agent/path",
+   "type": "count",
+   "study_on_these_files": 9144,
+   "recount": 9144,
+   "same": true
+  },
+  {
+   "what": "put right, agent/path",
+   "type": "count",
+   "study_on_these_files": 3152,
+   "recount": 3152,
+   "same": true
+  },
+  {
+   "what": "uses, agent/path",
+   "type": "count",
+   "study_on_these_files": 145936730,
+   "recount": 145936730,
+   "same": true
+  },
+  {
+   "what": "stale uses, agent/path",
+   "type": "count",
+   "study_on_these_files": 1642907,
+   "recount": 1642907,
+   "same": true
+  },
+  {
+   "what": "statements, agent/command",
+   "type": "count",
+   "study_on_these_files": 31005,
+   "recount": 31005,
+   "same": true
+  },
+  {
+   "what": "projects with statements, agent/command",
+   "type": "count",
+   "study_on_these_files": 2622,
+   "recount": 2622,
+   "same": true
+  },
+  {
+   "what": "gone stale, agent/command",
+   "type": "count",
+   "study_on_these_files": 494,
+   "recount": 494,
+   "same": true
+  },
+  {
+   "what": "projects with a stale statement, agent/command",
+   "type": "count",
+   "study_on_these_files": 194,
+   "recount": 194,
+   "same": true
+  },
+  {
+   "what": "statement-months, agent/command",
+   "type": "count",
+   "study_on_these_files": 181980.4,
+   "recount": 181980.5579500657,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, agent/command",
+   "type": "count",
+   "study_on_these_files": 1174,
+   "recount": 1174,
+   "same": true
+  },
+  {
+   "what": "put right, agent/command",
+   "type": "count",
+   "study_on_these_files": 325,
+   "recount": 325,
+   "same": true
+  },
+  {
+   "what": "uses, agent/command",
+   "type": "count",
+   "study_on_these_files": 22331130,
+   "recount": 22331130,
+   "same": true
+  },
+  {
+   "what": "stale uses, agent/command",
+   "type": "count",
+   "study_on_these_files": 106553,
+   "recount": 106553,
+   "same": true
+  },
+  {
+   "what": "statements, agent/version",
+   "type": "count",
+   "study_on_these_files": 4174,
+   "recount": 4174,
+   "same": true
+  },
+  {
+   "what": "projects with statements, agent/version",
+   "type": "count",
+   "study_on_these_files": 1318,
+   "recount": 1318,
+   "same": true
+  },
+  {
+   "what": "gone stale, agent/version",
+   "type": "count",
+   "study_on_these_files": 586,
+   "recount": 586,
+   "same": true
+  },
+  {
+   "what": "projects with a stale statement, agent/version",
+   "type": "count",
+   "study_on_these_files": 346,
+   "recount": 346,
+   "same": true
+  },
+  {
+   "what": "statement-months, agent/version",
+   "type": "count",
+   "study_on_these_files": 19468.7,
+   "recount": 19468.74605781866,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, agent/version",
+   "type": "count",
+   "study_on_these_files": 388,
+   "recount": 388,
+   "same": true
+  },
+  {
+   "what": "put right, agent/version",
+   "type": "count",
+   "study_on_these_files": 306,
+   "recount": 306,
+   "same": true
+  },
+  {
+   "what": "uses, agent/version",
+   "type": "count",
+   "study_on_these_files": 2130001,
+   "recount": 2130001,
+   "same": true
+  },
+  {
+   "what": "stale uses, agent/version",
+   "type": "count",
+   "study_on_these_files": 207419,
+   "recount": 207419,
+   "same": true
+  },
+  {
+   "what": "statements, doc/path",
+   "type": "count",
+   "study_on_these_files": 39527,
+   "recount": 39534,
+   "same": false
+  },
+  {
+   "what": "projects with statements, doc/path",
+   "type": "count",
+   "study_on_these_files": 2297,
+   "recount": 2297,
+   "same": true
+  },
+  {
+   "what": "gone stale, doc/path",
+   "type": "count",
+   "study_on_these_files": 945,
+   "recount": 946,
+   "same": false
+  },
+  {
+   "what": "projects with a stale statement, doc/path",
+   "type": "count",
+   "study_on_these_files": 245,
+   "recount": 245,
+   "same": true
+  },
+  {
+   "what": "statement-months, doc/path",
+   "type": "count",
+   "study_on_these_files": 126578.8,
+   "recount": 126587.84434954006,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, doc/path",
+   "type": "count",
+   "study_on_these_files": 2466,
+   "recount": 2466,
+   "same": true
+  },
+  {
+   "what": "put right, doc/path",
+   "type": "count",
+   "study_on_these_files": 766,
+   "recount": 767,
+   "same": false
+  },
+  {
+   "what": "uses, doc/path",
+   "type": "count",
+   "study_on_these_files": 21375514,
+   "recount": 21376120,
+   "same": false
+  },
+  {
+   "what": "stale uses, doc/path",
+   "type": "count",
+   "study_on_these_files": 160914,
+   "recount": 160950,
+   "same": false
+  },
+  {
+   "what": "statements, doc/command",
+   "type": "count",
+   "study_on_these_files": 8177,
+   "recount": 8186,
+   "same": false
+  },
+  {
+   "what": "projects with statements, doc/command",
+   "type": "count",
+   "study_on_these_files": 1339,
+   "recount": 1339,
+   "same": true
+  },
+  {
+   "what": "gone stale, doc/command",
+   "type": "count",
+   "study_on_these_files": 161,
+   "recount": 161,
+   "same": true
+  },
+  {
+   "what": "projects with a stale statement, doc/command",
+   "type": "count",
+   "study_on_these_files": 69,
+   "recount": 69,
+   "same": true
+  },
+  {
+   "what": "statement-months, doc/command",
+   "type": "count",
+   "study_on_these_files": 31134.9,
+   "recount": 31137.910282522993,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, doc/command",
+   "type": "count",
+   "study_on_these_files": 380,
+   "recount": 380,
+   "same": true
+  },
+  {
+   "what": "put right, doc/command",
+   "type": "count",
+   "study_on_these_files": 129,
+   "recount": 129,
+   "same": true
+  },
+  {
+   "what": "uses, doc/command",
+   "type": "count",
+   "study_on_these_files": 4813364,
+   "recount": 4813735,
+   "same": false
+  },
+  {
+   "what": "stale uses, doc/command",
+   "type": "count",
+   "study_on_these_files": 43153,
+   "recount": 43153,
+   "same": true
+  },
+  {
+   "what": "statements, doc/version",
+   "type": "count",
+   "study_on_these_files": 1583,
+   "recount": 1583,
+   "same": true
+  },
+  {
+   "what": "projects with statements, doc/version",
+   "type": "count",
+   "study_on_these_files": 707,
+   "recount": 707,
+   "same": true
+  },
+  {
+   "what": "gone stale, doc/version",
+   "type": "count",
+   "study_on_these_files": 107,
+   "recount": 107,
+   "same": true
+  },
+  {
+   "what": "projects with a stale statement, doc/version",
+   "type": "count",
+   "study_on_these_files": 77,
+   "recount": 77,
+   "same": true
+  },
+  {
+   "what": "statement-months, doc/version",
+   "type": "count",
+   "study_on_these_files": 4595.1,
+   "recount": 4595.130453350855,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, doc/version",
+   "type": "count",
+   "study_on_these_files": 163,
+   "recount": 163,
+   "same": true
+  },
+  {
+   "what": "put right, doc/version",
+   "type": "count",
+   "study_on_these_files": 69,
+   "recount": 69,
+   "same": true
+  },
+  {
+   "what": "uses, doc/version",
+   "type": "count",
+   "study_on_these_files": 515256,
+   "recount": 515256,
+   "same": true
+  },
+  {
+   "what": "stale uses, doc/version",
+   "type": "count",
+   "study_on_these_files": 25541,
+   "recount": 25541,
+   "same": true
+  },
+  {
+   "what": "never: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 11.25767,
+   "recount": 11.257666250299016,
+   "same": true
+  },
+  {
+   "what": "age>7d: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.94463,
+   "recount": 0.9446347236940374,
+   "same": true
+  },
+  {
+   "what": "age>7d: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.88669,
+   "recount": 0.8866945330015963,
+   "same": true
+  },
+  {
+   "what": "age>7d: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>7d: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.62328,
+   "recount": 0.6232838025081143,
+   "same": true
+  },
+  {
+   "what": "age>30d: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.80065,
+   "recount": 0.800647875990546,
+   "same": true
+  },
+  {
+   "what": "age>30d: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.66521,
+   "recount": 0.6652114276575789,
+   "same": true
+  },
+  {
+   "what": "age>30d: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>30d: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 2.24424,
+   "recount": 2.2442396783866543,
+   "same": true
+  },
+  {
+   "what": "age>90d: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.51492,
+   "recount": 0.5149201993782971,
+   "same": true
+  },
+  {
+   "what": "age>90d: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.37481,
+   "recount": 0.3748107567986469,
+   "same": true
+  },
+  {
+   "what": "age>90d: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>90d: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 5.46087,
+   "recount": 5.46086650016072,
+   "same": true
+  },
+  {
+   "what": "age>180d: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.26697,
+   "recount": 0.2669664198886486,
+   "same": true
+  },
+  {
+   "what": "age>180d: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.16503,
+   "recount": 0.16503287185065435,
+   "same": true
+  },
+  {
+   "what": "age>180d: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>180d: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 8.25225,
+   "recount": 8.252247395155422,
+   "same": true
+  },
+  {
+   "what": "touched: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.85639,
+   "recount": 0.8563880974394777,
+   "same": true
+  },
+  {
+   "what": "touched: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.7258,
+   "recount": 0.7258046728722407,
+   "same": true
+  },
+  {
+   "what": "touched: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.61673,
+   "recount": 1.6167348685968228,
+   "same": true
+  },
+  {
+   "what": "touched-struct: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.85639,
+   "recount": 0.8563880974394777,
+   "same": true
+  },
+  {
+   "what": "touched-struct: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.25165,
+   "recount": 0.2516476121088011,
+   "same": true
+  },
+  {
+   "what": "touched-struct: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched-struct: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.61673,
+   "recount": 1.6167348685968228,
+   "same": true
+  },
+  {
+   "what": "check-at-use: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.98841,
+   "recount": 0.9884083517813242,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.10014,
+   "recount": 0.10014104742514102,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.13049,
+   "recount": 0.13049490693672525,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.94898,
+   "recount": 0.9489788527287303,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.02003,
+   "recount": 0.02002705556031028,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.57438,
+   "recount": 0.5743790476873094,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.85383,
+   "recount": 0.8538340879915906,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.005,
+   "recount": 0.004999317169844767,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.64549,
+   "recount": 1.6454870545612472,
+   "same": true
+  },
+  {
+   "what": "every-1-days: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.97688,
+   "recount": 0.9768751365719422,
+   "same": true
+  },
+  {
+   "what": "every-1-days: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-1-days: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.18715,
+   "recount": 0.1871465257581145,
+   "same": true
+  },
+  {
+   "what": "every-1-days: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.26033,
+   "recount": 0.26033199455681927,
+   "same": true
+  },
+  {
+   "what": "every-7-days: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.92345,
+   "recount": 0.9234491057619207,
+   "same": true
+  },
+  {
+   "what": "every-7-days: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-7-days: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.02653,
+   "recount": 0.026530661609315213,
+   "same": true
+  },
+  {
+   "what": "every-7-days: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.86178,
+   "recount": 0.8617844184942338,
+   "same": true
+  },
+  {
+   "what": "every-30-days: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.79077,
+   "recount": 0.7907720887426981,
+   "same": true
+  },
+  {
+   "what": "every-30-days: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-30-days: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.00613,
+   "recount": 0.006133507308269824,
+   "same": true
+  },
+  {
+   "what": "every-30-days: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 2.35542,
+   "recount": 2.3554179951818845,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.91925,
+   "recount": 0.9192474071873818,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.01787,
+   "recount": 0.01787417053952079,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.90909,
+   "recount": 0.9090857387307499,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.75823,
+   "recount": 0.758231598014982,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.00474,
+   "recount": 0.004744432741503801,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 2.72175,
+   "recount": 2.721747979415463,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.48082,
+   "recount": 0.4808160169747892,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.00143,
+   "recount": 0.0014301745694863795,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 5.8448,
+   "recount": 5.844800003398733,
+   "same": true
+  },
+  {
+   "what": "trigger+check: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0505,
+   "recount": 0.05049834267219774,
+   "same": true
+  },
+  {
+   "what": "trigger+check: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: recall, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: false_alarm_rate, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: checks_per_use, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.02554,
+   "recount": 0.0255403488895496,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: missed_per_1000_uses, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "stale uses per 1,000, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 11.25767,
+   "recount": 11.257666250299016,
+   "same": true
+  },
+  {
+   "what": "H4 difference, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.00767,
+   "recount": 0.007666178350028811,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 30 days, path, by use",
+   "type": "estimate",
+   "study_on_these_files": -0.41356,
+   "recount": -0.41356381554877786,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 90 days, path, by use",
+   "type": "estimate",
+   "study_on_these_files": -0.12316,
+   "recount": -0.12316314468984581,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2025Q4, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.38062,
+   "recount": 0.3806179775280899,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q1, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.49611,
+   "recount": 0.4961139896373057,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q2, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.55193,
+   "recount": 0.5519332827899924,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q3, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.70681,
+   "recount": 0.7068062827225131,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q4, path, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.85357,
+   "recount": 0.8535666814355339,
+   "same": true
+  },
+  {
+   "what": "never: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 11.67927,
+   "recount": 11.679274342451611,
+   "same": true
+  },
+  {
+   "what": "age>7d: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.8581,
+   "recount": 0.8580990769534156,
+   "same": true
+  },
+  {
+   "what": "age>7d: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.78242,
+   "recount": 0.782421489973202,
+   "same": true
+  },
+  {
+   "what": "age>7d: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>7d: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.46923,
+   "recount": 1.4692251208528453,
+   "same": true
+  },
+  {
+   "what": "age>30d: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.66989,
+   "recount": 0.669893071136836,
+   "same": true
+  },
+  {
+   "what": "age>30d: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.59517,
+   "recount": 0.5951650269163998,
+   "same": true
+  },
+  {
+   "what": "age>30d: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>30d: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 3.58121,
+   "recount": 3.5812076268779824,
+   "same": true
+  },
+  {
+   "what": "age>90d: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.44013,
+   "recount": 0.4401324900364497,
+   "same": true
+  },
+  {
+   "what": "age>90d: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.37738,
+   "recount": 0.377384552781026,
+   "same": true
+  },
+  {
+   "what": "age>90d: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>90d: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 5.95057,
+   "recount": 5.950570024401966,
+   "same": true
+  },
+  {
+   "what": "age>180d: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.23897,
+   "recount": 0.23896564290196012,
+   "same": true
+  },
+  {
+   "what": "age>180d: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.20175,
+   "recount": 0.2017484046457932,
+   "same": true
+  },
+  {
+   "what": "age>180d: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>180d: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 8.21504,
+   "recount": 8.215040207173626,
+   "same": true
+  },
+  {
+   "what": "touched: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.85868,
+   "recount": 0.8586842272479982,
+   "same": true
+  },
+  {
+   "what": "touched: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.60997,
+   "recount": 0.6099737964427034,
+   "same": true
+  },
+  {
+   "what": "touched: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.12576,
+   "recount": 1.1257554195070933,
+   "same": true
+  },
+  {
+   "what": "touched-struct: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.85868,
+   "recount": 0.8586842272479982,
+   "same": true
+  },
+  {
+   "what": "touched-struct: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.19511,
+   "recount": 0.19510625718839536,
+   "same": true
+  },
+  {
+   "what": "touched-struct: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched-struct: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.12576,
+   "recount": 1.1257554195070933,
+   "same": true
+  },
+  {
+   "what": "check-at-use: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.82055,
+   "recount": 0.8205490295365789,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.1067,
+   "recount": 0.10669640162511616,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.79898,
+   "recount": 1.7989831166250183,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.60226,
+   "recount": 0.6022629825546837,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.02482,
+   "recount": 0.02482323557565811,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 4.36127,
+   "recount": 4.361274419388854,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.36743,
+   "recount": 0.367430486765255,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.00952,
+   "recount": 0.009522919707224811,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 7.39985,
+   "recount": 7.399848356802372,
+   "same": true
+  },
+  {
+   "what": "every-1-days: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.8077,
+   "recount": 0.8076963905269133,
+   "same": true
+  },
+  {
+   "what": "every-1-days: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-1-days: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 3.80529,
+   "recount": 3.8052876631861254,
+   "same": true
+  },
+  {
+   "what": "every-1-days: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.51633,
+   "recount": 1.5163349667480648,
+   "same": true
+  },
+  {
+   "what": "every-7-days: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.71392,
+   "recount": 0.7139249877003566,
+   "same": true
+  },
+  {
+   "what": "every-7-days: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-7-days: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.54101,
+   "recount": 0.5410114052806031,
+   "same": true
+  },
+  {
+   "what": "every-7-days: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 2.41191,
+   "recount": 2.4119078529800406,
+   "same": true
+  },
+  {
+   "what": "every-30-days: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.56895,
+   "recount": 0.5689549498578115,
+   "same": true
+  },
+  {
+   "what": "every-30-days: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-30-days: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.12694,
+   "recount": 0.12693821989607038,
+   "same": true
+  },
+  {
+   "what": "every-30-days: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 4.18191,
+   "recount": 4.181909002488772,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.74926,
+   "recount": 0.7492573026315431,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.12342,
+   "recount": 0.12341723414138048,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.87909,
+   "recount": 1.8790907814837756,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.55398,
+   "recount": 0.553983985280086,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.05113,
+   "recount": 0.05112999605817967,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 4.26074,
+   "recount": 4.260736961160924,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.34506,
+   "recount": 0.3450627115041102,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.02069,
+   "recount": 0.02068840389959874,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 6.48784,
+   "recount": 6.487836770278027,
+   "same": true
+  },
+  {
+   "what": "trigger+check: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.14588,
+   "recount": 0.1458839121490263,
+   "same": true
+  },
+  {
+   "what": "trigger+check: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: recall, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: false_alarm_rate, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: checks_per_use, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.06919,
+   "recount": 0.06918621560954875,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: missed_per_1000_uses, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "stale uses per 1,000, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 11.67927,
+   "recount": 11.679274342451611,
+   "same": true
+  },
+  {
+   "what": "H4 difference, path, by project",
+   "type": "estimate",
+   "study_on_these_files": -0.05423,
+   "recount": -0.054231018531831716,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 30 days, path, by project",
+   "type": "estimate",
+   "study_on_these_files": -0.40006,
+   "recount": -0.4000587697280045,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 90 days, path, by project",
+   "type": "estimate",
+   "study_on_these_files": -0.18228,
+   "recount": -0.18227829559263067,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2025Q4, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.3127,
+   "recount": 0.31270265525930907,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q1, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.39182,
+   "recount": 0.3918186860980166,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q2, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.50167,
+   "recount": 0.5016667388419909,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q3, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.66848,
+   "recount": 0.6684849256334209,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q4, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.79038,
+   "recount": 0.7903818787738981,
+   "same": true
+  },
+  {
+   "what": "share put right, path",
+   "type": "estimate",
+   "study_on_these_files": 0.68181,
+   "recount": 0.681808349556565,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026, path, by statement",
+   "type": "estimate",
+   "study_on_these_files": 0.57093,
+   "recount": 0.5709311448151512,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026, path, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.38716,
+   "recount": 0.38716464976895576,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q1, path",
+   "type": "estimate",
+   "study_on_these_files": 1.03536,
+   "recount": 1.0353601184957901,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q2, path",
+   "type": "estimate",
+   "study_on_these_files": 0.6075,
+   "recount": 0.607501686413039,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q3, path",
+   "type": "estimate",
+   "study_on_these_files": 0.38374,
+   "recount": 0.3837415051080948,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q4, path",
+   "type": "estimate",
+   "study_on_these_files": 0.25712,
+   "recount": 0.2571212692436808,
+   "same": true
+  },
+  {
+   "what": "gone stale after 30 days, path",
+   "type": "estimate",
+   "study_on_these_files": 0.01332,
+   "recount": 0.0133151212796793,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 30 days, path",
+   "type": "estimate",
+   "study_on_these_files": 0.01432,
+   "recount": 0.014315216117387397,
+   "same": true
+  },
+  {
+   "what": "gone stale after 90 days, path",
+   "type": "estimate",
+   "study_on_these_files": 0.02012,
+   "recount": 0.02012391639670621,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 90 days, path",
+   "type": "estimate",
+   "study_on_these_files": 0.022580000000000044,
+   "recount": 0.022579060971303466,
+   "same": true
+  },
+  {
+   "what": "gone stale after 180 days, path",
+   "type": "estimate",
+   "study_on_these_files": 0.02565,
+   "recount": 0.02565286145179455,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 180 days, path",
+   "type": "estimate",
+   "study_on_these_files": 0.03017000000000003,
+   "recount": 0.030174849012489458,
+   "same": true
+  },
+  {
+   "what": "gone stale after 365 days, path",
+   "type": "estimate",
+   "study_on_these_files": 0.03307,
+   "recount": 0.03307311447648865,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 365 days, path",
+   "type": "estimate",
+   "study_on_these_files": 0.04207000000000005,
+   "recount": 0.04206791447472358,
+   "same": true
+  },
+  {
+   "what": "slope of the share left stale, path, all",
+   "type": "estimate",
+   "study_on_these_files": -12.53,
+   "recount": -12.53474209766977,
+   "same": true
+  },
+  {
+   "what": "slope of the share left stale, path, inside projects",
+   "type": "estimate",
+   "study_on_these_files": -11.76,
+   "recount": -11.764558686424538,
+   "same": true
+  },
+  {
+   "what": "never: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 4.7715,
+   "recount": 4.771500591326995,
+   "same": true
+  },
+  {
+   "what": "age>7d: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.93535,
+   "recount": 0.9353467288579392,
+   "same": true
+  },
+  {
+   "what": "age>7d: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.90547,
+   "recount": 0.9054655573422162,
+   "same": true
+  },
+  {
+   "what": "age>7d: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>7d: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.30849,
+   "recount": 0.30849312148556746,
+   "same": true
+  },
+  {
+   "what": "age>30d: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.82176,
+   "recount": 0.821760063067206,
+   "same": true
+  },
+  {
+   "what": "age>30d: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.71916,
+   "recount": 0.7191601891905525,
+   "same": true
+  },
+  {
+   "what": "age>30d: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>30d: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.85047,
+   "recount": 0.850471964472913,
+   "same": true
+  },
+  {
+   "what": "age>90d: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.59213,
+   "recount": 0.5921278612521468,
+   "same": true
+  },
+  {
+   "what": "age>90d: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.44765,
+   "recount": 0.44764703508192755,
+   "same": true
+  },
+  {
+   "what": "age>90d: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>90d: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.94616,
+   "recount": 1.9461621512211877,
+   "same": true
+  },
+  {
+   "what": "age>180d: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.30747,
+   "recount": 0.30747139920978295,
+   "same": true
+  },
+  {
+   "what": "age>180d: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.22714,
+   "recount": 0.22713930618342026,
+   "same": true
+  },
+  {
+   "what": "age>180d: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>180d: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 3.3044,
+   "recount": 3.3044006281813774,
+   "same": true
+  },
+  {
+   "what": "touched: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.97251,
+   "recount": 0.9725113323885766,
+   "same": true
+  },
+  {
+   "what": "touched: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.86766,
+   "recount": 0.8676560188299647,
+   "same": true
+  },
+  {
+   "what": "touched: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.13116,
+   "recount": 0.13116219376269808,
+   "same": true
+  },
+  {
+   "what": "touched-struct: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.97251,
+   "recount": 0.9725113323885766,
+   "same": true
+  },
+  {
+   "what": "touched-struct: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.78123,
+   "recount": 0.7812276472123632,
+   "same": true
+  },
+  {
+   "what": "touched-struct: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched-struct: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.13116,
+   "recount": 0.13116219376269808,
+   "same": true
+  },
+  {
+   "what": "check-at-use: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.98167,
+   "recount": 0.9816710932587539,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.10015,
+   "recount": 0.10015400026778762,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.08746,
+   "recount": 0.0874563893542333,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.92447,
+   "recount": 0.9244695128246038,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.02001,
+   "recount": 0.02000798884785499,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.36039,
+   "recount": 0.36039376422061936,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.79078,
+   "recount": 0.7907801751241167,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.00499,
+   "recount": 0.004987029317369968,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.99829,
+   "recount": 0.9982925181126078,
+   "same": true
+  },
+  {
+   "what": "every-1-days: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.97305,
+   "recount": 0.9730462774393963,
+   "same": true
+  },
+  {
+   "what": "every-1-days: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-1-days: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.24865,
+   "recount": 0.24865024743485886,
+   "same": true
+  },
+  {
+   "what": "every-1-days: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.12861,
+   "recount": 0.12860970313638406,
+   "same": true
+  },
+  {
+   "what": "every-7-days: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.91872,
+   "recount": 0.9187165072780682,
+   "same": true
+  },
+  {
+   "what": "every-7-days: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-7-days: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.03532,
+   "recount": 0.03531778284394923,
+   "same": true
+  },
+  {
+   "what": "every-7-days: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.38784,
+   "recount": 0.3878442335878211,
+   "same": true
+  },
+  {
+   "what": "every-30-days: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.79505,
+   "recount": 0.7950503505297833,
+   "same": true
+  },
+  {
+   "what": "every-30-days: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-30-days: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.00819,
+   "recount": 0.008187091293633595,
+   "same": true
+  },
+  {
+   "what": "every-30-days: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.97792,
+   "recount": 0.9779173736393993,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.91487,
+   "recount": 0.9148686569125224,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.02353,
+   "recount": 0.023531500645063638,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.4062,
+   "recount": 0.40620425388236064,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.77007,
+   "recount": 0.7700674781564104,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0064,
+   "recount": 0.006404870689481455,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.09712,
+   "recount": 1.097123163941995,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.58223,
+   "recount": 0.5822266853115351,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.00203,
+   "recount": 0.0020267671183679466,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.99341,
+   "recount": 1.993405618076649,
+   "same": true
+  },
+  {
+   "what": "trigger+check: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.05496,
+   "recount": 0.05496318368125572,
+   "same": true
+  },
+  {
+   "what": "trigger+check: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: recall, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: false_alarm_rate, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: checks_per_use, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.05296,
+   "recount": 0.05296288186043429,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: missed_per_1000_uses, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "stale uses per 1,000, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 4.7715,
+   "recount": 4.771500591326995,
+   "same": true
+  },
+  {
+   "what": "H4 difference, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.02943,
+   "recount": 0.02943138121537065,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 30 days, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.06207,
+   "recount": 0.06206745802181072,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 90 days, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.33358,
+   "recount": 0.3335806121304356,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2025Q4, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.5814,
+   "recount": 0.5813953488372093,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q1, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.55939,
+   "recount": 0.5593869731800766,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q2, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.63408,
+   "recount": 0.6340782122905028,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q3, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.793,
+   "recount": 0.793002915451895,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q4, command, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.89383,
+   "recount": 0.8938271604938272,
+   "same": true
+  },
+  {
+   "what": "never: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 6.67462,
+   "recount": 6.67461862771463,
+   "same": true
+  },
+  {
+   "what": "age>7d: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.81728,
+   "recount": 0.8172790084601806,
+   "same": true
+  },
+  {
+   "what": "age>7d: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.7864,
+   "recount": 0.7864042420622769,
+   "same": true
+  },
+  {
+   "what": "age>7d: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>7d: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.17039,
+   "recount": 1.17039128194949,
+   "same": true
+  },
+  {
+   "what": "age>30d: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.66082,
+   "recount": 0.6608178429514548,
+   "same": true
+  },
+  {
+   "what": "age>30d: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.60231,
+   "recount": 0.6023148849962464,
+   "same": true
+  },
+  {
+   "what": "age>30d: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>30d: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 2.16263,
+   "recount": 2.1626314451994126,
+   "same": true
+  },
+  {
+   "what": "age>90d: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.4407,
+   "recount": 0.4407038044619029,
+   "same": true
+  },
+  {
+   "what": "age>90d: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.38136,
+   "recount": 0.3813550292347547,
+   "same": true
+  },
+  {
+   "what": "age>90d: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>90d: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 3.28563,
+   "recount": 3.285632685911461,
+   "same": true
+  },
+  {
+   "what": "age>180d: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.23849,
+   "recount": 0.23849179130430886,
+   "same": true
+  },
+  {
+   "what": "age>180d: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.20437,
+   "recount": 0.20437307756044618,
+   "same": true
+  },
+  {
+   "what": "age>180d: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>180d: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 4.54564,
+   "recount": 4.545642264079234,
+   "same": true
+  },
+  {
+   "what": "touched: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.9524,
+   "recount": 0.952396269397343,
+   "same": true
+  },
+  {
+   "what": "touched: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.64418,
+   "recount": 0.6441808805336654,
+   "same": true
+  },
+  {
+   "what": "touched: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.35586,
+   "recount": 0.3558565705213536,
+   "same": true
+  },
+  {
+   "what": "touched-struct: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.9524,
+   "recount": 0.952396269397343,
+   "same": true
+  },
+  {
+   "what": "touched-struct: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.51414,
+   "recount": 0.5141440431973944,
+   "same": true
+  },
+  {
+   "what": "touched-struct: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched-struct: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.35586,
+   "recount": 0.3558565705213536,
+   "same": true
+  },
+  {
+   "what": "check-at-use: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.78829,
+   "recount": 0.7882940496762877,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.10429,
+   "recount": 0.10429079427513191,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.29175,
+   "recount": 1.2917538806623168,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.54522,
+   "recount": 0.5452237103547729,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.02276,
+   "recount": 0.022758476378435234,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 2.79343,
+   "recount": 2.7934255154003886,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.33257,
+   "recount": 0.33256721359499297,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.00789,
+   "recount": 0.00788583357788973,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 4.82936,
+   "recount": 4.829355034814126,
+   "same": true
+  },
+  {
+   "what": "every-1-days: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.73131,
+   "recount": 0.7313118654237833,
+   "same": true
+  },
+  {
+   "what": "every-1-days: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-1-days: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 3.27198,
+   "recount": 3.2719832656074597,
+   "same": true
+  },
+  {
+   "what": "every-1-days: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0808,
+   "recount": 1.0808034733496221,
+   "same": true
+  },
+  {
+   "what": "every-7-days: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.63974,
+   "recount": 0.6397369428763044,
+   "same": true
+  },
+  {
+   "what": "every-7-days: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-7-days: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.46536,
+   "recount": 0.4653601818149549,
+   "same": true
+  },
+  {
+   "what": "every-7-days: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.75318,
+   "recount": 1.753175581149407,
+   "same": true
+  },
+  {
+   "what": "every-30-days: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.50782,
+   "recount": 0.5078230213990494,
+   "same": true
+  },
+  {
+   "what": "every-30-days: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-30-days: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.10937,
+   "recount": 0.10936889513255313,
+   "same": true
+  },
+  {
+   "what": "every-30-days: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 2.52739,
+   "recount": 2.5273932138809516,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.67765,
+   "recount": 0.6776504312844382,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.11667,
+   "recount": 0.11666581971490628,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.54168,
+   "recount": 1.54168323576537,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.49773,
+   "recount": 0.4977303816679832,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.04532,
+   "recount": 0.045321122863487794,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 2.64714,
+   "recount": 2.647142920249945,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.33339,
+   "recount": 0.33338907961681435,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.01817,
+   "recount": 0.018172251968627484,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 3.76109,
+   "recount": 3.761094098022661,
+   "same": true
+  },
+  {
+   "what": "trigger+check: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.14087,
+   "recount": 0.14088235122203493,
+   "same": true
+  },
+  {
+   "what": "trigger+check: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: recall, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: false_alarm_rate, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: checks_per_use, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.13169,
+   "recount": 0.13170107930529182,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: missed_per_1000_uses, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "stale uses per 1,000, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 6.67462,
+   "recount": 6.67461862771463,
+   "same": true
+  },
+  {
+   "what": "H4 difference, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.01503,
+   "recount": 0.015035259590385553,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 30 days, command, by project",
+   "type": "estimate",
+   "study_on_these_files": -0.08817,
+   "recount": -0.08817084179885208,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 90 days, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.13279,
+   "recount": 0.13278901396263962,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2025Q4, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.47257,
+   "recount": 0.4725700081168831,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q1, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.58333,
+   "recount": 0.5833333333333333,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q2, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.63391,
+   "recount": 0.6339058790671693,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q3, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.77786,
+   "recount": 0.7778571428571428,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q4, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.86063,
+   "recount": 0.8606272515363425,
+   "same": true
+  },
+  {
+   "what": "share put right, command",
+   "type": "estimate",
+   "study_on_these_files": 0.65789,
+   "recount": 0.6578947368421053,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026, command, by statement",
+   "type": "estimate",
+   "study_on_these_files": 0.24769,
+   "recount": 0.24768908980562707,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026, command, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.2188,
+   "recount": 0.21880245901592715,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q1, command",
+   "type": "estimate",
+   "study_on_these_files": 0.41543,
+   "recount": 0.41542672674290215,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q2, command",
+   "type": "estimate",
+   "study_on_these_files": 0.32478,
+   "recount": 0.32478107385898175,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q3, command",
+   "type": "estimate",
+   "study_on_these_files": 0.1533,
+   "recount": 0.15329725003238764,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q4, command",
+   "type": "estimate",
+   "study_on_these_files": 0.09725,
+   "recount": 0.09725130858823669,
+   "same": true
+  },
+  {
+   "what": "gone stale after 30 days, command",
+   "type": "estimate",
+   "study_on_these_files": 0.0073,
+   "recount": 0.007301776299475205,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 30 days, command",
+   "type": "estimate",
+   "study_on_these_files": 0.00768000000000002,
+   "recount": 0.007677361821131323,
+   "same": true
+  },
+  {
+   "what": "gone stale after 90 days, command",
+   "type": "estimate",
+   "study_on_these_files": 0.01304,
+   "recount": 0.013042065792925316,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 90 days, command",
+   "type": "estimate",
+   "study_on_these_files": 0.014229999999999965,
+   "recount": 0.014227982459476207,
+   "same": true
+  },
+  {
+   "what": "gone stale after 180 days, command",
+   "type": "estimate",
+   "study_on_these_files": 0.01631,
+   "recount": 0.0163058657719834,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 180 days, command",
+   "type": "estimate",
+   "study_on_these_files": 0.018220000000000014,
+   "recount": 0.018219120020881663,
+   "same": true
+  },
+  {
+   "what": "gone stale after 365 days, command",
+   "type": "estimate",
+   "study_on_these_files": 0.02199,
+   "recount": 0.021987930877410192,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 365 days, command",
+   "type": "estimate",
+   "study_on_these_files": 0.026059999999999972,
+   "recount": 0.026055424405274086,
+   "same": true
+  },
+  {
+   "what": "slope of the share left stale, command, all",
+   "type": "estimate",
+   "study_on_these_files": -9.03,
+   "recount": -9.03335587402887,
+   "same": true
+  },
+  {
+   "what": "slope of the share left stale, command, inside projects",
+   "type": "estimate",
+   "study_on_these_files": -4.15,
+   "recount": -4.1539075574264,
+   "same": true
+  },
+  {
+   "what": "never: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 97.37977,
+   "recount": 97.37976648837254,
+   "same": true
+  },
+  {
+   "what": "age>7d: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.97617,
+   "recount": 0.9761690105535172,
+   "same": true
+  },
+  {
+   "what": "age>7d: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.90039,
+   "recount": 0.9003938453600419,
+   "same": true
+  },
+  {
+   "what": "age>7d: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>7d: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 2.32066,
+   "recount": 2.320656187485358,
+   "same": true
+  },
+  {
+   "what": "age>30d: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.89558,
+   "recount": 0.8955833361456761,
+   "same": true
+  },
+  {
+   "what": "age>30d: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.70677,
+   "recount": 0.7067703744235616,
+   "same": true
+  },
+  {
+   "what": "age>30d: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>30d: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 10.16807,
+   "recount": 10.168070343628946,
+   "same": true
+  },
+  {
+   "what": "age>90d: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.67265,
+   "recount": 0.6726481180605441,
+   "same": true
+  },
+  {
+   "what": "age>90d: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.40631,
+   "recount": 0.406305686831563,
+   "same": true
+  },
+  {
+   "what": "age>90d: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>90d: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 31.87745,
+   "recount": 31.877449822793512,
+   "same": true
+  },
+  {
+   "what": "age>180d: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.32392,
+   "recount": 0.323924037817172,
+   "same": true
+  },
+  {
+   "what": "age>180d: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.19239,
+   "recount": 0.1923876328811983,
+   "same": true
+  },
+  {
+   "what": "age>180d: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>180d: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 65.83612,
+   "recount": 65.83611932576558,
+   "same": true
+  },
+  {
+   "what": "touched: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.99573,
+   "recount": 0.9957284530346786,
+   "same": true
+  },
+  {
+   "what": "touched: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.95063,
+   "recount": 0.9506309743875684,
+   "same": true
+  },
+  {
+   "what": "touched: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.41596,
+   "recount": 0.41596224602711457,
+   "same": true
+  },
+  {
+   "what": "touched-struct: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.99573,
+   "recount": 0.9957284530346786,
+   "same": true
+  },
+  {
+   "what": "touched-struct: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.95063,
+   "recount": 0.9506309743875684,
+   "same": true
+  },
+  {
+   "what": "touched-struct: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched-struct: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.41596,
+   "recount": 0.41596224602711457,
+   "same": true
+  },
+  {
+   "what": "check-at-use: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.98894,
+   "recount": 0.9889402610175538,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.10016,
+   "recount": 0.10016474170669404,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.07699,
+   "recount": 1.076994799532958,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.93976,
+   "recount": 0.9397596170071209,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.02001,
+   "recount": 0.020010319243981577,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 5.86619,
+   "recount": 5.8661944290167,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.82352,
+   "recount": 0.8235166498729625,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.00497,
+   "recount": 0.004971359168375977,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 17.18591,
+   "recount": 17.18590742445661,
+   "same": true
+  },
+  {
+   "what": "every-1-days: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.98441,
+   "recount": 0.9844083714606666,
+   "same": true
+  },
+  {
+   "what": "every-1-days: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-1-days: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.30739,
+   "recount": 0.3073937523972993,
+   "same": true
+  },
+  {
+   "what": "every-1-days: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.51831,
+   "recount": 1.5183091463337341,
+   "same": true
+  },
+  {
+   "what": "every-7-days: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.94773,
+   "recount": 0.9477289930044981,
+   "same": true
+  },
+  {
+   "what": "every-7-days: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-7-days: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.04372,
+   "recount": 0.04372110623422242,
+   "same": true
+  },
+  {
+   "what": "every-7-days: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 5.09014,
+   "recount": 5.090138455334059,
+   "same": true
+  },
+  {
+   "what": "every-30-days: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.8359,
+   "recount": 0.8359022076087533,
+   "same": true
+  },
+  {
+   "what": "every-30-days: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-30-days: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.01013,
+   "recount": 0.010134737025945058,
+   "same": true
+  },
+  {
+   "what": "every-30-days: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 15.9798,
+   "recount": 15.97980470431704,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.9513,
+   "recount": 0.9513014718998741,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.02725,
+   "recount": 0.02725303884833857,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 4.74225,
+   "recount": 4.742251294717702,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.8519,
+   "recount": 0.8518988135127448,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0076,
+   "recount": 0.007600935398621878,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 14.42206,
+   "recount": 14.422058956779832,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.5525,
+   "recount": 0.5524951908937947,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.00237,
+   "recount": 0.0023671350389037377,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 43.57791,
+   "recount": 43.577913813186,
+   "same": true
+  },
+  {
+   "what": "trigger+check: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.11674,
+   "recount": 0.11673797336245383,
+   "same": true
+  },
+  {
+   "what": "trigger+check: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: recall, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: false_alarm_rate, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: checks_per_use, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.11674,
+   "recount": 0.11673797336245383,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: missed_per_1000_uses, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "stale uses per 1,000, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 97.37977,
+   "recount": 97.37976648837254,
+   "same": true
+  },
+  {
+   "what": "H4 difference, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.08948,
+   "recount": 0.08948493451411525,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 30 days, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.24386,
+   "recount": 0.24386059996400675,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 90 days, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.54433,
+   "recount": 0.5443252875560054,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2025Q4, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.23636,
+   "recount": 0.23636363636363636,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q1, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.2013,
+   "recount": 0.2012987012987013,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q2, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.26804,
+   "recount": 0.26804123711340205,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q3, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.44495,
+   "recount": 0.44495412844036697,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q4, version, by use",
+   "type": "estimate",
+   "study_on_these_files": 0.69261,
+   "recount": 0.6926070038910506,
+   "same": true
+  },
+  {
+   "what": "never: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "never: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 87.0395,
+   "recount": 87.03950037951938,
+   "same": true
+  },
+  {
+   "what": "age>7d: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.93578,
+   "recount": 0.9357752535544412,
+   "same": true
+  },
+  {
+   "what": "age>7d: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.75272,
+   "recount": 0.7527231484739874,
+   "same": true
+  },
+  {
+   "what": "age>7d: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>7d: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 4.86948,
+   "recount": 4.869480704240176,
+   "same": true
+  },
+  {
+   "what": "age>30d: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.84745,
+   "recount": 0.8474481844961769,
+   "same": true
+  },
+  {
+   "what": "age>30d: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.54436,
+   "recount": 0.5443644021756269,
+   "same": true
+  },
+  {
+   "what": "age>30d: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>30d: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 11.29137,
+   "recount": 11.29137199693709,
+   "same": true
+  },
+  {
+   "what": "age>90d: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.64747,
+   "recount": 0.6474652226437609,
+   "same": true
+  },
+  {
+   "what": "age>90d: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.31235,
+   "recount": 0.312351232147157,
+   "same": true
+  },
+  {
+   "what": "age>90d: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>90d: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 27.74131,
+   "recount": 27.74131264630519,
+   "same": true
+  },
+  {
+   "what": "age>180d: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.37173,
+   "recount": 0.37173386360111005,
+   "same": true
+  },
+  {
+   "what": "age>180d: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.15048,
+   "recount": 0.15048054415216439,
+   "same": true
+  },
+  {
+   "what": "age>180d: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "age>180d: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 50.95056,
+   "recount": 50.9505649691767,
+   "same": true
+  },
+  {
+   "what": "touched: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.99189,
+   "recount": 0.9918902848780118,
+   "same": true
+  },
+  {
+   "what": "touched: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.81669,
+   "recount": 0.8166874275858614,
+   "same": true
+  },
+  {
+   "what": "touched: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.68681,
+   "recount": 0.6868122193827194,
+   "same": true
+  },
+  {
+   "what": "touched-struct: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.99189,
+   "recount": 0.9918902848780118,
+   "same": true
+  },
+  {
+   "what": "touched-struct: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.81669,
+   "recount": 0.8166874275858614,
+   "same": true
+  },
+  {
+   "what": "touched-struct: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "touched-struct: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.68681,
+   "recount": 0.6868122193827194,
+   "same": true
+  },
+  {
+   "what": "check-at-use: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "check-at-use: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.83821,
+   "recount": 0.8382122794951693,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.10595,
+   "recount": 0.10595297098490056,
+   "same": true
+  },
+  {
+   "what": "every-10-commits: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 9.72479,
+   "recount": 9.724794445122463,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.56546,
+   "recount": 0.5654621412738556,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.02186,
+   "recount": 0.021859600894390954,
+   "same": true
+  },
+  {
+   "what": "every-50-commits: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 31.64613,
+   "recount": 31.64612876457784,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.33948,
+   "recount": 0.33947606622022386,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.00787,
+   "recount": 0.007867547765702412,
+   "same": true
+  },
+  {
+   "what": "every-200-commits: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 52.40129,
+   "recount": 52.40129049822862,
+   "same": true
+  },
+  {
+   "what": "every-1-days: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.84959,
+   "recount": 0.8495868987443805,
+   "same": true
+  },
+  {
+   "what": "every-1-days: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-1-days: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 3.28118,
+   "recount": 3.2811834589982567,
+   "same": true
+  },
+  {
+   "what": "every-1-days: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 6.98848,
+   "recount": 6.988478236853075,
+   "same": true
+  },
+  {
+   "what": "every-7-days: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.77083,
+   "recount": 0.7708292318617871,
+   "same": true
+  },
+  {
+   "what": "every-7-days: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-7-days: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.46974,
+   "recount": 0.469742209620622,
+   "same": true
+  },
+  {
+   "what": "every-7-days: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 10.96568,
+   "recount": 10.965676627536363,
+   "same": true
+  },
+  {
+   "what": "every-30-days: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.63383,
+   "recount": 0.6338325763307273,
+   "same": true
+  },
+  {
+   "what": "every-30-days: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "every-30-days: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.10963,
+   "recount": 0.10963260783622138,
+   "same": true
+  },
+  {
+   "what": "every-30-days: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 19.36133,
+   "recount": 19.361334052021945,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.78764,
+   "recount": 0.7876366624831546,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.11825,
+   "recount": 0.11825472550835522,
+   "same": true
+  },
+  {
+   "what": "ttl-7d: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 9.92587,
+   "recount": 9.925868764008463,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.66024,
+   "recount": 0.6602412730885925,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.04599,
+   "recount": 0.04599102157836706,
+   "same": true
+  },
+  {
+   "what": "ttl-30d: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 18.25111,
+   "recount": 18.25111443539351,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.44768,
+   "recount": 0.4476808962820285,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.01853,
+   "recount": 0.01852520002760867,
+   "same": true
+  },
+  {
+   "what": "ttl-90d: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 35.85244,
+   "recount": 35.85243584782159,
+   "same": true
+  },
+  {
+   "what": "trigger+check: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger+check: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.2336,
+   "recount": 0.2336000242695762,
+   "same": true
+  },
+  {
+   "what": "trigger+check: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: recall, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 1.0,
+   "recount": 1.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: false_alarm_rate, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: checks_per_use, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.2336,
+   "recount": 0.2336000242695762,
+   "same": true
+  },
+  {
+   "what": "trigger-struct+check: missed_per_1000_uses, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.0,
+   "recount": 0.0,
+   "same": true
+  },
+  {
+   "what": "stale uses per 1,000, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 87.0395,
+   "recount": 87.03950037951938,
+   "same": true
+  },
+  {
+   "what": "H4 difference, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.11535,
+   "recount": 0.11534529876122095,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 30 days, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.27232,
+   "recount": 0.27232302541023445,
+   "same": true
+  },
+  {
+   "what": "false alarms, structural touch minus 90 days, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.50434,
+   "recount": 0.5043361954387042,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2025Q4, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.21861,
+   "recount": 0.21861471861471865,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q1, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.2127,
+   "recount": 0.2126984126984127,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q2, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.23994,
+   "recount": 0.23993558776167473,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q3, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.45146,
+   "recount": 0.45145784081954293,
+   "same": true
+  },
+  {
+   "what": "corrected in the same commit, 2026Q4, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 0.69576,
+   "recount": 0.6957575757575757,
+   "same": true
+  },
+  {
+   "what": "share put right, version",
+   "type": "estimate",
+   "study_on_these_files": 0.52218,
+   "recount": 0.5221843003412969,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026, version, by statement",
+   "type": "estimate",
+   "study_on_these_files": 2.80075,
+   "recount": 2.80075455634424,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026, version, by project",
+   "type": "estimate",
+   "study_on_these_files": 2.4774,
+   "recount": 2.477403374273303,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q1, version",
+   "type": "estimate",
+   "study_on_these_files": 3.90012,
+   "recount": 3.900118830736501,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q2, version",
+   "type": "estimate",
+   "study_on_these_files": 2.9712,
+   "recount": 2.971201157605104,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q3, version",
+   "type": "estimate",
+   "study_on_these_files": 2.42954,
+   "recount": 2.429537502413492,
+   "same": true
+  },
+  {
+   "what": "gone stale per 100 statement-months, 2026Q4, version",
+   "type": "estimate",
+   "study_on_these_files": 1.90216,
+   "recount": 1.9021607346218623,
+   "same": true
+  },
+  {
+   "what": "gone stale after 30 days, version",
+   "type": "estimate",
+   "study_on_these_files": 0.04601,
+   "recount": 0.046008392126994445,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 30 days, version",
+   "type": "estimate",
+   "study_on_these_files": 0.04864999999999997,
+   "recount": 0.04864720480353679,
+   "same": true
+  },
+  {
+   "what": "gone stale after 90 days, version",
+   "type": "estimate",
+   "study_on_these_files": 0.0917,
+   "recount": 0.09170146207848257,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 90 days, version",
+   "type": "estimate",
+   "study_on_these_files": 0.10150999999999999,
+   "recount": 0.10151085395060089,
+   "same": true
+  },
+  {
+   "what": "gone stale after 180 days, version",
+   "type": "estimate",
+   "study_on_these_files": 0.1403,
+   "recount": 0.14030287442654188,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 180 days, version",
+   "type": "estimate",
+   "study_on_these_files": 0.16493999999999998,
+   "recount": 0.16493579185641205,
+   "same": true
+  },
+  {
+   "what": "gone stale after 365 days, version",
+   "type": "estimate",
+   "study_on_these_files": 0.20047,
+   "recount": 0.20047170295652442,
+   "same": true
+  },
+  {
+   "what": "the same without counting removal as an end, 365 days, version",
+   "type": "estimate",
+   "study_on_these_files": 0.26036000000000004,
+   "recount": 0.26036493375220504,
+   "same": true
+  },
+  {
+   "what": "slope of the share left stale, version, all",
+   "type": "estimate",
+   "study_on_these_files": -13.15,
+   "recount": -13.152733466479127,
+   "same": true
+  },
+  {
+   "what": "slope of the share left stale, version, inside projects",
+   "type": "estimate",
+   "study_on_these_files": -13.07,
+   "recount": -13.073136148350631,
+   "same": true
+  },
+  {
+   "what": "ratio h2d",
+   "type": "estimate",
+   "study_on_these_files": 1.2086,
+   "recount": 1.2096454013057545,
+   "same": false
+  },
+  {
+   "what": "ratio h2d, inside projects",
+   "type": "estimate",
+   "study_on_these_files": 1.1514,
+   "recount": 1.1529537902492684,
+   "same": false
+  },
+  {
+   "what": "ratio h3a",
+   "type": "estimate",
+   "study_on_these_files": 0.9891,
+   "recount": 0.9891063472094411,
+   "same": true
+  },
+  {
+   "what": "ratio h3a, inside projects",
+   "type": "estimate",
+   "study_on_these_files": 1.4137,
+   "recount": 1.413696522543255,
+   "same": true
+  },
+  {
+   "what": "ratio h3b",
+   "type": "estimate",
+   "study_on_these_files": 0.6398,
+   "recount": 0.6397773696237747,
+   "same": true
+  },
+  {
+   "what": "ratio h3b, inside projects",
+   "type": "estimate",
+   "study_on_these_files": 0.623,
+   "recount": 0.6229909770455959,
+   "same": true
+  },
+  {
+   "what": "ratio kinds_command",
+   "type": "estimate",
+   "study_on_these_files": 0.5882,
+   "recount": 0.5882307787444965,
+   "same": true
+  },
+  {
+   "what": "ratio kinds_command, inside projects",
+   "type": "estimate",
+   "study_on_these_files": 0.5913,
+   "recount": 0.5913040395015041,
+   "same": true
+  },
+  {
+   "what": "ratio kinds_version",
+   "type": "estimate",
+   "study_on_these_files": 5.4785,
+   "recount": 5.4784757604630485,
+   "same": true
+  },
+  {
+   "what": "ratio kinds_version, inside projects",
+   "type": "estimate",
+   "study_on_these_files": 6.4026,
+   "recount": 6.402620096210207,
+   "same": true
+  },
+  {
+   "what": "ratio early",
+   "type": "estimate",
+   "study_on_these_files": 3.4696,
+   "recount": 3.4696079781808358,
+   "same": true
+  },
+  {
+   "what": "ratio early, inside projects",
+   "type": "estimate",
+   "study_on_these_files": 2.6344,
+   "recount": 2.6343636742383154,
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "item": "D001",
+  "packet_item": "C023",
+  "reading_1": "A",
+  "reading_2": "B"
+ },
+ {
+  "item": "D002",
+  "packet_item": "C052",
+  "reading_1": "B",
+  "reading_2": "A"
+ },
+ {
+  "item": "D003",
+  "packet_item": "C073",
+  "reading_1": "A",
+  "reading_2": "B"
+ },
+ {
+  "item": "D004",
+  "packet_item": "C119",
+  "reading_1": "B",
+  "reading_2": "A"
+ },
+ {
+  "item": "D005",
+  "packet_item": "S023",
+  "reading_1": "A",
+  "reading_2": "B"
+ },
+ {
+  "item": "D006",
+  "packet_item": "S079",
+  "reading_1": "B",
+  "reading_2": "A"
+ }
+]

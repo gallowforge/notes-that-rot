@@ -1,0 +1,919 @@
+{
+ "plan": {
+  "file": "PROTOCOL.md",
+  "sha256": "5824eab0d69491a4cafdc707660462a1928071a16e078800d51e010a1bd16627",
+  "release": "v1.2"
+ },
+ "predictions": [
+  {
+   "prediction": "H2d, documents against notes, path",
+   "judged_as": "H2d hazard, comparison documents against instruction files (path)",
+   "means": "notes for agents go stale at another rate than the documents beside them",
+   "against": "alike: being an instruction file makes no difference",
+   "direction": "no direction predicted",
+   "wording": "For path claims, the hazard of going stale differs between instruction files and the comparison documents (`README.md`, `CONTRIBUTING.md`) of the same repositories over the same window. The closest study found no difference inside projects that have both [@ghimire2026map]. For commands and versions the same comparison is descriptive (section 4.6).",
+   "seen_on_the_slice_before_the_plan": false,
+   "verdict": "undecided",
+   "before_the_checks": "undecided",
+   "the_plan_names_this_answer_as_speaking_against_it": false,
+   "result": {
+    "est": 1.2108,
+    "ci": [
+     0.915,
+     1.6022
+    ]
+   },
+   "p": 0.1807069299534928,
+   "level": 0.025,
+   "notes": [
+    "without OpenAgentsInc/openagents: alike",
+    "without affaan-m/ECC: alike"
+   ],
+   "samples": [
+    {
+     "cohort": {
+      "est": 1.3656,
+      "ci": [
+       0.87453,
+       2.13237
+      ]
+     },
+     "fresh": {
+      "est": 1.1226,
+      "ci": [
+       0.81453,
+       1.54713
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "prediction": "H3a, commands repaired faster",
+   "judged_as": "H3a repair, command against path",
+   "means": "stale commands are repaired sooner than stale paths",
+   "against": "contradicted (later), or alike",
+   "direction": "direction predicted",
+   "wording": "Stale command claims are repaired faster than stale path claims: the hazard ratio of repair, command against path, is above 1.",
+   "seen_on_the_slice_before_the_plan": false,
+   "verdict": "alike",
+   "before_the_checks": "alike",
+   "the_plan_names_this_answer_as_speaking_against_it": true,
+   "result": {
+    "est": 0.9947,
+    "ci": [
+     0.7336,
+     1.3487
+    ]
+   },
+   "p": 0.9727105933684689,
+   "level": 0.025,
+   "notes": [],
+   "samples": [
+    {
+     "cohort": {
+      "est": 1.2846,
+      "ci": [
+       0.96444,
+       1.7112
+      ]
+     },
+     "fresh": {
+      "est": 0.7805,
+      "ci": [
+       0.46291,
+       1.31635
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "prediction": "H3b, versions against paths, repair",
+   "judged_as": "H3b repair, version against path",
+   "means": "the two are repaired at different rates",
+   "against": "alike",
+   "direction": "no direction predicted",
+   "wording": "The hazard of repair differs between version and path claims.",
+   "seen_on_the_slice_before_the_plan": false,
+   "verdict": "supported",
+   "before_the_checks": "supported",
+   "the_plan_names_this_answer_as_speaking_against_it": false,
+   "result": {
+    "est": 0.6387,
+    "ci": [
+     0.5084,
+     0.8025
+    ]
+   },
+   "p": 0.00011830829534807886,
+   "level": 0.0125,
+   "notes": [],
+   "samples": [
+    {
+     "cohort": {
+      "est": 0.7252,
+      "ci": [
+       0.54859,
+       0.95886
+      ]
+     },
+     "fresh": {
+      "est": 0.4726,
+      "ci": [
+       0.31357,
+       0.71237
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "prediction": "H4, structural trigger against 7-day time-to-live, paths",
+   "judged_as": "H4 structural trigger costs at most the margin more than a 7-day time-to-live (path)",
+   "means": "a fixed expiry has nothing to offer except simplicity",
+   "against": "contradicted",
+   "direction": "direction predicted",
+   "wording": "Re-checking a claim only after a file it depends on was deleted, added or renamed (the *structural trigger*) costs at most a negligible amount more than re-checking it every 7 days (a *7-day time-to-live*). Negligible is fixed at 0.02 checks per use, one check in fifty uses. By construction the trigger misses no staleness that the checker can see, and a time-to-live does miss some. If H4 holds, a fixed expiry therefore has nothing to offer except simplicity. H4 counts as supported only if the difference is below the margin in both weightings of section 7.4. *If it is not found:* the two are on a trade-off, and the price of the missing staleness is stated in checks. If only one weighting is below the margin, the conclusion is that the answer depends on how busy the repository is; both numbers are given and neither is called the main one. The margin was chosen after seeing the slice, where the interval by use contains it.",
+   "seen_on_the_slice_before_the_plan": false,
+   "verdict": "supported",
+   "before_the_checks": "supported",
+   "the_plan_names_this_answer_as_speaking_against_it": false,
+   "result": {
+    "by_use": {
+     "est": 0.00772,
+     "ci": [
+      0.00368,
+      0.01337
+     ]
+    },
+    "by_repository": {
+     "est": -0.05411,
+     "ci": [
+      -0.05961,
+      -0.04863
+     ]
+    }
+   },
+   "p": 0.00027,
+   "level": 0.016666666666666666,
+   "notes": [
+    "the two samples differ in size: no pooled size is given"
+   ],
+   "samples": [
+    {
+     "cohort": {
+      "est": -0.00171,
+      "ci": [
+       -0.00557,
+       0.00175
+      ]
+     },
+     "fresh": {
+      "est": 0.0178,
+      "ci": [
+       0.00877,
+       0.03464
+      ]
+     }
+    },
+    {
+     "cohort": {
+      "est": -0.08364,
+      "ci": [
+       -0.08988,
+       -0.07753
+      ]
+     },
+     "fresh": {
+      "est": -0.02309,
+      "ci": [
+       -0.03205,
+       -0.01414
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "prediction": "Versions go stale faster than paths",
+   "judged_as": "version claims go stale faster than path claims",
+   "means": "the interval lies above 1",
+   "against": "it contains 1 or lies below",
+   "seen_on_the_slice_before_the_plan": true,
+   "verdict": "replicated",
+   "before_the_checks": "replicated",
+   "the_plan_names_this_answer_as_speaking_against_it": false,
+   "result": {
+    "H2a hazard ratio, version against path": {
+     "est": 5.4589,
+     "ci": [
+      4.4401,
+      6.7115
+     ]
+    }
+   },
+   "p": null,
+   "level": null,
+   "notes": [
+    "the two samples differ in size: no pooled size is given"
+   ],
+   "samples": [
+    {
+     "cohort": {
+      "est": 9.242,
+      "ci": [
+       7.2691,
+       11.7504
+      ]
+     },
+     "fresh": {
+      "est": 2.5762,
+      "ci": [
+       1.8652,
+       3.5581
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "prediction": "The first 30 days are the most dangerous (path)",
+   "judged_as": "a path claim is more likely to go stale in its first 30 days than from day 31 to 180",
+   "means": "the interval lies above 1",
+   "against": "it contains 1 or lies below; the finding of the slice was then a matter of that sample",
+   "seen_on_the_slice_before_the_plan": true,
+   "verdict": "replicated",
+   "before_the_checks": "replicated",
+   "the_plan_names_this_answer_as_speaking_against_it": false,
+   "result": {
+    "RQ2 hazard ratio, first 30 days against days 31 to 180, path": {
+     "est": 3.4674,
+     "ci": [
+      2.558,
+      4.7001
+     ]
+    }
+   },
+   "p": null,
+   "level": null,
+   "notes": [],
+   "samples": [
+    {
+     "cohort": {
+      "est": 3.1763,
+      "ci": [
+       2.2702,
+       4.444
+      ]
+     },
+     "fresh": {
+      "est": 3.7208,
+      "ci": [
+       2.3352,
+       5.9287
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "prediction": "More is corrected in the same commit (path, command)",
+   "judged_as": "the share of breaking changes to path claims that the same commit corrects rose",
+   "means": "the slope of the share left stale is below 0 with claim age in the model, and inside repositories, and outside the range that shuffled dates produce (section 8.7, N2)",
+   "against": "any of these fails",
+   "seen_on_the_slice_before_the_plan": true,
+   "verdict": "replicated",
+   "before_the_checks": "replicated",
+   "the_plan_names_this_answer_as_speaking_against_it": false,
+   "result": {
+    "RQ3 slope of the share left stale, points per quarter, path": {
+     "est": -12.53,
+     "ci": [
+      -14.9,
+      -10.17
+     ]
+    },
+    "RQ3 slope of the share left stale, points per quarter, path, inside repositories": {
+     "est": -11.76,
+     "ci": [
+      -16.35,
+      -7.16
+     ]
+    }
+   },
+   "p": null,
+   "level": null,
+   "notes": [
+    "the two samples differ in size: no pooled size is given"
+   ],
+   "samples": [
+    {
+     "cohort": {
+      "est": -10.78,
+      "ci": [
+       -14.06,
+       -7.5
+      ]
+     },
+     "fresh": {
+      "est": -14.22,
+      "ci": [
+       -16.98,
+       -11.47
+      ]
+     }
+    },
+    {
+     "cohort": {
+      "est": -7.48,
+      "ci": [
+       -12.8,
+       -2.17
+      ]
+     },
+     "fresh": {
+      "est": -16.82,
+      "ci": [
+       -20.7,
+       -12.95
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "prediction": "More is corrected in the same commit (path, command)",
+   "judged_as": "the share of breaking changes to command claims that the same commit corrects rose",
+   "means": "the slope of the share left stale is below 0 with claim age in the model, and inside repositories, and outside the range that shuffled dates produce (section 8.7, N2)",
+   "against": "any of these fails",
+   "seen_on_the_slice_before_the_plan": true,
+   "verdict": "not established",
+   "before_the_checks": "not replicated",
+   "the_plan_names_this_answer_as_speaking_against_it": false,
+   "result": {
+    "RQ3 slope of the share left stale, points per quarter, command": {
+     "est": -9.04,
+     "ci": [
+      -12.7,
+      -5.37
+     ]
+    },
+    "RQ3 slope of the share left stale, points per quarter, command, inside repositories": {
+     "est": -4.11,
+     "ci": [
+      -11.04,
+      2.82
+     ]
+    }
+   },
+   "p": null,
+   "level": null,
+   "notes": [
+    "without OpenAgentsInc/openagents: replicated",
+    "the two samples differ in size: no pooled size is given"
+   ],
+   "samples": [
+    {
+     "cohort": {
+      "est": -5.04,
+      "ci": [
+       -9.33,
+       -0.75
+      ]
+     },
+     "fresh": {
+      "est": -15.76,
+      "ci": [
+       -20.98,
+       -10.54
+      ]
+     }
+    },
+    {
+     "cohort": {
+      "est": -2.3,
+      "ci": [
+       -9.44,
+       4.84
+      ]
+     },
+     "fresh": {
+      "est": -14.02,
+      "ci": [
+       -22.02,
+       -6.02
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "prediction": "A 30-day time-to-live misses more than 5% (path)",
+   "judged_as": "a 30-day time-to-live misses more than 5% of the stale uses of path claims",
+   "means": "the interval of its recall lies below 0.95 in both weightings",
+   "against": "it reaches 0.95 in either",
+   "seen_on_the_slice_before_the_plan": true,
+   "verdict": "replicated",
+   "before_the_checks": "replicated",
+   "the_plan_names_this_answer_as_speaking_against_it": false,
+   "result": {
+    "RQ4 recall, 30-day time-to-live, path": {
+     "est": 0.75833,
+     "ci": [
+      0.69925,
+      0.79955
+     ]
+    },
+    "RQ4 recall, 30-day time-to-live, by repository, path": {
+     "est": 0.55426,
+     "ci": [
+      0.52943,
+      0.5789
+     ]
+    }
+   },
+   "p": null,
+   "level": null,
+   "notes": [
+    "the two samples differ in size: no pooled size is given"
+   ],
+   "samples": [
+    {
+     "cohort": {
+      "est": 0.76322,
+      "ci": [
+       0.66267,
+       0.83434
+      ]
+     },
+     "fresh": {
+      "est": 0.75394,
+      "ci": [
+       0.70214,
+       0.78789
+      ]
+     }
+    },
+    {
+     "cohort": {
+      "est": 0.61067,
+      "ci": [
+       0.57798,
+       0.64283
+      ]
+     },
+     "fresh": {
+      "est": 0.48509,
+      "ci": [
+       0.44799,
+       0.52205
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "prediction": "The structural touch flag raises fewer false alarms than an age limit (path)",
+   "judged_as": "the structural touch flag raises fewer false alarms on path claims than an age limit of 30 days",
+   "means": "both differences are below 0 in both weightings",
+   "against": "an interval contains 0",
+   "seen_on_the_slice_before_the_plan": true,
+   "verdict": "replicated",
+   "before_the_checks": "replicated",
+   "the_plan_names_this_answer_as_speaking_against_it": false,
+   "result": {
+    "RQ4 false-alarm rate, structural touch minus age limit of 30 days, path": {
+     "est": -0.41413,
+     "ci": [
+      -0.45316,
+      -0.36988
+     ]
+    },
+    "RQ4 false-alarm rate, structural touch minus age limit of 30 days, by repository, path": {
+     "est": -0.39983,
+     "ci": [
+      -0.41051,
+      -0.38912
+     ]
+    }
+   },
+   "p": null,
+   "level": null,
+   "notes": [
+    "the two samples differ in size: no pooled size is given"
+   ],
+   "samples": [
+    {
+     "cohort": {
+      "est": -0.45725,
+      "ci": [
+       -0.51448,
+       -0.37571
+      ]
+     },
+     "fresh": {
+      "est": -0.3679,
+      "ci": [
+       -0.39654,
+       -0.32999
+      ]
+     }
+    },
+    {
+     "cohort": {
+      "est": -0.51117,
+      "ci": [
+       -0.5232,
+       -0.49906
+      ]
+     },
+     "fresh": {
+      "est": -0.28283,
+      "ci": [
+       -0.29893,
+       -0.26674
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "prediction": "The structural touch flag raises fewer false alarms than an age limit (path)",
+   "judged_as": "the structural touch flag raises fewer false alarms on path claims than an age limit of 90 days",
+   "means": "both differences are below 0 in both weightings",
+   "against": "an interval contains 0",
+   "seen_on_the_slice_before_the_plan": true,
+   "verdict": "replicated",
+   "before_the_checks": "replicated",
+   "the_plan_names_this_answer_as_speaking_against_it": false,
+   "result": {
+    "RQ4 false-alarm rate, structural touch minus age limit of 90 days, path": {
+     "est": -0.12462,
+     "ci": [
+      -0.16968,
+      -0.0843
+     ]
+    },
+    "RQ4 false-alarm rate, structural touch minus age limit of 90 days, by repository, path": {
+     "est": -0.18211,
+     "ci": [
+      -0.19252,
+      -0.17172
+     ]
+    }
+   },
+   "p": null,
+   "level": null,
+   "notes": [
+    "the two samples differ in size: no pooled size is given"
+   ],
+   "samples": [
+    {
+     "cohort": {
+      "est": -0.20374,
+      "ci": [
+       -0.2563,
+       -0.13658
+      ]
+     },
+     "fresh": {
+      "est": -0.03981,
+      "ci": [
+       -0.07032,
+       -0.01061
+      ]
+     }
+    },
+    {
+     "cohort": {
+      "est": -0.29158,
+      "ci": [
+       -0.30504,
+       -0.27813
+      ]
+     },
+     "fresh": {
+      "est": -0.06706,
+      "ci": [
+       -0.0811,
+       -0.05313
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "controls": [
+  {
+   "control": "N1",
+   "what": "*Claims that cannot break.* Path claims whose target is the note itself, or a folder that holds the note, matched exactly when written, in notes the claim never left. While the note exists, its target exists.",
+   "expected": "No such claim goes stale (0 of 188 on the slice, 0 of 70 in the pilot sample). A real exception needs the note or its folder to have been absent for a while and to have come back; each case is read",
+   "if_it_fails": "The instrument invents staleness. The share is an estimate of how often, and is reported beside every rate. Above 1% no result is computed: the error is looked for, repaired, and the whole held-out set is processed again, which is listed as a deviation",
+   "as_expected": false,
+   "result": {
+    "N1 claims that cannot break": {
+     "claims": 1778,
+     "repositories": 754,
+     "went_stale": 1,
+     "cases": [
+      {
+       "repo": "plasmicapp/plasmic",
+       "file": "AGENTS.md",
+       "fid": "AGENTS.md",
+       "target": "AGENTS.md",
+       "line": 35,
+       "false_sha": "e3271188a35ce20134b015cec4ad63d4e71c8f43",
+       "false_reason": "missing",
+       "repair": "removed",
+       "repair_days": 0.0
+      }
+     ],
+     "expected": "0",
+     "as_expected": false,
+     "share": 0.0006
+    }
+   }
+  },
+  {
+   "control": "N2",
+   "what": "*Shuffled dates.* Inside each repository the dates of the breaking commits are dealt out again at random, 5,000 times; claims broken by one commit stay together.",
+   "expected": "The slope of the share left stale inside repositories is zero on average (within 0.5 points per quarter of what the calendar mix of repositories alone produces, which is zero by construction). The real slope lies outside the central 95% of the shuffled ones if there is a trend",
+   "if_it_fails": "The slope is made by the model and is not reported",
+   "as_expected": true,
+   "result": {
+    "N2 shuffled dates, path": {
+     "shuffles": 5000,
+     "mean_slope": 0.014,
+     "middle_95": [
+      -3.6,
+      3.4
+     ],
+     "real_slope": -11.76,
+     "real_slope_outside": true,
+     "permutation_p": 0.0002,
+     "standard_error_of_the_mean": 0.026,
+     "expected": "mean slope within 0.5 of zero, or within three standard errors of the mean",
+     "as_expected": true
+    },
+    "N2 shuffled dates, command": {
+     "shuffles": 5000,
+     "mean_slope": 0.061,
+     "middle_95": [
+      -6.12,
+      6.3
+     ],
+     "real_slope": -4.11,
+     "real_slope_outside": false,
+     "permutation_p": 0.1914,
+     "standard_error_of_the_mean": 0.045,
+     "expected": "mean slope within 0.5 of zero, or within three standard errors of the mean",
+     "as_expected": true
+    },
+    "N2 shuffled dates, version": {
+     "shuffles": 5000,
+     "mean_slope": 0.031,
+     "middle_95": [
+      -4.42,
+      4.32
+     ],
+     "real_slope": -13.07,
+     "real_slope_outside": true,
+     "permutation_p": 0.0002,
+     "standard_error_of_the_mean": 0.032,
+     "expected": "mean slope within 0.5 of zero, or within three standard errors of the mean",
+     "as_expected": true
+    }
+   }
+  },
+  {
+   "control": "N3",
+   "what": "*Repositories split at random.* The repositories are divided into two halves by a coin, 20,000 times, and the halves are compared with the model of section 8.3, for the rate of going stale of path claims.",
+   "expected": "The hazard ratio is 1 on average (0.95 to 1.05 as geometric mean) and p < 0.05 in about 5% of the splits. Up to 10% is accepted, since few repositories hold many of the events",
+   "if_it_fails": "The standard errors are too small. Those of all comparisons are multiplied by the factor defined below, and the change is stated",
+   "as_expected": true,
+   "result": {
+    "N3 repositories split by a coin": {
+     "splits": 20000,
+     "units": 3529,
+     "events": 4619,
+     "geometric_mean_hazard_ratio": 0.999,
+     "share_with_p_below_0.05": 0.0694,
+     "factor_on_standard_errors_for_5_percent": 1.07,
+     "expected": "mean 0.95 to 1.05; share at most 0.10",
+     "as_expected": true
+    }
+   }
+  },
+  {
+   "control": "N4",
+   "what": "*Claims split at random inside repositories.* The path claims of each repository are divided in two by a coin for each top-level folder they point into, 20,000 times, and compared in the same way.",
+   "expected": "As for N3",
+   "if_it_fails": "As for N3",
+   "as_expected": true,
+   "result": {
+    "N4 claims split by a coin per folder": {
+     "splits": 20000,
+     "units": 80398,
+     "events": 4619,
+     "geometric_mean_hazard_ratio": 1.0,
+     "share_with_p_below_0.05": 0.0517,
+     "factor_on_standard_errors_for_5_percent": 1.008,
+     "expected": "mean 0.95 to 1.05; share at most 0.10",
+     "as_expected": true
+    }
+   }
+  },
+  {
+   "control": "N5",
+   "what": "*The same coin splits for the bootstrap.* The two halves of N3 are compared in three numbers whose intervals come from the bootstrap, for each kind of claim: the rate of going stale over all follow-up, the recall of the 30-day time-to-live by use, and the difference of H4 by use.",
+   "expected": "p < 0.05 in at most 10% of the splits for each number of the path claims",
+   "if_it_fails": "The interval of the number is widened around its estimate by the factor defined below; for H4 the p-value as well",
+   "as_expected": true,
+   "result": {
+    "N5 the coin splits for the bootstrap": {
+     "splits": 20000,
+     "expected": "share at most 0.10 for each (path claims)",
+     "rate of going stale, all follow-up, path": {
+      "splits": 20000,
+      "share_with_p_below_0.05": 0.0646,
+      "factor_on_intervals_for_5_percent": 1.058
+     },
+     "recall of the 30-day time-to-live, by use, path": {
+      "splits": 20000,
+      "share_with_p_below_0.05": 0.0704,
+      "factor_on_intervals_for_5_percent": 1.053
+     },
+     "H4 difference, by use, path": {
+      "splits": 20000,
+      "share_with_p_below_0.05": 0.0659,
+      "factor_on_intervals_for_5_percent": 1.051
+     },
+     "rate of going stale, all follow-up, command": {
+      "splits": 20000,
+      "share_with_p_below_0.05": 0.0586,
+      "factor_on_intervals_for_5_percent": 1.04
+     },
+     "recall of the 30-day time-to-live, by use, command": {
+      "splits": 20000,
+      "share_with_p_below_0.05": 0.0778,
+      "factor_on_intervals_for_5_percent": 1.084
+     },
+     "H4 difference, by use, command": {
+      "splits": 20000,
+      "share_with_p_below_0.05": 0.0607,
+      "factor_on_intervals_for_5_percent": 1.047
+     },
+     "rate of going stale, all follow-up, version": {
+      "splits": 20000,
+      "share_with_p_below_0.05": 0.0532,
+      "factor_on_intervals_for_5_percent": 1.016
+     },
+     "recall of the 30-day time-to-live, by use, version": {
+      "splits": 20000,
+      "share_with_p_below_0.05": 0.0621,
+      "factor_on_intervals_for_5_percent": 1.052
+     },
+     "H4 difference, by use, version": {
+      "splits": 20000,
+      "share_with_p_below_0.05": 0.0638,
+      "factor_on_intervals_for_5_percent": 1.056
+     },
+     "as_expected": true
+    }
+   }
+  },
+  {
+   "control": "P1",
+   "what": "*The published table, positive control.* The replication mode (section 5.6) is run on the 2,000 held-out cohort repositories, whose published outcomes were not looked at.",
+   "expected": "At least 95% of the published claims are found, at least 98% of those have the same outcome, and the share missing is within 0.6 percentage points of the published one on the same repositories",
+   "if_it_fails": "The differences are listed by cause, and the failure is named in the abstract. Nothing in the instrument is changed because of it",
+   "as_expected": true,
+   "result": {
+    "P1 the published table": {
+     "published_claims": 20409,
+     "found": 0.9767,
+     "same_outcome": 0.9982,
+     "missing_minus_published_points": -0.23,
+     "expected": "found at least 0.95, same outcome at least 0.98, difference at most 0.6 points",
+     "as_expected": true
+    }
+   }
+  },
+  {
+   "control": "P2",
+   "what": "*Two ends of the scale, positive control.* The replay's policy that checks at every use, and the one that never flags.",
+   "expected": "Recall exactly 1 at exactly 1 check per use, and recall exactly 0 at 0 checks",
+   "if_it_fails": "The replay is wrong and RQ4 is not reported",
+   "as_expected": true,
+   "result": {
+    "P2 two ends of the scale": {
+     "tables": 48,
+     "wrong": [],
+     "expected": "recall 1 at 1 check per use; recall 0 at 0 checks",
+     "as_expected": true
+    }
+   }
+  }
+ ],
+ "larger_claim": {
+  "wording": "The larger claim of the study is that in repositories like these notes go stale often enough, and unevenly enough, that the rule for trusting them matters. It would be wrong if, on the held-out set, every policy that never runs a check missed or falsely flagged so little that the choice changed fewer than 1 in 1,000 uses in either weighting.",
+  "uses_changed_per_1000": {
+   "path, never": {
+    "by_use": 11.29,
+    "by_repository": 11.69
+   },
+   "path, age>7d": {
+    "by_use": 877.1,
+    "by_repository": 774.62
+   },
+   "path, age>30d": {
+    "by_use": 659.49,
+    "by_repository": 591.55
+   },
+   "path, age>90d": {
+    "by_use": 376.47,
+    "by_repository": 378.74
+   },
+   "path, age>180d": {
+    "by_use": 171.72,
+    "by_repository": 207.49
+   },
+   "path, touched": {
+    "by_use": 718.87,
+    "by_repository": 603.89
+   },
+   "path, touched-struct": {
+    "by_use": 249.4,
+    "by_repository": 193.93
+   },
+   "command, never": {
+    "by_use": 4.78,
+    "by_repository": 6.69
+   },
+   "command, age>7d": {
+    "by_use": 900.98,
+    "by_repository": 782.48
+   },
+   "command, age>30d": {
+    "by_use": 716.25,
+    "by_repository": 600.47
+   },
+   "command, age>90d": {
+    "by_use": 450.7,
+    "by_repository": 382.1
+   },
+   "command, age>180d": {
+    "by_use": 231.26,
+    "by_repository": 207.57
+   },
+   "command, touched": {
+    "by_use": 862.6,
+    "by_repository": 641.16
+   },
+   "command, touched-struct": {
+    "by_use": 775.84,
+    "by_repository": 512.02
+   },
+   "version, never": {
+    "by_use": 97.92,
+    "by_repository": 87.13
+   },
+   "version, age>7d": {
+    "by_use": 814.84,
+    "by_repository": 691.71
+   },
+   "version, age>30d": {
+    "by_use": 650.61,
+    "by_repository": 508.19
+   },
+   "version, age>90d": {
+    "by_use": 400.54,
+    "by_repository": 313.07
+   },
+   "version, age>180d": {
+    "by_use": 240.92,
+    "by_repository": 188.5
+   },
+   "version, touched": {
+    "by_use": 857.74,
+    "by_repository": 746.14
+   },
+   "version, touched-struct": {
+    "by_use": 857.74,
+    "by_repository": 746.14
+   }
+  },
+  "least": {
+   "by_use": {
+    "policy": "command, never",
+    "per_1000": 4.78
+   },
+   "by_repository": {
+    "policy": "command, never",
+    "per_1000": 6.69
+   }
+  },
+  "wrong_by_the_plan": false
+ }
+}

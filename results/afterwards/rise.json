@@ -1,0 +1,2402 @@
+{
+ "added": "25 December 2026, after the results were known",
+ "plan": "not part of it: no prediction, no verdict",
+ "grammar": "1.1",
+ "history_rules": "3",
+ "repositories_analysed": 3802,
+ "kinds": {
+  "path": {
+   "all": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 310,
+      "claims": 712,
+      "repositories": 183,
+      "commits_that_left_none_stale": 91,
+      "claims_corrected": 271,
+      "largest_commit": 26,
+      "claims_in_the_ten_largest_commits": 170
+     },
+     "2026Q1": {
+      "commits": 782,
+      "claims": 2309,
+      "repositories": 391,
+      "commits_that_left_none_stale": 305,
+      "claims_corrected": 1145,
+      "largest_commit": 86,
+      "claims_in_the_ten_largest_commits": 421
+     },
+     "2026Q2": {
+      "commits": 905,
+      "claims": 2630,
+      "repositories": 480,
+      "commits_that_left_none_stale": 437,
+      "claims_corrected": 1449,
+      "largest_commit": 67,
+      "claims_in_the_ten_largest_commits": 393
+     },
+     "2026Q3": {
+      "commits": 1047,
+      "claims": 3246,
+      "repositories": 516,
+      "commits_that_left_none_stale": 665,
+      "claims_corrected": 2294,
+      "largest_commit": 107,
+      "claims_in_the_ten_largest_commits": 627
+     },
+     "2026Q4": {
+      "commits": 1432,
+      "claims": 4495,
+      "repositories": 621,
+      "commits_that_left_none_stale": 1119,
+      "claims_corrected": 3834,
+      "largest_commit": 159,
+      "claims_in_the_ten_largest_commits": 704
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 4476,
+     "repositories": 1384,
+     "crude": {
+      "points_per_quarter": -12.84,
+      "ci": [
+       -14.2,
+       -11.49
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -13.22,
+      "ci": [
+       -14.58,
+       -11.87
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -11.46,
+      "ci": [
+       -13.9,
+       -9.03
+      ],
+      "p": 0.0
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 310,
+       "crude": 0.7065,
+       "adjusted_for_claim_age": 0.7161
+      },
+      "2026Q1": {
+       "breaking_changes": 782,
+       "crude": 0.61,
+       "adjusted_for_claim_age": 0.619
+      },
+      "2026Q2": {
+       "breaking_changes": 905,
+       "crude": 0.5171,
+       "adjusted_for_claim_age": 0.5166
+      },
+      "2026Q3": {
+       "breaking_changes": 1047,
+       "crude": 0.3649,
+       "adjusted_for_claim_age": 0.3608
+      },
+      "2026Q4": {
+       "breaking_changes": 1432,
+       "crude": 0.2186,
+       "adjusted_for_claim_age": 0.2149
+      }
+     }
+    }
+   },
+   "commits that broke 1": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 195,
+      "claims": 195,
+      "repositories": 139,
+      "commits_that_left_none_stale": 60,
+      "claims_corrected": 60,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q1": {
+      "commits": 439,
+      "claims": 439,
+      "repositories": 286,
+      "commits_that_left_none_stale": 157,
+      "claims_corrected": 157,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q2": {
+      "commits": 506,
+      "claims": 506,
+      "repositories": 332,
+      "commits_that_left_none_stale": 245,
+      "claims_corrected": 245,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q3": {
+      "commits": 586,
+      "claims": 586,
+      "repositories": 377,
+      "commits_that_left_none_stale": 369,
+      "claims_corrected": 369,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q4": {
+      "commits": 817,
+      "claims": 817,
+      "repositories": 451,
+      "commits_that_left_none_stale": 648,
+      "claims_corrected": 648,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 2543,
+     "repositories": 1080,
+     "crude": {
+      "points_per_quarter": -13.43,
+      "ci": [
+       -14.92,
+       -11.93
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -13.47,
+      "ci": [
+       -14.97,
+       -11.96
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -12.55,
+      "ci": [
+       -15.14,
+       -9.95
+      ],
+      "p": 0.0
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 195,
+       "crude": 0.6923,
+       "adjusted_for_claim_age": 0.6956
+      },
+      "2026Q1": {
+       "breaking_changes": 439,
+       "crude": 0.6424,
+       "adjusted_for_claim_age": 0.6436
+      },
+      "2026Q2": {
+       "breaking_changes": 506,
+       "crude": 0.5158,
+       "adjusted_for_claim_age": 0.5137
+      },
+      "2026Q3": {
+       "breaking_changes": 586,
+       "crude": 0.3703,
+       "adjusted_for_claim_age": 0.3698
+      },
+      "2026Q4": {
+       "breaking_changes": 817,
+       "crude": 0.2069,
+       "adjusted_for_claim_age": 0.2071
+      }
+     }
+    }
+   },
+   "commits that broke 2 to 9": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 105,
+      "claims": 347,
+      "repositories": 71,
+      "commits_that_left_none_stale": 29,
+      "claims_corrected": 117,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 69
+     },
+     "2026Q1": {
+      "commits": 303,
+      "claims": 1032,
+      "repositories": 175,
+      "commits_that_left_none_stale": 129,
+      "claims_corrected": 528,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 87
+     },
+     "2026Q2": {
+      "commits": 356,
+      "claims": 1271,
+      "repositories": 232,
+      "commits_that_left_none_stale": 173,
+      "claims_corrected": 670,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 90
+     },
+     "2026Q3": {
+      "commits": 409,
+      "claims": 1303,
+      "repositories": 252,
+      "commits_that_left_none_stale": 271,
+      "claims_corrected": 925,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 87
+     },
+     "2026Q4": {
+      "commits": 535,
+      "claims": 1847,
+      "repositories": 311,
+      "commits_that_left_none_stale": 412,
+      "claims_corrected": 1549,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 90
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 1708,
+     "repositories": 784,
+     "crude": {
+      "points_per_quarter": -12.27,
+      "ci": [
+       -14.4,
+       -10.14
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -13.22,
+      "ci": [
+       -15.36,
+       -11.08
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -8.3,
+      "ci": [
+       -12.75,
+       -3.86
+      ],
+      "p": 0.00025
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 105,
+       "crude": 0.7238,
+       "adjusted_for_claim_age": 0.7418
+      },
+      "2026Q1": {
+       "breaking_changes": 303,
+       "crude": 0.5743,
+       "adjusted_for_claim_age": 0.5988
+      },
+      "2026Q2": {
+       "breaking_changes": 356,
+       "crude": 0.514,
+       "adjusted_for_claim_age": 0.5171
+      },
+      "2026Q3": {
+       "breaking_changes": 409,
+       "crude": 0.3374,
+       "adjusted_for_claim_age": 0.3227
+      },
+      "2026Q4": {
+       "breaking_changes": 535,
+       "crude": 0.2299,
+       "adjusted_for_claim_age": 0.2217
+      }
+     }
+    }
+   },
+   "commits that broke 10 and more": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 10,
+      "claims": 170,
+      "repositories": 9,
+      "commits_that_left_none_stale": 2,
+      "claims_corrected": 94,
+      "largest_commit": 26,
+      "claims_in_the_ten_largest_commits": 170
+     },
+     "2026Q1": {
+      "commits": 40,
+      "claims": 838,
+      "repositories": 31,
+      "commits_that_left_none_stale": 19,
+      "claims_corrected": 460,
+      "largest_commit": 86,
+      "claims_in_the_ten_largest_commits": 421
+     },
+     "2026Q2": {
+      "commits": 43,
+      "claims": 853,
+      "repositories": 37,
+      "commits_that_left_none_stale": 19,
+      "claims_corrected": 534,
+      "largest_commit": 67,
+      "claims_in_the_ten_largest_commits": 393
+     },
+     "2026Q3": {
+      "commits": 52,
+      "claims": 1357,
+      "repositories": 37,
+      "commits_that_left_none_stale": 25,
+      "claims_corrected": 1000,
+      "largest_commit": 107,
+      "claims_in_the_ten_largest_commits": 627
+     },
+     "2026Q4": {
+      "commits": 80,
+      "claims": 1831,
+      "repositories": 63,
+      "commits_that_left_none_stale": 59,
+      "claims_corrected": 1637,
+      "largest_commit": 159,
+      "claims_in_the_ten_largest_commits": 704
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 225,
+     "repositories": 154,
+     "crude": {
+      "points_per_quarter": -10.37,
+      "ci": [
+       -15.13,
+       -5.61
+      ],
+      "p": 2e-05
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -10.38,
+      "ci": [
+       -15.35,
+       -5.41
+      ],
+      "p": 4e-05
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -15.36,
+      "ci": [
+       -27.21,
+       -3.51
+      ],
+      "p": 0.01106
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 10,
+       "crude": 0.8,
+       "adjusted_for_claim_age": 0.7796
+      },
+      "2026Q1": {
+       "breaking_changes": 40,
+       "crude": 0.525,
+       "adjusted_for_claim_age": 0.5332
+      },
+      "2026Q2": {
+       "breaking_changes": 43,
+       "crude": 0.5581,
+       "adjusted_for_claim_age": 0.5498
+      },
+      "2026Q3": {
+       "breaking_changes": 52,
+       "crude": 0.5192,
+       "adjusted_for_claim_age": 0.521
+      },
+      "2026Q4": {
+       "breaking_changes": 80,
+       "crude": 0.2625,
+       "adjusted_for_claim_age": 0.2643
+      }
+     }
+    }
+   },
+   "repositories with a breaking change before 2026Q2": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 310,
+      "claims": 712,
+      "repositories": 183,
+      "commits_that_left_none_stale": 91,
+      "claims_corrected": 271,
+      "largest_commit": 26,
+      "claims_in_the_ten_largest_commits": 170
+     },
+     "2026Q1": {
+      "commits": 782,
+      "claims": 2309,
+      "repositories": 391,
+      "commits_that_left_none_stale": 305,
+      "claims_corrected": 1145,
+      "largest_commit": 86,
+      "claims_in_the_ten_largest_commits": 421
+     },
+     "2026Q2": {
+      "commits": 382,
+      "claims": 1068,
+      "repositories": 168,
+      "commits_that_left_none_stale": 174,
+      "claims_corrected": 552,
+      "largest_commit": 51,
+      "claims_in_the_ten_largest_commits": 248
+     },
+     "2026Q3": {
+      "commits": 407,
+      "claims": 1663,
+      "repositories": 163,
+      "commits_that_left_none_stale": 248,
+      "claims_corrected": 1199,
+      "largest_commit": 107,
+      "claims_in_the_ten_largest_commits": 625
+     },
+     "2026Q4": {
+      "commits": 483,
+      "claims": 1743,
+      "repositories": 143,
+      "commits_that_left_none_stale": 393,
+      "claims_corrected": 1536,
+      "largest_commit": 159,
+      "claims_in_the_ten_largest_commits": 547
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 2364,
+     "repositories": 525,
+     "crude": {
+      "points_per_quarter": -12.88,
+      "ci": [
+       -14.94,
+       -10.83
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -13.63,
+      "ci": [
+       -15.76,
+       -11.51
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -11.42,
+      "ci": [
+       -14.22,
+       -8.62
+      ],
+      "p": 0.0
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 310,
+       "crude": 0.7065,
+       "adjusted_for_claim_age": 0.7193
+      },
+      "2026Q1": {
+       "breaking_changes": 782,
+       "crude": 0.61,
+       "adjusted_for_claim_age": 0.6215
+      },
+      "2026Q2": {
+       "breaking_changes": 382,
+       "crude": 0.5445,
+       "adjusted_for_claim_age": 0.5368
+      },
+      "2026Q3": {
+       "breaking_changes": 407,
+       "crude": 0.3907,
+       "adjusted_for_claim_age": 0.3761
+      },
+      "2026Q4": {
+       "breaking_changes": 483,
+       "crude": 0.1863,
+       "adjusted_for_claim_age": 0.1779
+      }
+     }
+    }
+   },
+   "repositories without one before 2026Q2": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 0,
+      "claims": 0,
+      "repositories": 0,
+      "commits_that_left_none_stale": 0,
+      "claims_corrected": 0,
+      "largest_commit": 0,
+      "claims_in_the_ten_largest_commits": 0
+     },
+     "2026Q1": {
+      "commits": 0,
+      "claims": 0,
+      "repositories": 0,
+      "commits_that_left_none_stale": 0,
+      "claims_corrected": 0,
+      "largest_commit": 0,
+      "claims_in_the_ten_largest_commits": 0
+     },
+     "2026Q2": {
+      "commits": 523,
+      "claims": 1562,
+      "repositories": 312,
+      "commits_that_left_none_stale": 263,
+      "claims_corrected": 897,
+      "largest_commit": 67,
+      "claims_in_the_ten_largest_commits": 329
+     },
+     "2026Q3": {
+      "commits": 640,
+      "claims": 1583,
+      "repositories": 353,
+      "commits_that_left_none_stale": 417,
+      "claims_corrected": 1095,
+      "largest_commit": 30,
+      "claims_in_the_ten_largest_commits": 249
+     },
+     "2026Q4": {
+      "commits": 949,
+      "claims": 2752,
+      "repositories": 478,
+      "commits_that_left_none_stale": 726,
+      "claims_corrected": 2298,
+      "largest_commit": 84,
+      "claims_in_the_ten_largest_commits": 440
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 2112,
+     "repositories": 859,
+     "crude": {
+      "points_per_quarter": -12.94,
+      "ci": [
+       -15.76,
+       -10.13
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -13.08,
+      "ci": [
+       -15.88,
+       -10.27
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -13.41,
+      "ci": [
+       -17.5,
+       -9.31
+      ],
+      "p": 0.0
+     },
+     "share_left_stale": {
+      "2026Q2": {
+       "breaking_changes": 523,
+       "crude": 0.4971,
+       "adjusted_for_claim_age": 0.4991
+      },
+      "2026Q3": {
+       "breaking_changes": 640,
+       "crude": 0.3484,
+       "adjusted_for_claim_age": 0.348
+      },
+      "2026Q4": {
+       "breaking_changes": 949,
+       "crude": 0.235,
+       "adjusted_for_claim_age": 0.2342
+      }
+     }
+    }
+   },
+   "commits with the mark of an agent": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 54,
+      "claims": 152,
+      "repositories": 28,
+      "commits_that_left_none_stale": 20,
+      "claims_corrected": 94,
+      "largest_commit": 25,
+      "claims_in_the_ten_largest_commits": 90
+     },
+     "2026Q1": {
+      "commits": 151,
+      "claims": 581,
+      "repositories": 89,
+      "commits_that_left_none_stale": 53,
+      "claims_corrected": 190,
+      "largest_commit": 86,
+      "claims_in_the_ten_largest_commits": 274
+     },
+     "2026Q2": {
+      "commits": 188,
+      "claims": 568,
+      "repositories": 117,
+      "commits_that_left_none_stale": 81,
+      "claims_corrected": 288,
+      "largest_commit": 28,
+      "claims_in_the_ten_largest_commits": 180
+     },
+     "2026Q3": {
+      "commits": 223,
+      "claims": 678,
+      "repositories": 123,
+      "commits_that_left_none_stale": 131,
+      "claims_corrected": 477,
+      "largest_commit": 39,
+      "claims_in_the_ten_largest_commits": 234
+     },
+     "2026Q4": {
+      "commits": 364,
+      "claims": 1208,
+      "repositories": 174,
+      "commits_that_left_none_stale": 298,
+      "claims_corrected": 1066,
+      "largest_commit": 143,
+      "claims_in_the_ten_largest_commits": 412
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 980,
+     "repositories": 397,
+     "crude": {
+      "points_per_quarter": -14.28,
+      "ci": [
+       -17.16,
+       -11.39
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -14.38,
+      "ci": [
+       -17.31,
+       -11.45
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -8.76,
+      "ci": [
+       -12.86,
+       -4.66
+      ],
+      "p": 3e-05
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 54,
+       "crude": 0.6296,
+       "adjusted_for_claim_age": 0.6272
+      },
+      "2026Q1": {
+       "breaking_changes": 151,
+       "crude": 0.649,
+       "adjusted_for_claim_age": 0.6528
+      },
+      "2026Q2": {
+       "breaking_changes": 188,
+       "crude": 0.5691,
+       "adjusted_for_claim_age": 0.5702
+      },
+      "2026Q3": {
+       "breaking_changes": 223,
+       "crude": 0.4126,
+       "adjusted_for_claim_age": 0.4084
+      },
+      "2026Q4": {
+       "breaking_changes": 364,
+       "crude": 0.1813,
+       "adjusted_for_claim_age": 0.1821
+      }
+     }
+    }
+   },
+   "commits without it": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 256,
+      "claims": 560,
+      "repositories": 165,
+      "commits_that_left_none_stale": 71,
+      "claims_corrected": 177,
+      "largest_commit": 26,
+      "claims_in_the_ten_largest_commits": 146
+     },
+     "2026Q1": {
+      "commits": 631,
+      "claims": 1728,
+      "repositories": 339,
+      "commits_that_left_none_stale": 252,
+      "claims_corrected": 955,
+      "largest_commit": 53,
+      "claims_in_the_ten_largest_commits": 313
+     },
+     "2026Q2": {
+      "commits": 717,
+      "claims": 2062,
+      "repositories": 402,
+      "commits_that_left_none_stale": 356,
+      "claims_corrected": 1161,
+      "largest_commit": 67,
+      "claims_in_the_ten_largest_commits": 385
+     },
+     "2026Q3": {
+      "commits": 824,
+      "claims": 2568,
+      "repositories": 435,
+      "commits_that_left_none_stale": 534,
+      "claims_corrected": 1817,
+      "largest_commit": 107,
+      "claims_in_the_ten_largest_commits": 614
+     },
+     "2026Q4": {
+      "commits": 1068,
+      "claims": 3287,
+      "repositories": 506,
+      "commits_that_left_none_stale": 821,
+      "claims_corrected": 2768,
+      "largest_commit": 159,
+      "claims_in_the_ten_largest_commits": 553
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 3496,
+     "repositories": 1211,
+     "crude": {
+      "points_per_quarter": -12.48,
+      "ci": [
+       -13.87,
+       -11.1
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -12.91,
+      "ci": [
+       -14.26,
+       -11.56
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -11.7,
+      "ci": [
+       -14.26,
+       -9.15
+      ],
+      "p": 0.0
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 256,
+       "crude": 0.7227,
+       "adjusted_for_claim_age": 0.7318
+      },
+      "2026Q1": {
+       "breaking_changes": 631,
+       "crude": 0.6006,
+       "adjusted_for_claim_age": 0.6113
+      },
+      "2026Q2": {
+       "breaking_changes": 717,
+       "crude": 0.5035,
+       "adjusted_for_claim_age": 0.5034
+      },
+      "2026Q3": {
+       "breaking_changes": 824,
+       "crude": 0.3519,
+       "adjusted_for_claim_age": 0.3463
+      },
+      "2026Q4": {
+       "breaking_changes": 1068,
+       "crude": 0.2313,
+       "adjusted_for_claim_age": 0.2271
+      }
+     }
+    }
+   }
+  },
+  "command": {
+   "all": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 87,
+      "claims": 215,
+      "repositories": 64,
+      "commits_that_left_none_stale": 41,
+      "claims_corrected": 125,
+      "largest_commit": 13,
+      "claims_in_the_ten_largest_commits": 92
+     },
+     "2026Q1": {
+      "commits": 123,
+      "claims": 261,
+      "repositories": 101,
+      "commits_that_left_none_stale": 69,
+      "claims_corrected": 146,
+      "largest_commit": 25,
+      "claims_in_the_ten_largest_commits": 96
+     },
+     "2026Q2": {
+      "commits": 156,
+      "claims": 357,
+      "repositories": 124,
+      "commits_that_left_none_stale": 97,
+      "claims_corrected": 227,
+      "largest_commit": 20,
+      "claims_in_the_ten_largest_commits": 120
+     },
+     "2026Q3": {
+      "commits": 161,
+      "claims": 340,
+      "repositories": 119,
+      "commits_that_left_none_stale": 122,
+      "claims_corrected": 270,
+      "largest_commit": 17,
+      "claims_in_the_ten_largest_commits": 118
+     },
+     "2026Q4": {
+      "commits": 181,
+      "claims": 404,
+      "repositories": 142,
+      "commits_that_left_none_stale": 154,
+      "claims_corrected": 361,
+      "largest_commit": 26,
+      "claims_in_the_ten_largest_commits": 125
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 708,
+     "repositories": 452,
+     "crude": {
+      "points_per_quarter": -9.72,
+      "ci": [
+       -12.25,
+       -7.19
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -9.77,
+      "ci": [
+       -12.4,
+       -7.14
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -6.72,
+      "ci": [
+       -11.58,
+       -1.86
+      ],
+      "p": 0.00675
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 87,
+       "crude": 0.5287,
+       "adjusted_for_claim_age": 0.5268
+      },
+      "2026Q1": {
+       "breaking_changes": 123,
+       "crude": 0.439,
+       "adjusted_for_claim_age": 0.442
+      },
+      "2026Q2": {
+       "breaking_changes": 156,
+       "crude": 0.3782,
+       "adjusted_for_claim_age": 0.3791
+      },
+      "2026Q3": {
+       "breaking_changes": 161,
+       "crude": 0.2422,
+       "adjusted_for_claim_age": 0.2419
+      },
+      "2026Q4": {
+       "breaking_changes": 181,
+       "crude": 0.1492,
+       "adjusted_for_claim_age": 0.1476
+      }
+     }
+    }
+   },
+   "commits that broke 1": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 54,
+      "claims": 54,
+      "repositories": 45,
+      "commits_that_left_none_stale": 25,
+      "claims_corrected": 25,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q1": {
+      "commits": 86,
+      "claims": 86,
+      "repositories": 72,
+      "commits_that_left_none_stale": 48,
+      "claims_corrected": 48,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q2": {
+      "commits": 103,
+      "claims": 103,
+      "repositories": 87,
+      "commits_that_left_none_stale": 63,
+      "claims_corrected": 63,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q3": {
+      "commits": 107,
+      "claims": 107,
+      "repositories": 86,
+      "commits_that_left_none_stale": 82,
+      "claims_corrected": 82,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q4": {
+      "commits": 116,
+      "claims": 116,
+      "repositories": 101,
+      "commits_that_left_none_stale": 101,
+      "claims_corrected": 101,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 466,
+     "repositories": 331,
+     "crude": {
+      "points_per_quarter": -10.48,
+      "ci": [
+       -13.53,
+       -7.43
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -10.8,
+      "ci": [
+       -13.97,
+       -7.64
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -8.23,
+      "ci": [
+       -14.4,
+       -2.06
+      ],
+      "p": 0.00899
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 54,
+       "crude": 0.537,
+       "adjusted_for_claim_age": 0.541
+      },
+      "2026Q1": {
+       "breaking_changes": 86,
+       "crude": 0.4419,
+       "adjusted_for_claim_age": 0.4486
+      },
+      "2026Q2": {
+       "breaking_changes": 103,
+       "crude": 0.3883,
+       "adjusted_for_claim_age": 0.3897
+      },
+      "2026Q3": {
+       "breaking_changes": 107,
+       "crude": 0.2336,
+       "adjusted_for_claim_age": 0.2313
+      },
+      "2026Q4": {
+       "breaking_changes": 116,
+       "crude": 0.1293,
+       "adjusted_for_claim_age": 0.1234
+      }
+     }
+    }
+   },
+   "commits that broke 2 to 9": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 28,
+      "claims": 106,
+      "repositories": 25,
+      "commits_that_left_none_stale": 12,
+      "claims_corrected": 55,
+      "largest_commit": 8,
+      "claims_in_the_ten_largest_commits": 61
+     },
+     "2026Q1": {
+      "commits": 35,
+      "claims": 138,
+      "repositories": 32,
+      "commits_that_left_none_stale": 20,
+      "claims_corrected": 86,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 70
+     },
+     "2026Q2": {
+      "commits": 48,
+      "claims": 171,
+      "repositories": 37,
+      "commits_that_left_none_stale": 31,
+      "claims_corrected": 112,
+      "largest_commit": 8,
+      "claims_in_the_ten_largest_commits": 65
+     },
+     "2026Q3": {
+      "commits": 47,
+      "claims": 139,
+      "repositories": 40,
+      "commits_that_left_none_stale": 36,
+      "claims_corrected": 111,
+      "largest_commit": 8,
+      "claims_in_the_ten_largest_commits": 57
+     },
+     "2026Q4": {
+      "commits": 59,
+      "claims": 195,
+      "repositories": 49,
+      "commits_that_left_none_stale": 48,
+      "claims_corrected": 178,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 66
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 217,
+     "repositories": 163,
+     "crude": {
+      "points_per_quarter": -9.36,
+      "ci": [
+       -13.83,
+       -4.88
+      ],
+      "p": 4e-05
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -8.66,
+      "ci": [
+       -13.05,
+       -4.26
+      ],
+      "p": 0.00011
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -4.36,
+      "ci": [
+       -10.69,
+       1.96
+      ],
+      "p": 0.17636
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 28,
+       "crude": 0.5714,
+       "adjusted_for_claim_age": 0.5631
+      },
+      "2026Q1": {
+       "breaking_changes": 35,
+       "crude": 0.4286,
+       "adjusted_for_claim_age": 0.4197
+      },
+      "2026Q2": {
+       "breaking_changes": 48,
+       "crude": 0.3542,
+       "adjusted_for_claim_age": 0.3409
+      },
+      "2026Q3": {
+       "breaking_changes": 47,
+       "crude": 0.234,
+       "adjusted_for_claim_age": 0.2409
+      },
+      "2026Q4": {
+       "breaking_changes": 59,
+       "crude": 0.1864,
+       "adjusted_for_claim_age": 0.201
+      }
+     }
+    }
+   },
+   "commits that broke 10 and more": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 5,
+      "claims": 55,
+      "repositories": 5,
+      "commits_that_left_none_stale": 4,
+      "claims_corrected": 45,
+      "largest_commit": 13,
+      "claims_in_the_ten_largest_commits": 55
+     },
+     "2026Q1": {
+      "commits": 2,
+      "claims": 37,
+      "repositories": 2,
+      "commits_that_left_none_stale": 1,
+      "claims_corrected": 12,
+      "largest_commit": 25,
+      "claims_in_the_ten_largest_commits": 37
+     },
+     "2026Q2": {
+      "commits": 5,
+      "claims": 83,
+      "repositories": 4,
+      "commits_that_left_none_stale": 3,
+      "claims_corrected": 52,
+      "largest_commit": 20,
+      "claims_in_the_ten_largest_commits": 83
+     },
+     "2026Q3": {
+      "commits": 7,
+      "claims": 94,
+      "repositories": 6,
+      "commits_that_left_none_stale": 4,
+      "claims_corrected": 77,
+      "largest_commit": 17,
+      "claims_in_the_ten_largest_commits": 94
+     },
+     "2026Q4": {
+      "commits": 6,
+      "claims": 93,
+      "repositories": 6,
+      "commits_that_left_none_stale": 5,
+      "claims_corrected": 82,
+      "largest_commit": 26,
+      "claims_in_the_ten_largest_commits": 93
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": false,
+     "why": "fewer than 100 breaking changes, or fewer than 30 left stale or 30 corrected, or fewer than 3 quarters",
+     "breaking_changes": 25,
+     "left_stale": 8
+    }
+   },
+   "repositories with a breaking change before 2026Q2": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 87,
+      "claims": 215,
+      "repositories": 64,
+      "commits_that_left_none_stale": 41,
+      "claims_corrected": 125,
+      "largest_commit": 13,
+      "claims_in_the_ten_largest_commits": 92
+     },
+     "2026Q1": {
+      "commits": 123,
+      "claims": 261,
+      "repositories": 101,
+      "commits_that_left_none_stale": 69,
+      "claims_corrected": 146,
+      "largest_commit": 25,
+      "claims_in_the_ten_largest_commits": 96
+     },
+     "2026Q2": {
+      "commits": 35,
+      "claims": 91,
+      "repositories": 20,
+      "commits_that_left_none_stale": 23,
+      "claims_corrected": 48,
+      "largest_commit": 19,
+      "claims_in_the_ten_largest_commits": 63
+     },
+     "2026Q3": {
+      "commits": 35,
+      "claims": 86,
+      "repositories": 24,
+      "commits_that_left_none_stale": 27,
+      "claims_corrected": 70,
+      "largest_commit": 17,
+      "claims_in_the_ten_largest_commits": 58
+     },
+     "2026Q4": {
+      "commits": 27,
+      "claims": 64,
+      "repositories": 16,
+      "commits_that_left_none_stale": 25,
+      "claims_corrected": 61,
+      "largest_commit": 13,
+      "claims_in_the_ten_largest_commits": 45
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 307,
+     "repositories": 163,
+     "crude": {
+      "points_per_quarter": -10.85,
+      "ci": [
+       -15.46,
+       -6.25
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -10.81,
+      "ci": [
+       -15.88,
+       -5.74
+      ],
+      "p": 3e-05
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -5.26,
+      "ci": [
+       -10.15,
+       -0.38
+      ],
+      "p": 0.0347
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 87,
+       "crude": 0.5287,
+       "adjusted_for_claim_age": 0.5264
+      },
+      "2026Q1": {
+       "breaking_changes": 123,
+       "crude": 0.439,
+       "adjusted_for_claim_age": 0.4377
+      },
+      "2026Q2": {
+       "breaking_changes": 35,
+       "crude": 0.3429,
+       "adjusted_for_claim_age": 0.3595
+      },
+      "2026Q3": {
+       "breaking_changes": 35,
+       "crude": 0.2286,
+       "adjusted_for_claim_age": 0.225
+      },
+      "2026Q4": {
+       "breaking_changes": 27,
+       "crude": 0.0741,
+       "adjusted_for_claim_age": 0.0708
+      }
+     }
+    }
+   },
+   "repositories without one before 2026Q2": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 0,
+      "claims": 0,
+      "repositories": 0,
+      "commits_that_left_none_stale": 0,
+      "claims_corrected": 0,
+      "largest_commit": 0,
+      "claims_in_the_ten_largest_commits": 0
+     },
+     "2026Q1": {
+      "commits": 0,
+      "claims": 0,
+      "repositories": 0,
+      "commits_that_left_none_stale": 0,
+      "claims_corrected": 0,
+      "largest_commit": 0,
+      "claims_in_the_ten_largest_commits": 0
+     },
+     "2026Q2": {
+      "commits": 121,
+      "claims": 266,
+      "repositories": 104,
+      "commits_that_left_none_stale": 74,
+      "claims_corrected": 179,
+      "largest_commit": 20,
+      "claims_in_the_ten_largest_commits": 102
+     },
+     "2026Q3": {
+      "commits": 126,
+      "claims": 254,
+      "repositories": 95,
+      "commits_that_left_none_stale": 95,
+      "claims_corrected": 200,
+      "largest_commit": 15,
+      "claims_in_the_ten_largest_commits": 98
+     },
+     "2026Q4": {
+      "commits": 154,
+      "claims": 340,
+      "repositories": 126,
+      "commits_that_left_none_stale": 129,
+      "claims_corrected": 300,
+      "largest_commit": 26,
+      "claims_in_the_ten_largest_commits": 116
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 401,
+     "repositories": 289,
+     "crude": {
+      "points_per_quarter": -11.19,
+      "ci": [
+       -16.53,
+       -5.85
+      ],
+      "p": 4e-05
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -11.24,
+      "ci": [
+       -16.7,
+       -5.78
+      ],
+      "p": 5e-05
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -11.33,
+      "ci": [
+       -23.13,
+       0.47
+      ],
+      "p": 0.0598
+     },
+     "share_left_stale": {
+      "2026Q2": {
+       "breaking_changes": 121,
+       "crude": 0.3884,
+       "adjusted_for_claim_age": 0.3869
+      },
+      "2026Q3": {
+       "breaking_changes": 126,
+       "crude": 0.246,
+       "adjusted_for_claim_age": 0.2498
+      },
+      "2026Q4": {
+       "breaking_changes": 154,
+       "crude": 0.1623,
+       "adjusted_for_claim_age": 0.1604
+      }
+     }
+    }
+   },
+   "commits with the mark of an agent": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 11,
+      "claims": 29,
+      "repositories": 7,
+      "commits_that_left_none_stale": 2,
+      "claims_corrected": 16,
+      "largest_commit": 13,
+      "claims_in_the_ten_largest_commits": 28
+     },
+     "2026Q1": {
+      "commits": 16,
+      "claims": 68,
+      "repositories": 15,
+      "commits_that_left_none_stale": 10,
+      "claims_corrected": 29,
+      "largest_commit": 25,
+      "claims_in_the_ten_largest_commits": 62
+     },
+     "2026Q2": {
+      "commits": 41,
+      "claims": 88,
+      "repositories": 32,
+      "commits_that_left_none_stale": 30,
+      "claims_corrected": 75,
+      "largest_commit": 17,
+      "claims_in_the_ten_largest_commits": 51
+     },
+     "2026Q3": {
+      "commits": 32,
+      "claims": 55,
+      "repositories": 26,
+      "commits_that_left_none_stale": 30,
+      "claims_corrected": 50,
+      "largest_commit": 5,
+      "claims_in_the_ten_largest_commits": 31
+     },
+     "2026Q4": {
+      "commits": 51,
+      "claims": 96,
+      "repositories": 40,
+      "commits_that_left_none_stale": 43,
+      "claims_corrected": 86,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 44
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 151,
+     "repositories": 106,
+     "crude": {
+      "points_per_quarter": -12.29,
+      "ci": [
+       -17.27,
+       -7.32
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -11.89,
+      "ci": [
+       -16.94,
+       -6.84
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -8.37,
+      "ci": [
+       -12.12,
+       -4.63
+      ],
+      "p": 1e-05
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 11,
+       "crude": 0.8182,
+       "adjusted_for_claim_age": 0.7922
+      },
+      "2026Q1": {
+       "breaking_changes": 16,
+       "crude": 0.375,
+       "adjusted_for_claim_age": 0.3555
+      },
+      "2026Q2": {
+       "breaking_changes": 41,
+       "crude": 0.2683,
+       "adjusted_for_claim_age": 0.2859
+      },
+      "2026Q3": {
+       "breaking_changes": 32,
+       "crude": 0.0625,
+       "adjusted_for_claim_age": 0.0499
+      },
+      "2026Q4": {
+       "breaking_changes": 51,
+       "crude": 0.1569,
+       "adjusted_for_claim_age": 0.1623
+      }
+     }
+    }
+   },
+   "commits without it": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 76,
+      "claims": 186,
+      "repositories": 59,
+      "commits_that_left_none_stale": 39,
+      "claims_corrected": 109,
+      "largest_commit": 12,
+      "claims_in_the_ten_largest_commits": 85
+     },
+     "2026Q1": {
+      "commits": 107,
+      "claims": 193,
+      "repositories": 90,
+      "commits_that_left_none_stale": 59,
+      "claims_corrected": 117,
+      "largest_commit": 12,
+      "claims_in_the_ten_largest_commits": 71
+     },
+     "2026Q2": {
+      "commits": 115,
+      "claims": 269,
+      "repositories": 98,
+      "commits_that_left_none_stale": 67,
+      "claims_corrected": 152,
+      "largest_commit": 20,
+      "claims_in_the_ten_largest_commits": 108
+     },
+     "2026Q3": {
+      "commits": 129,
+      "claims": 285,
+      "repositories": 95,
+      "commits_that_left_none_stale": 92,
+      "claims_corrected": 220,
+      "largest_commit": 17,
+      "claims_in_the_ten_largest_commits": 118
+     },
+     "2026Q4": {
+      "commits": 130,
+      "claims": 308,
+      "repositories": 109,
+      "commits_that_left_none_stale": 111,
+      "claims_corrected": 275,
+      "largest_commit": 26,
+      "claims_in_the_ten_largest_commits": 122
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 557,
+     "repositories": 386,
+     "crude": {
+      "points_per_quarter": -8.85,
+      "ci": [
+       -11.67,
+       -6.03
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -9.13,
+      "ci": [
+       -12.04,
+       -6.22
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -4.17,
+      "ci": [
+       -11.89,
+       3.56
+      ],
+      "p": 0.29027
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 76,
+       "crude": 0.4868,
+       "adjusted_for_claim_age": 0.4905
+      },
+      "2026Q1": {
+       "breaking_changes": 107,
+       "crude": 0.4486,
+       "adjusted_for_claim_age": 0.4566
+      },
+      "2026Q2": {
+       "breaking_changes": 115,
+       "crude": 0.4174,
+       "adjusted_for_claim_age": 0.4151
+      },
+      "2026Q3": {
+       "breaking_changes": 129,
+       "crude": 0.2868,
+       "adjusted_for_claim_age": 0.2858
+      },
+      "2026Q4": {
+       "breaking_changes": 130,
+       "crude": 0.1462,
+       "adjusted_for_claim_age": 0.1405
+      }
+     }
+    }
+   }
+  },
+  "version": {
+   "all": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 89,
+      "claims": 110,
+      "repositories": 77,
+      "commits_that_left_none_stale": 19,
+      "claims_corrected": 26,
+      "largest_commit": 4,
+      "claims_in_the_ten_largest_commits": 25
+     },
+     "2026Q1": {
+      "commits": 122,
+      "claims": 153,
+      "repositories": 104,
+      "commits_that_left_none_stale": 25,
+      "claims_corrected": 31,
+      "largest_commit": 7,
+      "claims_in_the_ten_largest_commits": 34
+     },
+     "2026Q2": {
+      "commits": 159,
+      "claims": 193,
+      "repositories": 137,
+      "commits_that_left_none_stale": 43,
+      "claims_corrected": 52,
+      "largest_commit": 7,
+      "claims_in_the_ten_largest_commits": 27
+     },
+     "2026Q3": {
+      "commits": 159,
+      "claims": 217,
+      "repositories": 140,
+      "commits_that_left_none_stale": 71,
+      "claims_corrected": 97,
+      "largest_commit": 8,
+      "claims_in_the_ten_largest_commits": 51
+     },
+     "2026Q4": {
+      "commits": 213,
+      "claims": 257,
+      "repositories": 165,
+      "commits_that_left_none_stale": 145,
+      "claims_corrected": 178,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 39
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 742,
+     "repositories": 484,
+     "crude": {
+      "points_per_quarter": -13.17,
+      "ci": [
+       -15.67,
+       -10.66
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -13.06,
+      "ci": [
+       -15.8,
+       -10.32
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -11.31,
+      "ci": [
+       -15.69,
+       -6.93
+      ],
+      "p": 0.0
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 89,
+       "crude": 0.7865,
+       "adjusted_for_claim_age": 0.7797
+      },
+      "2026Q1": {
+       "breaking_changes": 122,
+       "crude": 0.7951,
+       "adjusted_for_claim_age": 0.7944
+      },
+      "2026Q2": {
+       "breaking_changes": 159,
+       "crude": 0.7296,
+       "adjusted_for_claim_age": 0.7278
+      },
+      "2026Q3": {
+       "breaking_changes": 159,
+       "crude": 0.5535,
+       "adjusted_for_claim_age": 0.5583
+      },
+      "2026Q4": {
+       "breaking_changes": 213,
+       "crude": 0.3192,
+       "adjusted_for_claim_age": 0.3202
+      }
+     }
+    }
+   },
+   "commits that broke 1": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 73,
+      "claims": 73,
+      "repositories": 65,
+      "commits_that_left_none_stale": 15,
+      "claims_corrected": 15,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q1": {
+      "commits": 105,
+      "claims": 105,
+      "repositories": 93,
+      "commits_that_left_none_stale": 20,
+      "claims_corrected": 20,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q2": {
+      "commits": 132,
+      "claims": 132,
+      "repositories": 115,
+      "commits_that_left_none_stale": 37,
+      "claims_corrected": 37,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q3": {
+      "commits": 132,
+      "claims": 132,
+      "repositories": 121,
+      "commits_that_left_none_stale": 56,
+      "claims_corrected": 56,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     },
+     "2026Q4": {
+      "commits": 188,
+      "claims": 188,
+      "repositories": 152,
+      "commits_that_left_none_stale": 134,
+      "claims_corrected": 134,
+      "largest_commit": 1,
+      "claims_in_the_ten_largest_commits": 10
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 630,
+     "repositories": 440,
+     "crude": {
+      "points_per_quarter": -14.21,
+      "ci": [
+       -16.82,
+       -11.6
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -14.13,
+      "ci": [
+       -16.96,
+       -11.31
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -11.04,
+      "ci": [
+       -16.14,
+       -5.94
+      ],
+      "p": 2e-05
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 73,
+       "crude": 0.7945,
+       "adjusted_for_claim_age": 0.79
+      },
+      "2026Q1": {
+       "breaking_changes": 105,
+       "crude": 0.8095,
+       "adjusted_for_claim_age": 0.8094
+      },
+      "2026Q2": {
+       "breaking_changes": 132,
+       "crude": 0.7197,
+       "adjusted_for_claim_age": 0.7171
+      },
+      "2026Q3": {
+       "breaking_changes": 132,
+       "crude": 0.5758,
+       "adjusted_for_claim_age": 0.5795
+      },
+      "2026Q4": {
+       "breaking_changes": 188,
+       "crude": 0.2872,
+       "adjusted_for_claim_age": 0.2882
+      }
+     }
+    }
+   },
+   "commits that broke 2 to 9": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 16,
+      "claims": 37,
+      "repositories": 16,
+      "commits_that_left_none_stale": 4,
+      "claims_corrected": 11,
+      "largest_commit": 4,
+      "claims_in_the_ten_largest_commits": 25
+     },
+     "2026Q1": {
+      "commits": 17,
+      "claims": 48,
+      "repositories": 16,
+      "commits_that_left_none_stale": 5,
+      "claims_corrected": 11,
+      "largest_commit": 7,
+      "claims_in_the_ten_largest_commits": 34
+     },
+     "2026Q2": {
+      "commits": 27,
+      "claims": 61,
+      "repositories": 23,
+      "commits_that_left_none_stale": 6,
+      "claims_corrected": 15,
+      "largest_commit": 7,
+      "claims_in_the_ten_largest_commits": 27
+     },
+     "2026Q3": {
+      "commits": 27,
+      "claims": 85,
+      "repositories": 24,
+      "commits_that_left_none_stale": 15,
+      "claims_corrected": 41,
+      "largest_commit": 8,
+      "claims_in_the_ten_largest_commits": 51
+     },
+     "2026Q4": {
+      "commits": 25,
+      "claims": 69,
+      "repositories": 22,
+      "commits_that_left_none_stale": 11,
+      "claims_corrected": 44,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 39
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 112,
+     "repositories": 86,
+     "crude": {
+      "points_per_quarter": -6.84,
+      "ci": [
+       -13.15,
+       -0.53
+      ],
+      "p": 0.03351
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -5.66,
+      "ci": [
+       -12.21,
+       0.9
+      ],
+      "p": 0.09064
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -3.39,
+      "ci": [
+       -12.74,
+       5.95
+      ],
+      "p": 0.4768
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 16,
+       "crude": 0.75,
+       "adjusted_for_claim_age": 0.7121
+      },
+      "2026Q1": {
+       "breaking_changes": 17,
+       "crude": 0.7059,
+       "adjusted_for_claim_age": 0.6781
+      },
+      "2026Q2": {
+       "breaking_changes": 27,
+       "crude": 0.7778,
+       "adjusted_for_claim_age": 0.8033
+      },
+      "2026Q3": {
+       "breaking_changes": 27,
+       "crude": 0.4444,
+       "adjusted_for_claim_age": 0.445
+      },
+      "2026Q4": {
+       "breaking_changes": 25,
+       "crude": 0.56,
+       "adjusted_for_claim_age": 0.575
+      }
+     }
+    }
+   },
+   "commits that broke 10 and more": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 0,
+      "claims": 0,
+      "repositories": 0,
+      "commits_that_left_none_stale": 0,
+      "claims_corrected": 0,
+      "largest_commit": 0,
+      "claims_in_the_ten_largest_commits": 0
+     },
+     "2026Q1": {
+      "commits": 0,
+      "claims": 0,
+      "repositories": 0,
+      "commits_that_left_none_stale": 0,
+      "claims_corrected": 0,
+      "largest_commit": 0,
+      "claims_in_the_ten_largest_commits": 0
+     },
+     "2026Q2": {
+      "commits": 0,
+      "claims": 0,
+      "repositories": 0,
+      "commits_that_left_none_stale": 0,
+      "claims_corrected": 0,
+      "largest_commit": 0,
+      "claims_in_the_ten_largest_commits": 0
+     },
+     "2026Q3": {
+      "commits": 0,
+      "claims": 0,
+      "repositories": 0,
+      "commits_that_left_none_stale": 0,
+      "claims_corrected": 0,
+      "largest_commit": 0,
+      "claims_in_the_ten_largest_commits": 0
+     },
+     "2026Q4": {
+      "commits": 0,
+      "claims": 0,
+      "repositories": 0,
+      "commits_that_left_none_stale": 0,
+      "claims_corrected": 0,
+      "largest_commit": 0,
+      "claims_in_the_ten_largest_commits": 0
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": false
+    }
+   },
+   "repositories with a breaking change before 2026Q2": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 89,
+      "claims": 110,
+      "repositories": 77,
+      "commits_that_left_none_stale": 19,
+      "claims_corrected": 26,
+      "largest_commit": 4,
+      "claims_in_the_ten_largest_commits": 25
+     },
+     "2026Q1": {
+      "commits": 122,
+      "claims": 153,
+      "repositories": 104,
+      "commits_that_left_none_stale": 25,
+      "claims_corrected": 31,
+      "largest_commit": 7,
+      "claims_in_the_ten_largest_commits": 34
+     },
+     "2026Q2": {
+      "commits": 43,
+      "claims": 56,
+      "repositories": 34,
+      "commits_that_left_none_stale": 10,
+      "claims_corrected": 13,
+      "largest_commit": 2,
+      "claims_in_the_ten_largest_commits": 20
+     },
+     "2026Q3": {
+      "commits": 28,
+      "claims": 38,
+      "repositories": 25,
+      "commits_that_left_none_stale": 11,
+      "claims_corrected": 15,
+      "largest_commit": 5,
+      "claims_in_the_ten_largest_commits": 20
+     },
+     "2026Q4": {
+      "commits": 42,
+      "claims": 60,
+      "repositories": 31,
+      "commits_that_left_none_stale": 30,
+      "claims_corrected": 45,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 28
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 324,
+     "repositories": 176,
+     "crude": {
+      "points_per_quarter": -11.17,
+      "ci": [
+       -15.31,
+       -7.04
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -10.63,
+      "ci": [
+       -15.84,
+       -5.42
+      ],
+      "p": 6e-05
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -9.19,
+      "ci": [
+       -14.45,
+       -3.93
+      ],
+      "p": 0.00062
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 89,
+       "crude": 0.7865,
+       "adjusted_for_claim_age": 0.7698
+      },
+      "2026Q1": {
+       "breaking_changes": 122,
+       "crude": 0.7951,
+       "adjusted_for_claim_age": 0.7874
+      },
+      "2026Q2": {
+       "breaking_changes": 43,
+       "crude": 0.7674,
+       "adjusted_for_claim_age": 0.7914
+      },
+      "2026Q3": {
+       "breaking_changes": 28,
+       "crude": 0.6071,
+       "adjusted_for_claim_age": 0.638
+      },
+      "2026Q4": {
+       "breaking_changes": 42,
+       "crude": 0.2857,
+       "adjusted_for_claim_age": 0.2984
+      }
+     }
+    }
+   },
+   "repositories without one before 2026Q2": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 0,
+      "claims": 0,
+      "repositories": 0,
+      "commits_that_left_none_stale": 0,
+      "claims_corrected": 0,
+      "largest_commit": 0,
+      "claims_in_the_ten_largest_commits": 0
+     },
+     "2026Q1": {
+      "commits": 0,
+      "claims": 0,
+      "repositories": 0,
+      "commits_that_left_none_stale": 0,
+      "claims_corrected": 0,
+      "largest_commit": 0,
+      "claims_in_the_ten_largest_commits": 0
+     },
+     "2026Q2": {
+      "commits": 116,
+      "claims": 137,
+      "repositories": 103,
+      "commits_that_left_none_stale": 33,
+      "claims_corrected": 39,
+      "largest_commit": 7,
+      "claims_in_the_ten_largest_commits": 27
+     },
+     "2026Q3": {
+      "commits": 131,
+      "claims": 179,
+      "repositories": 115,
+      "commits_that_left_none_stale": 60,
+      "claims_corrected": 82,
+      "largest_commit": 8,
+      "claims_in_the_ten_largest_commits": 46
+     },
+     "2026Q4": {
+      "commits": 171,
+      "claims": 197,
+      "repositories": 134,
+      "commits_that_left_none_stale": 115,
+      "claims_corrected": 133,
+      "largest_commit": 5,
+      "claims_in_the_ten_largest_commits": 28
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 418,
+     "repositories": 308,
+     "crude": {
+      "points_per_quarter": -19.53,
+      "ci": [
+       -25.98,
+       -13.07
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -19.3,
+      "ci": [
+       -25.93,
+       -12.67
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -26.27,
+      "ci": [
+       -36.41,
+       -16.13
+      ],
+      "p": 0.0
+     },
+     "share_left_stale": {
+      "2026Q2": {
+       "breaking_changes": 116,
+       "crude": 0.7155,
+       "adjusted_for_claim_age": 0.7117
+      },
+      "2026Q3": {
+       "breaking_changes": 131,
+       "crude": 0.542,
+       "adjusted_for_claim_age": 0.5438
+      },
+      "2026Q4": {
+       "breaking_changes": 171,
+       "crude": 0.3275,
+       "adjusted_for_claim_age": 0.3286
+      }
+     }
+    }
+   },
+   "commits with the mark of an agent": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 9,
+      "claims": 13,
+      "repositories": 9,
+      "commits_that_left_none_stale": 3,
+      "claims_corrected": 6,
+      "largest_commit": 4,
+      "claims_in_the_ten_largest_commits": 13
+     },
+     "2026Q1": {
+      "commits": 14,
+      "claims": 19,
+      "repositories": 13,
+      "commits_that_left_none_stale": 3,
+      "claims_corrected": 3,
+      "largest_commit": 3,
+      "claims_in_the_ten_largest_commits": 15
+     },
+     "2026Q2": {
+      "commits": 26,
+      "claims": 31,
+      "repositories": 26,
+      "commits_that_left_none_stale": 5,
+      "claims_corrected": 8,
+      "largest_commit": 4,
+      "claims_in_the_ten_largest_commits": 15
+     },
+     "2026Q3": {
+      "commits": 26,
+      "claims": 37,
+      "repositories": 25,
+      "commits_that_left_none_stale": 16,
+      "claims_corrected": 21,
+      "largest_commit": 5,
+      "claims_in_the_ten_largest_commits": 21
+     },
+     "2026Q4": {
+      "commits": 44,
+      "claims": 48,
+      "repositories": 34,
+      "commits_that_left_none_stale": 33,
+      "claims_corrected": 34,
+      "largest_commit": 3,
+      "claims_in_the_ten_largest_commits": 14
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 119,
+     "repositories": 93,
+     "crude": {
+      "points_per_quarter": -16.19,
+      "ci": [
+       -23.55,
+       -8.84
+      ],
+      "p": 2e-05
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -15.92,
+      "ci": [
+       -23.85,
+       -7.99
+      ],
+      "p": 8e-05
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -3.16,
+      "ci": [
+       -12.24,
+       5.91
+      ],
+      "p": 0.49454
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 9,
+       "crude": 0.6667,
+       "adjusted_for_claim_age": 0.6801
+      },
+      "2026Q1": {
+       "breaking_changes": 14,
+       "crude": 0.7857,
+       "adjusted_for_claim_age": 0.7847
+      },
+      "2026Q2": {
+       "breaking_changes": 26,
+       "crude": 0.8077,
+       "adjusted_for_claim_age": 0.7994
+      },
+      "2026Q3": {
+       "breaking_changes": 26,
+       "crude": 0.3846,
+       "adjusted_for_claim_age": 0.3983
+      },
+      "2026Q4": {
+       "breaking_changes": 44,
+       "crude": 0.25,
+       "adjusted_for_claim_age": 0.2444
+      }
+     }
+    }
+   },
+   "commits without it": {
+    "by_quarter": {
+     "2025Q4": {
+      "commits": 80,
+      "claims": 97,
+      "repositories": 69,
+      "commits_that_left_none_stale": 16,
+      "claims_corrected": 20,
+      "largest_commit": 3,
+      "claims_in_the_ten_largest_commits": 23
+     },
+     "2026Q1": {
+      "commits": 108,
+      "claims": 134,
+      "repositories": 95,
+      "commits_that_left_none_stale": 22,
+      "claims_corrected": 28,
+      "largest_commit": 7,
+      "claims_in_the_ten_largest_commits": 33
+     },
+     "2026Q2": {
+      "commits": 133,
+      "claims": 162,
+      "repositories": 117,
+      "commits_that_left_none_stale": 38,
+      "claims_corrected": 44,
+      "largest_commit": 7,
+      "claims_in_the_ten_largest_commits": 25
+     },
+     "2026Q3": {
+      "commits": 133,
+      "claims": 180,
+      "repositories": 116,
+      "commits_that_left_none_stale": 55,
+      "claims_corrected": 76,
+      "largest_commit": 8,
+      "claims_in_the_ten_largest_commits": 45
+     },
+     "2026Q4": {
+      "commits": 169,
+      "claims": 209,
+      "repositories": 135,
+      "commits_that_left_none_stale": 112,
+      "claims_corrected": 144,
+      "largest_commit": 9,
+      "claims_in_the_ten_largest_commits": 38
+     }
+    },
+    "slope of the share of commits that left a claim stale": {
+     "fitted": true,
+     "breaking_changes": 623,
+     "repositories": 423,
+     "crude": {
+      "points_per_quarter": -12.45,
+      "ci": [
+       -15.17,
+       -9.74
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -12.36,
+      "ci": [
+       -15.29,
+       -9.44
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -12.78,
+      "ci": [
+       -18.07,
+       -7.49
+      ],
+      "p": 0.0
+     },
+     "share_left_stale": {
+      "2025Q4": {
+       "breaking_changes": 80,
+       "crude": 0.8,
+       "adjusted_for_claim_age": 0.792
+      },
+      "2026Q1": {
+       "breaking_changes": 108,
+       "crude": 0.7963,
+       "adjusted_for_claim_age": 0.7979
+      },
+      "2026Q2": {
+       "breaking_changes": 133,
+       "crude": 0.7143,
+       "adjusted_for_claim_age": 0.7123
+      },
+      "2026Q3": {
+       "breaking_changes": 133,
+       "crude": 0.5865,
+       "adjusted_for_claim_age": 0.5904
+      },
+      "2026Q4": {
+       "breaking_changes": 169,
+       "crude": 0.3373,
+       "adjusted_for_claim_age": 0.3385
+      }
+     }
+    }
+   }
+  }
+ }
+}

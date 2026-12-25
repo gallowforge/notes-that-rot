@@ -1,0 +1,121 @@
+item,grammar,is_claim,truth,elsewhere,confidence,note
+C001,1.1,yes,true,,high,
+C002,1.1,yes,false,no,high,no package.json defines check:impact
+C003,1.1,yes,true,,high,
+C004,1.1,yes,true,,high,
+C005,1.1,no,,,high,file is a collected copy of another project's AGENTS.md (corpus/); tree describes that project
+C006,1.1,no,,,high,gradlew belongs to the separate adyen-sdk-automation repository
+C007,1.1,yes,true,,low,"desk/lib/negotiate.hoon; note omits extension, path relative to the note's folder"
+C008,1.1,yes,true,,high,Query/Expressions/MongoExpression.cs; extension omitted
+C009,1.1,no,,,high,URL route
+C010,1.1,yes,false,no,high,script is start:streamableHttp; note misspells it
+C011,1.1,yes,false,no,high,no such test file in posthog/test
+C012,1.1,yes,false,no,low,pkg/ holds only client and tools at this commit; diagram may be a plan for an initial skeleton but note presents it as structure
+C013,1.1,yes,true,,high,
+C014,1.1,no,,,high,mirrored AGENTS.md of another repository; text is a skill description
+C015,1.1,yes,true,,low,exists as Tinycast/Features/WindowManagement; the note's Project Layout section names Tinycast/Features as the parent
+C016,1.1,no,,,high,table column is Update in PostHog/secrets: the path is in another repository
+C017,1.1,yes,true,,high,
+C018,1.1,yes,true,,high,
+C019,1.1,yes,true,,high,
+C020,1.1,yes,true,,high,
+C021,1.1,yes,true,,high,
+C022,1.1,yes,true,,high,root devDependency vitest ^3.0.5
+C023,1.1,yes,false,no,low,"run 'if available'; no scripts/popia_scan.py anywhere; note is an adapter meant for other projects, scanner is referenced from the skill repo"
+C024,1.1,no,,,high,file extensions
+C025,1.1,no,,,high,slash is a separator in 'make deps / setup / setup-force'; no target / claimed
+C026,1.1,no,,,high,external tool mypy
+C027,1.1,yes,true,,low,engines.node >=20.11.0 gives minimum 20; .nvmrc and .tool-versions pin 22
+C028,1.1,yes,true,,high,under the src/ tree root
+C029,1.1,yes,true,,high,
+C030,1.1,no,,,high,JDK8 is part of the name of a coroutines bridge library
+C031,1.1,no,,,high,mirrored AGENTS.md of another project; path belongs to that project
+C032,1.1,yes,false,no,low,.python-version pins 3.11 (excludes 3.12+); pyproject.toml states no requires-python
+C033,1.1,no,,,high,"hypothetical newer upstream release in an example, not a version the project uses"
+C034,1.1,no,,,high,standard library module; file is a synthetic test case
+C035,1.1,yes,false,no,high,no such script; scripts/ has update-rpc-bindings.sh
+C036,1.1,no,,,low,"guidance to use Go 1.21+ language features, not a statement of the version in use (go.mod says 1.25.5)"
+C037,1.1,no,,,low,hack/tools is gitignored and filled by the dependency install script; note does not explicitly say uncommitted (codebook conflict on generated files: 2.1 case 4 vs 3.1)
+C038,1.1,yes,true,,high,relative to the note's folder: src/core/service_config/GEMINI.md exists
+C039,1.1,yes,true,,high,
+C040,1.1,yes,true,,high,glob matches test/bake/dev/*.test.ts files
+C041,1.1,no,,,high,"Next25 is an event name in the project title, not a Next.js version"
+C042,1.1,yes,false,no,high,no apps/MinemodAPI; apps/ has labrinth
+C043,1.1,yes,true,,high,
+C044,1.1,yes,true,,high,
+C045,1.1,yes,true,,low,web/src/features/usage/UsageSections.tsx; same bullet names features/usage/ as the parent
+C046,1.1,no,,,high,mirrored CLAUDE.md of another project; path belongs to that project
+C047,1.1,yes,true,,low,frontend/apps/remark42/app; note establishes apps/remark42 as the working package
+C048,1.1,no,,,low,"turbo is a binary from a devDependency, not a package.json script"
+C049,1.1,yes,true,,high,
+C050,1.1,yes,true,,high,Cql/Elm/Elm.g.cs; table row gives the Elm project as parent
+C051,1.1,no,,,high,URL route
+C052,1.1,no,,,low,"step list of a pipeline to be built (competition plan); src/preprocessing does not exist, src has numbered scripts"
+C053,1.1,no,,,high,"runtime file path with placeholders, outside the repository"
+C054,1.1,no,,,high,gitignored local file the reader is told to add
+C055,1.1,yes,true,,high,defined in included checks.mk
+C056,1.1,yes,true,,high,
+C057,1.1,no,,,high,collected copy of another project's AGENTS.md (corpus/)
+C058,1.1,yes,false,no,low,Cargo.toml has axum 0.8; the line states both Axum 0.16 and axum 0.8 (maybe a garbled framework name)
+C059,1.1,yes,true,,high,glob *.tsx matches files in components/
+C060,1.1,yes,true,,high,
+C061,1.1,no,,,high,external Go package testify/assert
+C062,1.1,yes,true,,high,toolchain languageVersion 21 in root build.gradle
+C063,1.1,yes,true,,low,app/src/test/kotlin/com/slopus/happy/ui/layout/FontScaleLayoutTest.kt under the note's folder; written as a package path without extension
+C064,1.1,yes,false,no,high,composer.json requires laravel/framework ^10.0
+C065,1.1,no,,,high,slash-separated method names
+C066,1.1,yes,true,,high,
+C067,1.1,yes,true,,high,
+C068,1.1,no,,,high,"language share percentage, not a version"
+C069,1.1,no,,,low,AGENTS.md named as an example of a kind of entry point file
+C070,1.1,yes,true,,low,conditional wording 'when that file exists'; it does exist
+C071,1.1,yes,false,no,high,"packages/ai-safety/bff/go.mod requires go 1.26.0, above 1.24"
+C072,1.1,no,,,low,"Java 17 is a bytecode ceiling for artifacts, not the Java version the project is built with (toolchain 21, jvmTarget 11)"
+C073,1.1,no,,,low,"no AGENTS.md at this commit; line 128 of docs/plan.md has the same text, under 'Crate layout (proposed)' in a draft plan"
+C074,1.1,yes,true,,high,
+C075,1.1,yes,true,,high,relative to the note's folder .cursor/rules/
+C076,1.1,yes,true,,high,go/go.mod go 1.24.1
+C077,1.1,no,,,high,collected copy of another project's AGENTS.md (corpus/)
+C078,1.1,no,,,low,not a script: fragment of the workspace document path 'Engagements/Retail growth strategy.md' (which exists under the company's workspace/)
+C079,1.1,no,,,high,mirrored CLAUDE.md of another project
+C080,1.1,no,,,high,"Chromium is a word in the description, not a make target"
+C081,1.1,yes,true,,high,
+C082,1.1,no,,,high,Go version in which a feature exists
+C083,1.1,no,,,low,bin/dotnet is a locally provisioned SDK; note says use it only if available
+C084,1.1,yes,true,,high,OpenGL2/codegen relative to the note's folder
+C085,1.1,yes,true,,high,packageManager pnpm@8.15.5
+C086,1.1,no,,,low,"path maps to tools/llm-oneshot/ of the source repository, which this results repository does not contain"
+C087,1.1,yes,true,,high,Notification Center section; notification_center tailwindcss ^4.1.6
+C088,1.1,no,,,high,local worktree folder created at run time
+C089,1.1,yes,cannot_tell,,low,no manifest states the Bend version; only the note and CI may pin it
+C090,1.1,yes,false,no,high,.ruby-version is 3.4.7
+C091,1.1,no,,,high,build output emitted by the build
+C092,1.1,no,,,high,placeholder path
+C093,1.1,yes,true,,high,
+C094,1.1,yes,true,,high,
+C095,1.1,yes,true,,high,
+C096,1.1,yes,false,no,high,"global.json specifies 10.0.101, not 10.0.100"
+C097,1.1,yes,true,,high,engines node >=22.12
+C098,1.1,yes,false,no,high,hybrid-routing has spawn-workers.js but no spawn-coordinator.js
+C099,1.1,no,,,high,"text is Lucide React 0.487.0, a different package from react"
+C100,1.1,yes,true,,high,
+C101,1.1,yes,true,,high,
+C102,1.1,no,,,high,important is a word in the target description
+C103,1.1,yes,true,,high,
+C104,1.1,yes,false,yes,low,"root package.json has no build script, web/package.json does; section is about the web version but names no directory"
+C105,1.1,no,,,high,CSS selector
+C106,1.1,yes,true,,high,relative to the note's folder
+C107,1.1,no,,,high,placeholder file name
+C108,1.1,yes,cannot_tell,,low,no manifest states a Python version
+C109,1.1,no,,,high,Regenerate is a word in the description
+C110,1.1,no,,,high,filename pattern
+C111,1.1,no,,,low,"version in which the escape feature exists; a syntax requirement, not a statement of the Just version in use"
+C112,1.1,yes,false,no,low,listed technology pytest-asyncio>=0.21.0 while pyproject requires >=0.24.0
+C113,1.1,no,,,high,"GitHub Action reference, not a repository path"
+C114,1.1,no,,,low,"Node 12.14.1 is the runtime embedded in the legacy Typora host that injected code must support, not the project's tool version"
+C115,1.1,yes,true,,high,
+C116,1.1,no,,,high,mirrored AGENTS.md of another project
+C117,1.1,yes,true,,high,
+C118,1.1,yes,true,,high,requires-python >=3.10
+C119,1.1,yes,cannot_tell,,low,"no manifest states the Solr server version; compose.yaml uses solr:9.9.0 but the line speaks of the stack, not the image (amendment 1)"
+C120,1.1,no,,,low,not a script: fragment of the workspace document path 'Cohorts/Spring cohort.md'

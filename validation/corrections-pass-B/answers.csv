@@ -1,0 +1,181 @@
+item,answer,how,confidence,note
+K001,put_right,taken_out,high,only the paragraph on the viking-bot module left; module folded into console/chat
+K002,put_right,taken_out,high,Wall/zoo passage removed with the feature; rest of the section stays
+K003,put_right,taken_out,high,"notes file deleted together with apps/web, which it was about"
+K004,put_right,new_place,high,tree redrawn after redesign; charts.js named in scripts/2026
+K005,other_reason,,high,spec/xqvm/SPEC.md still there; notes file left with xqvm-py
+K006,put_right,new_place,high,"now tests/integration, exists"
+K007,put_right,new_place,high,"now bridge/ package, exists"
+K008,put_right,taken_out,low,"large rewrite, but the new docs table and layout describe the state after the change; file deleted"
+K009,put_right,taken_out,high,notes rewritten for the rebuilt project; templates/ deleted
+K010,other_reason,,high,docker/ still there
+K011,put_right,new_place,high,"now stencil-to-lit-migration-v1.agent.md, exists"
+K012,put_right,new_place,high,"now utils/MapboxStyles.ts, exists under src"
+K013,other_reason,,high,test/test_helper.rb still there; notes file deleted
+K014,put_right,new_place,high,"tailwind.ts replaced by bridge/tailwind-theme.ts, which is named and exists"
+K015,put_right,taken_out,high,"Go backend removed; ""migrated from Go internal/..."" remarks taken out"
+K016,other_reason,,high,docs/ still there
+K017,put_right,new_place,high,"now Domain/Customize/Categories, exists under optimizerDuck"
+K018,put_right,new_place,high,"bump.sh replaced by npm run release (release-it), section rewritten"
+K019,put_right,taken_out,high,OG card section removed with the script; site moved to a private repo
+K020,put_right,taken_out,high,crate deleted and its line in the tree removed
+K021,put_right,taken_out,high,new workspace list describes the Rust-only layout; packages/ gone
+K022,put_right,taken_out,high,legacy stack removed; tree redrawn without packages/shared
+K023,put_right,new_place,low,socratic-shell file deleted; notes now point to the tracking-issues skill for the same topic
+K024,put_right,new_place,high,"queryClient.ts deleted; line now names ClientProviders.tsx, exists"
+K025,put_right,taken_out,high,skeleton folder deleted with its line in the tree
+K026,put_right,new_place,high,"now ci.bsqlite.e2e.yml, exists"
+K027,put_right,taken_out,high,patches folder deleted; vendored axe-core section replaced by npm version
+K028,put_right,new_place,high,"router.test.ts replaced by the e2e test files now listed, which exist"
+K029,other_reason,,high,src/global-context still there; notes file deleted
+K030,put_right,new_place,high,"now experience-principles.md, exists"
+K031,put_right,new_place,high,"now opencode-skill-loader, exists in src/features"
+K032,put_right,new_place,high,"now docs/changelog/README.md, exists"
+K033,put_right,taken_out,high,analytics removed; the one line about it left
+K034,put_right,new_place,high,"now packages/agent/node/tools, exists"
+K035,other_reason,,low,"file deleted, but the whole resource list left in a big simplification, with entries that still exist (DEVELOPMENT.md, UITesting-Guide)"
+K036,put_right,new_place,high,"app moved; notes now point to apps/example-android, exists"
+K037,put_right,taken_out,high,"binary deleted and its line removed, neighbours stay"
+K038,other_reason,,high,workflow file still there; CI section cut
+K039,put_right,new_place,high,"now designdocs/MESSAGE_ARCHITECTURE.md, exists"
+K040,put_right,new_place,high,"now ../agents/index.md, exists"
+K041,other_reason,,high,docs/runtime/shard.md still there; index replaced by llms.txt
+K042,put_right,taken_out,high,specs folders deleted; passage now sends design documents to a private repository
+K043,put_right,new_place,low,"docs moved to root docs/, notes now name docs/modules/plans and docs/tmp_plans; old plan files themselves deleted, so taken_out is possible"
+K044,put_right,new_place,high,"now packages/3-targets/7-drivers/postgres, exists"
+K045,put_right,new_place,high,"now src/models/io/adapters.cpp, exists"
+K046,other_reason,,high,"file still in exec/vm, the folder the text names"
+K047,other_reason,,high,goldmane/pkg/stream still there; notes file deleted
+K048,put_right,new_place,high,"justfile merged into Makefile, whose line now says so"
+K049,put_right,new_place,high,"now eslint.config.ts, exists"
+K050,put_right,taken_out,high,root CSS pipeline deleted with its troubleshooting section
+K051,put_right,new_place,high,"now src/messages/mutations.rs, exists"
+K052,put_right,new_place,high,"merged into AGENTS.md, which the line now names"
+K053,put_right,taken_out,low,"v1 package folders gone; new tree describes src/components with button as example, uui-input folder no longer named (its new place src/components/input is only implied)"
+K054,put_right,new_place,high,"script deleted; notes say the ai-article script is reused, which exists"
+K055,put_right,new_place,high,"now packages/mcp/README.md, exists"
+K056,put_right,new_place,high,"now account/architecture.md for the unified derive, exists"
+K057,put_right,new_place,high,"now docs/ARCHITECTURE.md, exists"
+K058,put_right,taken_out,high,backup file deleted and its line in the tree removed
+K059,other_reason,,high,src/domain/constants.py still there; notes condensed
+K060,other_reason,,high,test/unit/.mocharc.json still there; rule file deleted
+K061,put_right,new_place,high,"requirements files deleted; deps now in pyproject.toml and uv.lock, both named and present"
+K062,put_right,new_place,high,"skill moved to skills/react-form-builder.skill.md, named in the new skill index"
+K063,put_right,new_place,high,"now spec/requests/, exists"
+K064,put_right,taken_out,high,"weather test server deleted and its lines in the tree removed, neighbours stay"
+K065,other_reason,,high,src/Observability still there; notes file deleted
+K066,put_right,taken_out,high,blind-mouse removed with its whole section
+K067,put_right,new_place,high,"now src/MTP/Directory.Build.props, exists"
+K068,put_right,new_place,high,"now .agents/knowledge/..., exists"
+K069,put_right,new_place,high,"now docs/root/agents/add-node-type.md, exists"
+K070,put_right,new_place,high,"Swift rewrite; table now names Registry/SSTable.swift, exists"
+K071,put_right,new_place,high,"now docs/js/feedback.js, exists"
+K072,other_reason,,high,core/ still there; overview section cut
+K073,still_wrong,,low,"the name was replaced by ../../../../../schema.json, which does not exist (no root schema.json); the shared power-rangers/schema.json on the next line is right"
+K074,other_reason,,high,test file still there; notes condensed
+K075,put_right,new_place,high,"merged into crates/ruby-analysis, which the notes name"
+K076,put_right,new_place,high,"now .github/config/convergence.json, exists"
+K077,put_right,new_place,high,"now browser-extensions/chrome/tests, exists"
+K078,put_right,taken_out,high,repo cut down to the macOS client; notes written anew for that state
+K079,other_reason,,high,layout-processor.ts still there; notes shortened
+K080,other_reason,,high,scripts/qa still there; notes cut down
+K081,other_reason,,high,test/backup/gen/lob.sql still there; table moved to another file
+K082,put_right,taken_out,high,"handler deleted and its one line removed, neighbours stay"
+K083,put_right,taken_out,high,workflow deleted and only its words taken out of the sentence
+K084,put_right,taken_out,low,"image deleted and its words taken out; the new line names files/, which is not in the repository, so still_wrong is possible"
+K085,put_right,new_place,high,"now the jellyfin-integration skill in skills/, exists"
+K086,put_right,new_place,high,"now src/webviews, exists"
+K087,put_right,new_place,high,"split into the scan_*.test files now listed, which exist"
+K088,put_right,new_place,high,"now design-review, exists"
+K089,put_right,taken_out,high,"planning docs deleted and their three lines removed, neighbours stay"
+K090,put_right,taken_out,high,project merged into the main app; its row in the table removed
+K091,put_right,taken_out,high,Rust removed; notes written anew for the Swift-only project
+K092,put_right,new_place,high,"now ../admin/AGENTS.md, exists"
+K093,put_right,new_place,high,"replaced by imageGenerationPresets.ts, exists"
+K094,put_right,taken_out,high,"CLI source deleted; its lines in the structure list removed, new folders listed"
+K095,put_right,taken_out,high,"file deleted and the section that rests on it removed, rest stays"
+K096,put_right,new_place,high,"now ../xds/AGENTS.md, exists"
+K097,put_right,new_place,high,"now ../../docs/adr/..., exists in local-server/docs/adr"
+K098,put_right,new_place,high,"now docs/extension/mcp-get-code-design.md, exists"
+K099,put_right,taken_out,high,Python SDK removed; only the reference taken out of the sentence
+K100,put_right,taken_out,high,barrel file gone with the move to Nuxt; conventions rewritten for the new state
+K101,put_right,new_place,high,"now crates/monty-runtime/src/subprocess.rs, exists"
+K102,put_right,taken_out,high,Office game deleted with its section; Live section written instead
+K103,put_right,taken_out,high,templ files deleted; tree redrawn for the React port
+K104,put_right,taken_out,high,script deleted and its note removed
+K105,put_right,new_place,high,"Go SDK moved to its own repository, which the row now names"
+K106,put_right,taken_out,high,"file deleted and its one line in the index removed, neighbours stay"
+K107,put_right,new_place,high,"now install/clear/examples, exists"
+K108,other_reason,,high,bluepilot/backend/handlers still there; notes rewritten
+K109,other_reason,,high,pkg/resource/store.go still there; tree shortened
+K110,put_right,new_place,high,"now docs/tests.md, exists"
+K111,put_right,taken_out,high,file deleted and only its name taken out of the list of examples
+K112,put_right,taken_out,high,v6 done: file deleted with the finished to-do entry about it
+K113,put_right,new_place,high,"now audit-session.ts, exists"
+K114,put_right,new_place,high,now src/Avalonia.sln
+K115,put_right,taken_out,low,ramalama/command section replaced by the plugin system section; schema handling itself not named any more (new_place is possible for the section as a whole)
+K116,put_right,new_place,high,"Rust rewrite; output format now crates/document, exists"
+K117,put_right,new_place,high,"now docs/maintainers, exists"
+K118,other_reason,,high,android/ still there; notes consolidated into AGENTS.md
+K119,put_right,new_place,high,"now react.mdc, exists"
+K120,put_right,new_place,high,"now research/kernel_jb_patch_notes.md, exists"
+K121,other_reason,,high,src/Compiler/Microsoft.AspNetCore.Razor.Language still there; notes simplified
+K122,put_right,new_place,high,"now app/(space)/layout.tsx, exists under apps/web/src"
+K123,put_right,new_place,high,"now src/ogx, exists"
+K124,put_right,new_place,high,"moved to docs/history/v0.1/, which the notes now name with the task records"
+K125,other_reason,,high,root AGENTS.md still there; notes file deleted in a docs restructuring
+K126,put_right,taken_out,high,"alias file deleted and its paragraph removed, rest stays"
+K127,put_right,new_place,high,"now Tests/Editor/Scripts/PublicApi/PublicApi.txt, exists in the package"
+K128,put_right,new_place,high,"renamed to parser/ruby.rb, whose line now says Prism-based"
+K129,put_right,taken_out,high,"file deleted and its line removed, lines on files that stayed remain"
+K130,other_reason,,high,apps/cli still there; map replaced by a link
+K131,put_right,new_place,high,replaced by README.en.md in docs/
+K132,put_right,taken_out,low,"project started anew, library deleted, whole old description left with it; but new notes are mostly general Nx and skill rules, and words on apps/chat (still there) left too"
+K133,put_right,taken_out,high,"judge base classes removed; section rewritten for the new evaluation stack, which ships no metric classes"
+K134,put_right,taken_out,high,"file deleted with all Cypress parts, only its line removed from the list"
+K135,put_right,taken_out,high,"architecture map deleted, its mention removed and the rest stays"
+K136,put_right,taken_out,high,"example deleted, its line removed with those of the other deleted examples"
+K137,put_right,taken_out,high,"checklist deleted, its mention removed from the line, rest stays"
+K138,put_right,new_place,high,"moved to src/services/database/, shown there in the tree"
+K139,put_right,new_place,high,"now docs/security/security.md, exists"
+K140,put_right,new_place,high,config plugin gone with React Native; its job now named at native/Podfile and native/Lody
+K141,other_reason,,high,app/articles/page.js still there; an old change-log entry dropped
+K142,put_right,new_place,high,"moved to docs/recipes/port-models.md, which the notes now link"
+K143,put_right,new_place,high,"now docs/integrations/emacs.md, exists"
+K144,put_right,taken_out,high,"decisions.md deleted, only the pointer to it removed from the sentence"
+K145,other_reason,,high,file still there; notes cut down and rewritten
+K146,put_right,taken_out,high,"file deleted, only its line removed from the list"
+K147,put_right,new_place,high,"split into the package mempalace/mcp_server/, now named"
+K148,other_reason,,high,pj_scripting/src/native still there; notes shortened
+K149,put_right,new_place,high,"renamed to AGENTS.md, now named"
+K150,put_right,new_place,low,"React Native app removed and notes rewritten for the native apps, theme now named at ui/Theme.kt; could also be read as taken out with the old app"
+K151,put_right,new_place,high,"now platform-doc/claude/entity-model/ with reference.md, named in the new topic table"
+K152,put_right,new_place,high,"renamed to api.yml, shown in the same tree"
+K153,put_right,new_place,high,"renamed to client/reader/sidebar/shelves, now named"
+K154,put_right,taken_out,high,crate deleted in a restart of the project; notes rewritten and describe only the new state
+K155,put_right,new_place,high,"helper module gone; its place now taken by the classes of pipelex_api/exceptions.py, named and there"
+K156,other_reason,,high,src-tauri/Cargo.toml still there; notes file itself deleted
+K157,put_right,new_place,high,"renamed to StreamHub/ChainSnapshot.cs, now named"
+K158,put_right,new_place,high,"merged into liveColumnInk.tsx, now named for the same panels"
+K159,put_right,new_place,high,"moved to src/server.rs, now named"
+K160,put_right,taken_out,high,third_party folder removed with all PixelPlayer references; only that line left
+K161,other_reason,,high,src/tokenless still there and still named
+K162,other_reason,,high,hscontrol/db still there; layout tour cut
+K163,put_right,taken_out,low,old framework deleted and notes rewritten for the new eval; could also be read as replaced by the files in the new table
+K164,still_wrong,,high,"new line names bazel/crates/oak_crate_specs.MODULE.bazel, which is not in the list of files; the specs went into MODULE.bazel"
+K165,put_right,taken_out,high,"iOS pack deleted, its whole section left with it, new external pack system described"
+K166,put_right,taken_out,high,"PORT_STATUS.md deleted, its pointer removed, message says so"
+K167,put_right,new_place,high,"renamed to Docxodus.csproj, now named"
+K168,put_right,new_place,high,"file deleted; the notes now name what took its place, the S3 Secret of the chart"
+K169,put_right,new_place,high,"replaced by src/PrettierDynamicInstance.ts and the interface in src/types.ts, both there"
+K170,put_right,taken_out,high,"helper project deleted, its two tree lines removed"
+K171,put_right,taken_out,high,"file deleted, only its line removed from the level map"
+K172,put_right,taken_out,high,"scoped guide deleted, its pointer removed"
+K173,put_right,new_place,low,"folder template renamed to templates, notes follow; the real path has specs/ in front, left out before and after"
+K174,other_reason,,high,src/libs/posix still there; notes cut to general rules
+K175,put_right,new_place,high,"moved to Tests/IntegrationTests/Resources/, now named"
+K176,put_right,new_place,high,"now src/platform/ffi/rust_bundle/AGENTS.md, exists"
+K177,put_right,new_place,high,"moved to .agents/skills/, now named"
+K178,put_right,new_place,high,"now lifecycle/cmd under pkg/chaos, exists"
+K179,put_right,new_place,high,"moved to authserver/internal/testutil/fake under src, now named"
+K180,put_right,new_place,high,"moved to tools/upgrade_project_language.py, now named"

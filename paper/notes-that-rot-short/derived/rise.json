@@ -1,0 +1,112 @@
+{
+ "value": {
+  "dp": 0,
+  "unit": "%"
+ },
+ "n_label": "broken paths",
+ "x": {
+  "min": 0,
+  "max": 100,
+  "ticks": [
+   0,
+   25,
+   50,
+   75,
+   100
+  ],
+  "tick_unit": "%",
+  "label": "share in the same commit"
+ },
+ "rows": [
+  {
+   "group": "Broken paths: corrected in that commit",
+   "n_label": "count: broken paths"
+  },
+  {
+   "label": "2025, Q4",
+   "v": 38.06179775,
+   "lo": 27.513,
+   "hi": 48.495,
+   "n": 712,
+   "s": 2
+  },
+  {
+   "label": "2026, Q1",
+   "v": 49.58856648,
+   "lo": 41.285,
+   "hi": 57.989,
+   "n": 2309,
+   "s": 2
+  },
+  {
+   "label": "2026, Q2",
+   "v": 55.09505703,
+   "lo": 48.274,
+   "hi": 61.626,
+   "n": 2630,
+   "s": 2
+  },
+  {
+   "label": "2026, Q3",
+   "v": 70.67159581,
+   "lo": 65.377,
+   "hi": 76.097,
+   "n": 3246,
+   "s": 2
+  },
+  {
+   "label": "2026, Q4",
+   "v": 85.29477197,
+   "lo": 81.687,
+   "hi": 88.423,
+   "n": 4495,
+   "s": 2,
+   "sub": "to 23 Dec"
+  },
+  {
+   "group": "True paths beside them: taken out in that commit",
+   "n_label": "count: broken paths that had true paths beside them"
+  },
+  {
+   "label": "2025, Q4",
+   "v": 6.76,
+   "lo": 2.74,
+   "hi": 11.48,
+   "n": 670,
+   "s": 1
+  },
+  {
+   "label": "2026, Q1",
+   "v": 7.04,
+   "lo": 3.52,
+   "hi": 12.55,
+   "n": 2248,
+   "s": 1
+  },
+  {
+   "label": "2026, Q2",
+   "v": 10.0,
+   "lo": 4.79,
+   "hi": 16.53,
+   "n": 2591,
+   "s": 1
+  },
+  {
+   "label": "2026, Q3",
+   "v": 9.08,
+   "lo": 4.61,
+   "hi": 15.43,
+   "n": 3184,
+   "s": 1
+  },
+  {
+   "label": "2026, Q4",
+   "v": 12.75,
+   "lo": 8.19,
+   "hi": 18.42,
+   "n": 4460,
+   "s": 1,
+   "sub": "to 23 Dec"
+  }
+ ]
+}

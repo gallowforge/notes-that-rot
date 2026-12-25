@@ -1,0 +1,11 @@
+kind = "hundred"
+print = "column"
+data = "derived/hundred.json"
+title = "Estimate: a year later {{year.path.in100}} of 100 paths and {{year.version.in100}} of 100 versions that were true when written are stale"
+holds = "year.path.in100.v == 1 and year.version.in100.v == 9 and year.version.still.lo > year.path.still.hi"
+subtitle = "What became of 100 statements that were true when written"
+note = "Estimates: each statement counts for as long as it was followed, and all dates are mixed. Added after the results were known. Stale for a while: within the year it was corrected, what it names came back, or the notes file ended. In brackets: 95% interval."
+alt = "Three blocks of a hundred small squares: versions, file paths, commands. A year after they were written {{year.version.still}} of versions are stale, against {{year.path.still}} of file paths and {{year.command.still}} of commands. Most of the others are still there and true, or were taken out or reworded before they were stale."
+[typed]
+"100" = "the squares of a block, a choice of the drawing"
+"95%" = "the level of the intervals, a choice of the plan"

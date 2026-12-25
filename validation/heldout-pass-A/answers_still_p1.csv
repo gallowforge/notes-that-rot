@@ -1,0 +1,101 @@
+item,grammar,is_claim,truth,elsewhere,confidence,note
+S001,1.1,yes,true,,high,
+S002,1.1,yes,true,,high,
+S003,1.1,yes,true,,high,
+S004,1.1,no,,,low,illustrative file names after 'For example' showing the naming pattern; no Card component exists
+S005,1.1,yes,false,no,high,no test-browser script (only a grunt task)
+S006,1.1,yes,true,,high,
+S007,1.1,yes,true,,low,Java package path: demo-backend/src/main/java/com/bage/demo/service under the note's folder
+S008,1.1,yes,true,,high,
+S009,1.1,yes,false,no,high,no IssueChip.tsx anywhere
+S010,1.1,yes,true,,low,"src-tauri/src/commands/content_packs.rs; bare file name, commands/ is established in the note's tree"
+S011,1.1,yes,true,,high,relative to the note's folder
+S012,1.1,no,,,low,example of the source-to-test path mirroring rule (file now lives at lib/Service/Crl/CrlService.php)
+S013,1.1,yes,true,,high,
+S014,1.1,yes,false,no,high,package.json has no cypress:open
+S015,1.1,yes,true,,high,docs/Makefile catch-all rule routes doctest to sphinx-build
+S016,1.1,yes,true,,low,"src/StackExchange.Redis/Maintenance; architecture section describes the client library, path relative to it"
+S017,1.1,yes,true,,high,
+S018,1.1,yes,true,,high,
+S019,1.1,yes,false,no,high,no programs/package.json; only programs/justfile has a build-compressed-token-small recipe
+S020,1.1,yes,true,,high,
+S021,1.1,yes,true,,high,
+S022,1.1,yes,false,no,low,"package.json has no upstream:pull; note says 'from within a ShipKit project', which could be read as another project (this repo began as ShipKit)"
+S023,1.1,yes,false,yes,low,only src/finwiz/core/app_initializer.py; note names no parent folder for this line
+S024,1.1,yes,true,,high,ros2-launchs/; the note names that folder elsewhere
+S025,1.1,yes,true,,high,
+S026,1.1,yes,true,,low,docs/SQL_STORE.md; the sentence says detail goes to docs/
+S027,1.1,yes,true,,high,
+S028,1.1,yes,true,,high,under src/ tree of the note's folder
+S029,1.1,yes,true,,high,python/ray/data/datasource/REVIEW.md exists beside the note (lookup list was cut short)
+S030,1.1,yes,true,,high,
+S031,1.1,yes,true,,high,
+S032,1.1,yes,false,no,low,no usr/user.cmd committed; it may be a user-created file but the note does not say so
+S033,1.1,yes,true,,high,
+S034,1.1,yes,true,,high,
+S035,1.1,yes,true,,high,
+S036,1.1,no,,,high,a hypothetical copied hive-site.xml that would be overwritten at container start
+S037,1.1,yes,true,,high,
+S038,1.1,yes,true,,high,under src/backends/ in the note's list
+S039,1.1,yes,true,,high,
+S040,1.1,yes,true,,high,
+S041,1.1,yes,true,,low,"src/lua/zencode_data.lua; bare name, the section names src/lua/ files just above"
+S042,1.1,yes,false,no,high,no guides/customize/anymoe.md; only other anymoe.md pages in examples/ and reference/
+S043,1.1,no,,,low,example names under 'File Naming Patterns' (file exists in one starter kit's utils/)
+S044,1.1,no,,,low,"refers to llms.txt shipped by the release tool from version 1.14, not this repository's file"
+S045,1.1,yes,true,,low,under engine/runtime/src/main/java/org/enso/interpreter/runtime/; note states package root org.enso.interpreter
+S046,1.1,yes,false,no,high,
+S047,1.1,yes,true,,high,ui/packages/peak-ui/llms.txt next to the note
+S048,1.1,yes,true,,high,link target docs/ui/page-shell.md
+S049,1.1,yes,false,no,high,no sisyphus-task folder; src/tools has homer-task
+S050,1.1,yes,true,,low,exists relative to the note's folder; synthetic evaluation fixture
+S051,1.1,yes,true,,high,
+S052,1.1,yes,true,,low,exists relative to the note's folder; synthetic evaluation fixture
+S053,1.1,yes,false,no,low,src/server has only actions/; could be read as an illustrative convention layout
+S054,1.1,yes,true,,high,
+S055,1.1,yes,true,,high,
+S056,1.1,yes,true,,high,
+S057,1.1,yes,true,,high,
+S058,1.1,yes,true,,high,
+S059,1.1,no,,,high,note says the former netcore/ directory is no longer used and must not be recreated
+S060,1.1,yes,true,,high,
+S061,1.1,yes,true,,high,
+S062,1.1,yes,true,,high,
+S063,1.1,yes,true,,high,
+S064,1.1,yes,true,,high,relative to the note's folder project/
+S065,1.1,yes,true,,high,"frontend/package.json, named working directory"
+S066,1.1,yes,true,,high,slack_bolt/app/async_app.py
+S067,1.1,yes,true,,high,root AGENTS.md
+S068,1.1,yes,false,no,high,no apps/ directory
+S069,1.1,yes,true,,high,
+S070,1.1,yes,true,,high,
+S071,1.1,yes,false,no,high,no setup.py anywhere in the repository
+S072,1.1,yes,true,,high,pmoves/Makefile defines up-invidious
+S073,1.1,yes,true,,high,table is under the heading Kernel Internals (kernel/); meerk40t/kernel/service.py
+S074,1.1,yes,true,,high,
+S075,1.1,yes,true,,high,src/parser/ under the src/ parent of the tree
+S076,1.1,yes,true,,high,note states Kotlin paths are relative to src/main/kotlin/net/ccbluex/liquidbounce/
+S077,1.1,yes,true,,high,
+S078,1.1,yes,true,,low,relative to a bundle folder; one bundle has eclipseui/
+S079,1.1,yes,false,no,low,"path is in happy-app, a package of this repository removed before this commit; could also be read as outside the repository"
+S080,1.1,yes,true,,high,
+S081,1.1,yes,true,,low,"build:dev is in packages/tokens-studio-for-figma/package.json (the main package the note names), not in the root package.json"
+S082,1.1,yes,true,,high,".github/workflows file, named in a workflow list"
+S083,1.1,yes,true,,high,
+S084,1.1,yes,true,,high,
+S085,1.1,yes,true,,low,relative to apps/docs/app/(home)/ which the section names
+S086,1.1,yes,false,yes,high,no pmoves/docs/SMOKETESTS.md; files of that name are in pmoves/docs/operations/ and another docs folder
+S087,1.1,yes,true,,high,
+S088,1.1,yes,true,,high,packages/agent-ops/Makefile defines it
+S089,1.1,yes,true,,high,packages/dnr-rulesets/package.json
+S090,1.1,yes,true,,high,
+S091,1.1,yes,true,,high,
+S092,1.1,yes,true,,high,
+S093,1.1,yes,true,,high,
+S094,1.1,no,,,high,"the note places the file in AdaptiveTeakUI, another repository fetched by a setup script"
+S095,1.1,yes,true,,high,
+S096,1.1,yes,true,,high,
+S097,1.1,yes,true,,high,tests/Unit/ under the tests/ entry of the same line
+S098,1.1,yes,true,,high,
+S099,1.1,yes,true,,high,
+S100,1.1,yes,true,,high,

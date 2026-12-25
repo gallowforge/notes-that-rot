@@ -1,0 +1,15 @@
+{"rid": "R1", "repo": "Tonksthebear/gaggle", "path": ".clinerules", "extracted_real": {"path": 3}, "missed": {"path": 3}, "missed_kinds": {"path_in_plain_text": 3}}
+{"rid": "R2", "repo": "nwiizo/tfmcp", "path": ".cursor/rules/002_terraform.mdc", "extracted_real": {}, "missed": {"path": 1, "version": 1}, "missed_kinds": {"path_in_plain_text": 1, "version_of_tool_outside_vocabulary": 1}, "note": "Terraform 1.17.3 vs .terraform-version"}
+{"rid": "R3", "repo": "shangyankeji/super-dev", "path": ".cursorrules", "extracted_real": {"path": 3}, "missed": {"command": 1}, "missed_kinds": {"own_cli_entry_point": 1}}
+{"rid": "R4", "repo": "ratulhub/font-intelligence", "path": ".windsurfrules", "extracted_real": {"path": 5, "command": 3}, "missed": {}, "missed_kinds": {}}
+{"rid": "R5", "repo": "ryanaidilp/PICO_SULTENG_FLUTTER", "path": "AGENTS.md", "extracted_real": {"path": 15}, "missed": {"command": 7}, "missed_kinds": {"melos_script": 7}}
+{"rid": "R6", "repo": "komi-store/komi-store", "path": "feature/apps/CLAUDE.md", "extracted_real": {"path": 4}, "missed": {"path": 7}, "missed_kinds": {"tree_diagram": 7}}
+{"rid": "R7", "repo": "ClarkOhlenbusch/PromptPacker", "path": "GEMINI.md", "extracted_real": {"path": 5, "command": 3, "version": 1}, "missed": {"path": 3, "version": 1, "other": 1}, "missed_kinds": {"bare_directory_name": 3, "version_of_tool_outside_vocabulary": 1, "dependency_presence": 1}}
+{"rid": "R8", "repo": "rtk-ai/rtk", "path": ".github/copilot-instructions.md", "extracted_real": {"path": 8, "command": 1}, "missed": {"other": 1}, "missed_kinds": {"branch_name": 1}}
+{"rid": "R9", "repo": "ProjectSidewalk/SidewalkWebpage", "path": ".github/instructions/evolutions.instructions.md", "extracted_real": {}, "missed": {"path": 1}, "missed_kinds": {"glob_in_front_matter": 1}}
+{"rid": "R10", "repo": "tunsuy/claude-code-go", "path": ".clinerules", "extracted_real": {"path": 27, "command": 3}, "missed": {"path": 17}, "missed_kinds": {"tree_diagram": 17}}
+{"rid": "R11", "repo": "storybookjs/storybook", "path": ".cursor/rules/spy-mocking.mdc", "extracted_real": {}, "missed": {}, "missed_kinds": {}}
+{"rid": "R12", "repo": "rrohan419/kittyp-be", "path": ".cursorrules", "extracted_real": {}, "missed": {}, "missed_kinds": {}, "note": "generic coding standards; nothing about this repository"}
+{"rid": "R13", "repo": "mrgoonie/a2a-langgraph-boilerplate", "path": ".windsurfrules", "extracted_real": {"path": 1}, "missed": {}, "missed_kinds": {}}
+{"rid": "R14", "repo": "quarkusio/quarkus", "path": "AGENTS.md", "extracted_real": {"path": 10, "command": 1}, "missed": {"path": 14, "version": 1, "other": 7}, "missed_kinds": {"bare_name_under_directory_named_in_text": 14, "version_of_tool_outside_vocabulary": 1, "maven_property_or_profile": 5, "dependency_presence": 2}}
+{"rid": "R15", "repo": "woocommerce/woocommerce", "path": "packages/js/CLAUDE.md", "extracted_real": {"path": 3, "command": 1}, "missed": {"other": 1}, "missed_kinds": {"dependency_presence": 1}}

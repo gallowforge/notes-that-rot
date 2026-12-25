@@ -1,0 +1,12 @@
+# made by the commands of the README
+paper/notes-that-rot-*/data/
+.venv/
+__pycache__/
+.pytest_cache/
+paper-kit/.tools/
+paper-kit/out/
+records-*.tar
+data/stream/
+data/sample/
+data/logs/
+data/planted/

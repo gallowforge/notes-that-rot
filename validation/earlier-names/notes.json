@@ -1,0 +1,460 @@
+{
+ "calib": {
+  "open-telemetry/opentelemetry-java-instrumentation": {
+   "notes": {
+    ".github/instructions/java-reflection.instructions.md": 13913,
+    ".github/instructions/messaging.instructions.md": 13913
+   },
+   "window": null
+  },
+  "pioreactor/pioreactor": {
+   "notes": {
+    "web/AGENTS.md#6dad99d39bb5": 4188
+   },
+   "window": null
+  },
+  "safe-global/safe-wallet-monorepo": {
+   "notes": {
+    "apps/web/.storybook/AGENTS.md": 3461
+   },
+   "window": null
+  },
+  "thymikee/jest-preset-angular": {
+   "notes": {
+    ".github/instructions/development-workflows.instructions.md": 2767,
+    ".github/instructions/repository-structure.instructions.md": 2767,
+    ".github/instructions/typescript-best-practices.instructions.md": 2767
+   },
+   "window": null
+  },
+  "web-infra-dev/rspack": {
+   "notes": {
+    "AGENTS.md": 6980
+   },
+   "window": 6980
+  },
+  "zauberzeug/nicegui": {
+   "notes": {
+    ".cursor/rules/general.mdc": 2891
+   },
+   "window": null
+  }
+ },
+ "cohort": {
+  "1Hive/gardens-v2": {
+   "notes": {
+    "AGENTS.md": 173,
+    "apps/web/AGENTS.md": 173
+   },
+   "window": null
+  },
+  "Automattic/studio": {
+   "notes": {
+    "AGENTS.md": 2321
+   },
+   "window": 2321
+  },
+  "FirelyTeam/firely-cql-sdk": {
+   "notes": {
+    ".github/copilot-instructions.md": 364
+   },
+   "window": 364
+  },
+  "SkBlaz/py3plex": {
+   "notes": {
+    "AGENTS.md": 371
+   },
+   "window": 225
+  },
+  "TrafficGuard/typedai": {
+   "notes": {
+    "AGENTS.md": 468
+   },
+   "window": 468
+  },
+  "altinn/altinn-studio": {
+   "notes": {
+    "src/Designer/backend/CLAUDE.md#2137da159c85": 8284,
+    "src/Designer/frontend/CLAUDE.md#2137da159c85": 8284
+   },
+   "window": null
+  },
+  "apache/superset": {
+   "notes": {
+    "AGENTS.md": 598,
+    "docs/AGENTS.md": 8103
+   },
+   "window": null
+  },
+  "automattic/wp-calypso": {
+   "notes": {
+    ".cursor/rules/e2e-testing.mdc#24e96f4abd2d": 1853,
+    "client/AGENTS.md": 2102,
+    "client/a8c-for-agencies/AGENTS.md": 2102,
+    "client/dashboard/AGENTS.md": 2102
+   },
+   "window": null
+  },
+  "azure/azure-sdk-for-rust": {
+   "notes": {
+    "sdk/cosmos/azure_data_cosmos_emulator/AGENTS.md": 1253
+   },
+   "window": null
+  },
+  "azure/azure-sdk-tools": {
+   "notes": {
+    "packages/python-packages/apiview-copilot/AGENTS.md#745c3329423d": 6162
+   },
+   "window": null
+  },
+  "azure/azure-service-operator": {
+   "notes": {
+    ".github/instructions/new-resource.instructions.md#1007f2ea1e1a": 312
+   },
+   "window": 50
+  },
+  "bruin-data/bruin": {
+   "notes": {
+    "skills/agents-md/AGENTS.md": 1180
+   },
+   "window": null
+  },
+  "cacti/plugin_syslog": {
+   "notes": {
+    ".github/copilot-instructions.md#93dd76b03adc": 775
+   },
+   "window": 775
+  },
+  "camptocamp/tilecloud-chain": {
+   "notes": {
+    "AGENTS.md": 1993
+   },
+   "window": null
+  },
+  "creasico/laravel-nusa": {
+   "notes": {
+    "AGENTS.md": 329
+   },
+   "window": 329
+  },
+  "daangn/seed-design": {
+   "notes": {
+    "packages/lynx-examples/src/AGENTS.md": 2116
+   },
+   "window": null
+  },
+  "dosco/graphjin": {
+   "notes": {
+    "AGENTS.md": 978
+   },
+   "window": null
+  },
+  "dotnet/dotnet": {
+   "notes": {
+    "src/roslyn/AGENTS.md": 1603,
+    "src/sdk/AGENTS.md": 2338
+   },
+   "window": null
+  },
+  "dotnet/maui": {
+   "notes": {
+    ".github/instructions/templates.instructions.md": 254
+   },
+   "window": null
+  },
+  "econ-ark/hark": {
+   "notes": {
+    "AGENTS.md": 995
+   },
+   "window": 995
+  },
+  "gui-cs/terminal.gui": {
+   "notes": {
+    "AGENTS.md": 1457
+   },
+   "window": 1457
+  },
+  "jeremyckahn/chitchatter": {
+   "notes": {
+    "AGENTS.md": 571
+   },
+   "window": 571
+  },
+  "lucee/lucee": {
+   "notes": {
+    "AGENTS.md": 5028
+   },
+   "window": 5028
+  },
+  "microsoft/vscode": {
+   "notes": {
+    ".github/instructions/buildNext.instructions.md": 17833
+   },
+   "window": null
+  },
+  "mitodl/ol-data-platform": {
+   "notes": {
+    "AGENTS.md": 1531
+   },
+   "window": 1531
+  },
+  "modal-labs/modal-client": {
+   "notes": {
+    "AGENTS.md#d1ba0015b274": 7572
+   },
+   "window": 7572
+  },
+  "mylesborins/node-osc": {
+   "notes": {
+    "AGENTS.md": 385
+   },
+   "window": 385
+  },
+  "newrelic/newrelic-dotnet-agent": {
+   "notes": {
+    "src/CLAUDE.md": 1854
+   },
+   "window": null
+  },
+  "pollinations/pollinations": {
+   "notes": {
+    "AGENTS.md": 53,
+    "operations/dashboards/observability/AGENTS.md": 4977
+   },
+   "window": null
+  },
+  "seifert69/dikumud3": {
+   "notes": {
+    "vme/doc/dil/AGENTS.md#b325e3aeb726": 1987
+   },
+   "window": 1987
+  },
+  "swc-project/swc": {
+   "notes": {
+    "crates/swc_es_parser/AGENTS.md#c3f11253ba66": 637
+   },
+   "window": null
+  },
+  "tsugiproject/tsugi": {
+   "notes": {
+    "lib/.cursorrules": 2914
+   },
+   "window": 2905
+  }
+ },
+ "fresh": {
+  "CERTCC/Vultron": {
+   "notes": {
+    "vultron/core/use_cases/triggers/AGENTS.md": 501,
+    "vultron/wire/as2/factories/AGENTS.md": 501
+   },
+   "window": null
+  },
+  "HKUDS/LightRAG": {
+   "notes": {
+    "AGENTS.md": 1465
+   },
+   "window": null
+  },
+  "Heartcoolman/warp-cn": {
+   "notes": {
+    "AGENTS.md": 150
+   },
+   "window": 150
+  },
+  "JioTV-Go/jiotv_go": {
+   "notes": {
+    ".github/copilot-instructions.md#ed15f6be9bdd": 697
+   },
+   "window": 697
+  },
+  "KetiveeAI/NeolyxOS": {
+   "notes": {
+    "CLAUDE.md": 16
+   },
+   "window": null
+  },
+  "MCSManager/MCSManager": {
+   "notes": {
+    "AGENTS.md": 2236
+   },
+   "window": null
+  },
+  "Nate-Vish/Auto-Mates": {
+   "notes": {
+    "GEMINI.md": 21
+   },
+   "window": null
+  },
+  "SemiAnalysisAI/InferenceX": {
+   "notes": {
+    "AGENTS.md": 766
+   },
+   "window": 766
+  },
+  "Spoje-NET/subreg2abraflexi": {
+   "notes": {
+    "AGENTS.md": 98
+   },
+   "window": null
+  },
+  "Tkd-Alex/ChibaTunnel": {
+   "notes": {
+    "GEMINI.md": 23
+   },
+   "window": 23
+  },
+  "ZSeven-W/op-studio": {
+   "notes": {
+    "crates/copilot-sdk/AGENTS.md#76c598a23d87": 860
+   },
+   "window": null
+  },
+  "addyosmani/agent-skills": {
+   "notes": {
+    "docs/agents.md": 120
+   },
+   "window": null
+  },
+  "ammaarreshi/Generals-Mac-iOS-iPad": {
+   "notes": {
+    "CLAUDE.md#abc311837546": 1360
+   },
+   "window": null
+  },
+  "bmad-code-org/BMAD-METHOD": {
+   "notes": {
+    "docs/_basement/reference/agents.md#a60bf26e9ffa": 1136,
+    "docs/bmad-core-concepts/bmad-customization/agents.md#6c1b2bc81b7b": 1028,
+    "docs/explanation/game-dev/agents.md#ff5329bc154a": 1045,
+    "docs/zh-cn/reference/agents.md#6a87c05bf35c": 1316
+   },
+   "window": null
+  },
+  "duckduckgo/Android": {
+   "notes": {
+    ".cursor/rules/maestro-ui-tests.mdc#1d6e8f51d6d4": 3068
+   },
+   "window": null
+  },
+  "futrx-com/remote.futrx": {
+   "notes": {
+    "backend/internal/modules/harness/service/provisioning/assets/AGENTS.md": 205
+   },
+   "window": 205
+  },
+  "jketreno/clare": {
+   "notes": {
+    ".cursor/rules/clare-limited.mdc": 41,
+    ".cursor/rules/clare-reality-aligned.mdc": 41
+   },
+   "window": null
+  },
+  "kissrosecicd-hub/agents-evolution": {
+   "notes": {
+    "AGENTS.md": 1
+   },
+   "window": 1
+  },
+  "moeru-ai/airi": {
+   "notes": {
+    "services/computer-use-mcp/AGENTS.md": 3249
+   },
+   "window": null
+  },
+  "neuron-core/neuron-ai": {
+   "notes": {
+    "agents.md#4318b9432d94": 1326
+   },
+   "window": 1326
+  },
+  "rosell-dk/webp-convert": {
+   "notes": {
+    "AGENTS.md": 1482
+   },
+   "window": 1482
+  },
+  "siemens/csharg": {
+   "notes": {
+    ".github/copilot-instructions.md": 9
+   },
+   "window": 9
+  },
+  "sous-chefs/elasticsearch": {
+   "notes": {
+    "AGENTS.md": 463
+   },
+   "window": null
+  },
+  "spree/spree": {
+   "notes": {
+    "api/.cursor/rules/api.mdc#787763227bc5": 16094,
+    "core/.cursor/rules/core.mdc#787763227bc5": 16094
+   },
+   "window": null
+  },
+  "telegramdesktop/tdesktop": {
+   "notes": {
+    ".cursor/rules/api_usage.mdc#d98011ccdc9d": 18366,
+    ".cursor/rules/localization.mdc#d98011ccdc9d": 18366,
+    ".cursor/rules/styling.mdc#d98011ccdc9d": 18366
+   },
+   "window": null
+  },
+  "vercel-labs/agent-skills": {
+   "notes": {
+    "skills/react-best-practices/AGENTS.md#18e8440f8e9e": 16
+   },
+   "window": null
+  },
+  "warpdotdev/warp": {
+   "notes": {
+    "AGENTS.md": 1216
+   },
+   "window": 1216
+  },
+  "weihubeats/spring-boot-nebula": {
+   "notes": {
+    ".cursor/rules/mybatis-plus.mdc": 65
+   },
+   "window": 65
+  }
+ },
+ "fresh215": {
+  "CaoYuhaoCarl/wikix": {
+   "notes": {
+    "AGENTS.md": 1
+   },
+   "window": null
+  },
+  "TekuSP/SubZeroFramework": {
+   "notes": {
+    ".github/copilot-instructions.md": 93
+   },
+   "window": 93
+  },
+  "comet-ml/opik": {
+   "notes": {
+    ".github/AGENTS.md": 6212
+   },
+   "window": null
+  },
+  "microsoft/edge-ai": {
+   "notes": {
+    ".github/instructions/bicep.instructions.md#41b5137fb93b": 251,
+    ".github/instructions/csharp-tests.instructions.md#41b5137fb93b": 251,
+    ".github/instructions/csharp.instructions.md#41b5137fb93b": 251,
+    ".github/instructions/python-script.instructions.md#41b5137fb93b": 251,
+    ".github/instructions/terraform.instructions.md#41b5137fb93b": 251
+   },
+   "window": null
+  },
+  "sullyo/webapp-starter": {
+   "notes": {
+    ".cursor/rules/api.mdc": 15,
+    ".cursor/rules/frontend.mdc": 15
+   },
+   "window": 15
+  }
+ }
+}

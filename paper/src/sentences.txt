@@ -1,0 +1,1483 @@
+# Every sentence of the two texts and what it rests on. Numbers are written as #. A sentence whose words change needs a new entry here, and `sentences.py --check` says so.
+# data: functions of claims.py that look for what contradicts it | file: a file of the study and what must stand in it | cite: works cited in the same paragraph
+# word, limit, advice: meanings, headings, limits and advice, which a record cannot contradict; read by the model that wrote the text and by nobody else
+
+= data the_records
+- We followed # such statements that were true when written, in # public projects, with a program that looks each one up at every commit.
+- The study has two samples of # projects each.
+- We left out the # projects on which we had tried the program.
+- The data end on # December # (UTC).
+- Public projects with notes files, up to # December #.
+
+= data the_funnel
+- Of the # projects # were gone, # took too long to fetch, and # had no usable notes file, now or earlier.
+- That leaves #.
+- We followed notes files to their end, also the # that no longer exist.
+- Left out were # files that repeat another file of the same project and # whose text stands in another project too, since copies are common on GitHub.
+- Projects that had gone by then are missing, # of those drawn.
+
+= data plasmic
+- One of # did.
+- In plasmicapp/plasmic one commit deleted AGENTS.md, a link to another file, and the next one, seven seconds later, gave the other file this name.
+- For one commit the file was gone.
+- The limit at which no result would have been computed, #%, is far away.
+
+= data a_year
+- (fig hundred) shows the first answer.
+
+= data most_never_wrong
+- What became of # statements that were true when they were written in a notes file for a coding agent
+
+= data a_full_year
+- Few statements were followed for a full year:
+- # paths, # commands and # versions.
+- Few statements were seen for a full year:
+
+= data versions_faster
+- Versions went stale faster than paths, # (# to #) times as fast in the first sample and # (# to #) in the second.
+- The samples differ too much for one common number.
+- This compares the kinds as they are checked here.
+
+= data early
+- In its first # days a path goes stale at # (# to #) times the rate of days # to #.
+- It is so in both samples, # (# to #) and # (# to #).
+
+= data falls
+- In the four quarters of # it fell for each kind.
+- (tab rates) gives the rate by quarter.
+
+= data samples_apart
+- The means hide a difference between the samples.
+- Paths went stale at # (# to #) in the first sample and # (# to #) in the second.
+- For commands it was # (# to #) and # (# to #), for versions # (# to #) and # (# to #).
+- The two samples differ much for paths and commands; the text gives each.
+- The two samples differ, and neither is a sample of all of GitHub.
+- Where the two differ, we give both.
+
+= data documents
+- The plan gives no answer (H#d).
+- The rate for README and CONTRIBUTING was # (# to #) times that of notes files, and with the label error put in # (# to #).
+- A ratio of # fits the data, and so does one of #.
+- The plan had foreseen that this test was weak.
+
+= data events_right
+- The program is mostly right about statements that became false.
+- So results about commands stand on the weakest ground.
+- The models confirmed # of # stale paths in both sets of labels.
+- A program found the changes; of a random sample two language models confirmed # of # for versions, # of # for paths and # of # for commands.
+- What each rule catches and costs, for paths.
+
+= data born_false
+- Of # statements that our program called false when they were written, # were false.
+- It is mostly wrong about statements that it calls false from the start.
+- Of the # others # were no statement about the project as it is: a file that the reader should create, a route of a web service that looks like a path, a name in an example.
+- When the program says "true when written" it is right:
+- # of # and # of #.
+- A count of statements that "do not match the project" mixes two things, and the larger one is mostly not an error.
+- Most statements that were called false from the start go out.
+
+= data two_labels
+- The program calls #% (#% to #%) of the paths false at the newest commit.
+- The models had read # paths that the program still called true although something near them had changed, and called # false.
+- One stands in the trial set and one in the new set.
+- The same holds for the share that is false when written:
+- But of the # statements that the program calls true, a few are false.
+
+= data rates_open_upwards
+- The rates of going stale are firmer, but open upwards.
+- Per # statement-months the program counts # (# to #) paths.
+- Corrected for false alarms and for what it misses, this is # (# to #).
+- For commands # (# to #) becomes # (# to #), for versions # (# to #) becomes # (# to #).
+- The best estimates are a little lower than the raw ones.
+- The intervals reach far more up than down: the rate could be up to # times as high for paths, # times for commands and # times for versions.
+- No single label moves these estimates by a tenth.
+- They leave room for higher rates more than for lower ones.
+- It was checked with labels that language models made, and these leave room for higher rates.
+
+= data second_program
+- The second program settles #% of the paths called stale and contradicts # of # of those.
+- For commands it settles #% and contradicts # of #.
+- For versions it settles only #% and contradicts # of #, or #% (#% to #%).
+- And the second program contradicts #% of the stale versions that it settles.
+- The second program settles only #% of the stale ones.
+- Versions are the weak side.
+
+= data undetected
+- The labels put what the program itself misses at about #% of the stale paths, and cannot exclude much more ((sec labels)).
+- The rule knows only changes that the check can see; if the labels are right it misses about #% of the stale paths, and perhaps many more.
+- The labels estimate that the program misses about #% of the stale paths.
+
+= data rise
+- It is in both samples ((tab samples)), and inside the same projects: the share rose by # (# to #) points per quarter in the first sample and # (# to #) in the second.
+- But the commit that broke one now mostly corrected it as well.
+
+= data rise_by_commit
+- Counted by commit, the share of commits that left no broken path behind rose from #% (# of #) to #% (# of #).
+- It rose for commits that broke one path, from # of # to # of #, and for those that broke two to nine, from # of # to # of #.
+- It rose for commits that carry the mark of a coding agent, from # of # to # of #, and for those that do not, from # of # to # of #.
+
+= data no_large_commit
+- It is not one large commit.
+- The largest commit broke # paths.
+- The ten largest commits per quarter hold #% to #% of its broken paths.
+
+= data grace
+- The more days we allow, the smaller the rise.
+- In the first sample it is no longer shown inside projects with # days or more, in the second it is still there with # days, but only just.
+- But it is partly a matter of "sooner".
+- So we say that paths are corrected sooner.
+- (tab shares) has the shares and (tab grace) the slopes.
+
+= data shuffled
+- Inside each project the dates of the breaking commits were shuffled # times.
+- The slope of (sec same) for paths then lies near nil: the middle #% of the shuffles give -# to # points per quarter.
+- With the dates dealt out by lot, no such slope appears ((sec controls)).
+
+= data label_error
+- With the error as measured, # of # results change direction or conclusion.
+- Among results about paths, only three change under any pattern:
+- H#d, and the rise inside projects with # days and with # days allowed.
+- So events were undone at random and the whole analysis repeated, in nine patterns ((tab scenarios)).
+- The label error.
+
+= data levels
+- Over all quarters #% of the broken paths were corrected in the same commit; with the label error put in it is #%, outside the interval of the first.
+- By the rule of the plan this level is not established.
+- The same is so for versions, #% and #%.
+
+= data not_less_often
+- Statements did not break less often.
+- Per # statement-months # (# to #) paths broke in the last quarter of # and # (# to #) in the last of #.
+- What changed is what the breaking commit did about the notes.
+- Paths did not break less often at the end of # than a year before.
+
+= data commands_rise
+- For commands the rise is not established.
+- Inside projects it is # (-# to #) points per quarter in the first sample and # (# to #) in the second.
+- One project decides the answer for both samples together: without OpenAgentsInc/openagents it would count as found again.
+- Not established: the answer hangs on one project.
+
+= data commands_repair
+- The rate was # (# to #) times that of paths.
+- The interval contains # and lies inside # to #, so the answer is alike, which the plan names as speaking against H#a.
+- Alike: the interval includes # and lies between # and #, which the plan names as speaking against H#a.
+
+= data versions_repair
+- H#b held, with a condition.
+- Stale versions were corrected more slowly than stale paths, at # (# to #) times their rate.
+- With at most # statements per project the interval reaches #:
+- # (# to #).
+
+= data put_right
+- Of the paths that went stale, #% (#% to #%) had been corrected by the end, of the commands #% (#% to #%) and of the versions #% (#% to #%).
+- Mostly the statement was changed or taken out, for #% of the stale paths; for #% what the statement names came back.
+
+= data by_construction
+- “Never” and “after a change” have none, because they miss everything and nothing by construction.
+- It misses nothing that our program can see, which is so by construction.
+- That a check after a change misses nothing is true by construction.
+
+= data by_construction no_false_alarm
+- It raises no false alarm, and it can miss a statement that went stale since the last check.
+
+= data h4
+- It could be larger, too, if only the commits of coding agents count as uses, # (# to #), and in README and CONTRIBUTING, # (# to #).
+- For H# the two samples differ by use, so no common size is given.
+- A commit is not a reader: if agents read notes at other moments, the prices change, and with the commits of agents alone the test no longer holds with certainty.
+
+= data prices
+- Counted by use, a check after # days, # days and # days lets fewer and fewer stale uses through, #% with # days at # checks per # uses; a check after a change lets none through at #.
+- Counted by project, # days lets #% through at # checks, and a check after a change none at #.
+- Checking a path again after an edit of the notes, or after a file that it names is added, deleted or renamed, costs # to # checks per # later commits.
+- A check every # commits costs # checks per # uses and misses #% of the uses of stale paths, #% in the average project.
+- A check every # commits needs no list of what a statement depends on, costs # checks per # uses, and catches #% of the stale uses by use and #% by project.
+
+= data dearer
+- Commands and versions cost more.
+- The check after a change then costs # checks per # uses of a command and # of a version.
+- # checks per # uses against #.
+
+= data thirty_days
+- What the cheaper checks miss.
+- A check every # days misses #% (#% to #%) of the stale uses by use and #% (#% to #%) by project.
+- A check every # days misses more than #%, by use and by project: by use #% (#% to #%) in the first sample and #% (#% to #%) in the second, by project #% (#% to #%) and #% (#% to #%).
+
+= data doubt
+- Doubt without a check goes wrong more often than trust.
+
+= data no_project_alone
+- Of # uses of a path # (# to #) were stale, of a command # (# to #), of a version # (# to #).
+- No project carries this alone: the largest holds #%, #% and #% of the stale uses.
+- The largest project holds #% of the stale uses.
+
+= data answers_of_the_plan
+- All seven findings in (tab predictions) had been seen on trial data before the plan.
+- We tried them again on projects that nobody here had opened, and six held.
+- The plan names four tests and seven findings of the trial data to be tried again.
+- No answer: it includes # and reaches beyond these limits.
+- All predictions of the plan.
+
+= data choices
+- Each main result was computed again with other choices: other weights, each sample alone, copies kept, looser or stricter matches, other uses.
+- (tab choices), (tab choices-repair) and (tab choices-rules) name for each of the # results the choices that change it.
+- The price of the check after a change depends on what counts as a use.
+- Results about truth and going stale, and each choice under which one leaves its interval or changes its conclusion.
+- The same for the rules.
+
+= data forecasts
+- Before the run, two language models got # questions with several answers each, the definitions, and no result.
+- What both foretold we call measured, not discovered.
+- Neither foretold that the share corrected in the same commit would rise, nor how high it would be at the end.
+
+= data controls
+- Two random halves should differ at the #% level in about #% of the splits.
+- They did in #% when projects were split.
+- So the intervals of all rate ratios are widened by a factor of #, as the plan asks.
+- On the first sample our program found #% of the # statements that Ghimire and Damian had published, and gave #% of those the same outcome.
+
+= data two_passes
+- In the set for README and CONTRIBUTING only statements gone stale were labelled, # of them; the passes agreed on #.
+
+= data not_checkable
+- Of the statements it read, the program could not check #% of the paths, #% of the commands and #% of the versions.
+
+= file DEVIATIONS.md | A fresh download was compared with this folder before the first new repository was opened
+- The plan was public before the first new project was opened.
+- It was public before the first new project was opened.
+- The plan is version #.
+
+= file DEVIATIONS.md | The answers had been final since 04:17
+- The labels were scored eight seconds before they were committed.
+- The plan has the other order.
+- The answers had been final for ten minutes, and the scores made again from the commit are the same.
+- By our own log they were committed at #:#, and the results were computed from #:# on.
+
+= file DEVIATIONS.md | 96 of their claims were written in the time between
+- The plan does not say what holds while a file has a name that is no notes file's.
+- In # projects README and CONTRIBUTING were watched from too early a commit, which added # statements that should not count.
+
+= file DEVIATIONS.md | No number can change through this
+- A guard was repaired while the data were collected.
+- It would have stopped the analysis at projects that no longer exist.
+- No number can change through this.
+
+= file DEVIATIONS.md | One repository of the fresh sample met it
+- A third kind of time limit got a second attempt.
+- The list of projects to try again had left one kind out.
+- One project was affected.
+
+= file DEVIATIONS.md | 263 of the 5,000 have a significant test \(5\.3%
+- It found them within the limits set beforehand, but for one rule that turned out too strict for the number of trials; the plan tells this case.
+- A rule of the trials with planted answers failed.
+- It had allowed too few false alarms for the number of trials.
+- This was before the date of the plan and is told in it.
+
+= file DEVIATIONS.md | The check of 100 items by the author was dropped
+- Two more changes came before the date of the plan.
+- The check of # items by the author was dropped, so no label was checked by a person.
+
+= file DEVIATIONS.md | Every rule written after this point about how label error
+- And the two passes over the trial data were compared before the last was finished, so the rules for the label error were written with those numbers known.
+
+= file DEVIATIONS.md | One step of the scoring rules for the forecast was moved
+- The forecasts were compared with the trial data later than planned, so that the model that ran the study did not know them.
+- The rule of comparison is the same.
+
+= file DEVIATIONS.md | Five looks were added
+- Five analyses were added after the results were known:
+- (fig hundred), the count by commit in (sec same), the fate of paths taken out, the outcomes dealt out by lot, and the rise in each sample with days allowed ((tab grace)).
+- They answer no prediction.
+- Counted for each sample alone after the results were known, since the plan gives no common size where the samples differ.
+- This was added after the results.
+- These counts were added after the results were known.
+
+= file DEVIATIONS.md | was written after the results, too. It gives no answer of its own
+- The program that prints each prediction beside its answer was written after the results.
+- The answers come from the program that was public before.
+- The answers come from the plan's own program.
+
+= file PROTOCOL.md | 13\. Every headline result under every choice
+- The plan lists # figures.
+- This paper shows a selection, two of them drawn anew, and the tables of (sec all-choices) take the place of the largest.
+- All are released.
+
+= file PROTOCOL.md | 394 of 457
+- The program does not find every statement.
+- Before the plan was public, the language model that finished the program read # files from end to end.
+- The program had found #% of the paths, #% of the commands and #% of the versions in them.
+- Statements that the program cannot read are not counted, most of all versions, of which it found fewer than half.
+
+= file PROTOCOL.md | H3a, repair, commands against paths \| 1\.21 \| 0\.25
+- If the trial data showed the truth, the chance to show the effect was # for H#d and # for H#a, and close to nil when the label error is counted in full.
+
+= file PROTOCOL.md | the corrected 95% interval contains 1 and lies inside 0\.67 to 1\.50
+- For a ratio of two rates the plan has four answers.
+- Supported and contradicted need a p-value below the level that Holm's correction for four tests gives.
+- Alike means that the test shows no difference "and the corrected #% interval contains # and lies inside # to #".
+- "Everything else" is undecided.
+
+= file PROTOCOL.md | fewer than 1 in 1,000 uses in either weighting
+- The plan also states what would refute the study as a whole: that among the rules without a check the choice changes fewer than # in # uses.
+
+= file PROTOCOL.md | Negligible is fixed\s+at 0\.02 checks per use
+- The plan had fixed beforehand which price would count as too high.
+
+= file PROTOCOL.md | The margin was chosen after seeing the slice, where the interval by use contains it
+- But that limit was chosen after the trial data had been seen, and those data left the answer open.
+
+= file PROTOCOL.md | db4b7b0dc061e4c6
+- The second sample was drawn in December # from GitHub's search, in three bands of popularity and twelve programming languages.
+- The order of the candidates was fixed and its hash public before the first was opened.
+
+= file PROTOCOL.md | no pooled size
+- If the samples agree in direction and differ in size, the plan allows no common size, and we give two.
+
+= file PROTOCOL.md | E4d: the reverse
+- The labels say how many events are wrong, not which.
+- Each row undoes events at random in another pattern and repeats the whole analysis.
+- For the patterns after the second row the errors are as many as at the upper end of the interval, or more in a part of the data.
+
+= file PROTOCOL.md | N1 \| \*Claims that cannot break
+- Statements that cannot break, such as a notes file that names itself.
+- We expected none of them to go stale.
+- We expected none of the statements that cannot break to go stale.
+
+= file PROTOCOL.md | Calendar time and the age of a note cannot be told apart inside a repository
+- Even the date and the age of the notes cannot be told apart inside a project, since both advance together.
+
+= file forecast/SCORING.md | before a reader had the packet and before the counted run
+- The forecasts were scored with a program and rules that were fixed before the readers had the packet.
+- Their answers were sealed.
+
+= file validation/heldout-resolved/README.md | claude-haiku-5-5
+- Two models labelled each set, neither with the answers of the other.
+- In the set from the new projects the first pass was made by Claude Sonnet # and the second by Claude Opus #, the model that also finished the program.
+- Where they differed, each model read its own disputed items again, and Claude Haiku # decided what was left.
+
+= file validation/resolved/README.md | claude-opus-5-6
+- In the trial set, Claude Opus # decided.
+
+= file DEVIATIONS.md | the first version of the programs, of the claim grammar and of the codebook, the pilot
+- Claude Fable # wrote the first version of the program and of the plan, ran the trial and made the first search of related work.
+- Claude Opus # finished the program and the plan, reviewed the plan in sessions of its own, ran the study, wrote this text and made one pass of each set of labels.
+- Claude Opus # finished the program and also made one pass of each set of labels.
+
+= file DEVIATIONS.md | it is 95%, in the
+- Most of the part that decides whether a statement is true still stands as Claude Fable # wrote it.
+
+= file DEVIATIONS.md | They are not independent reviews
+- The reviews of the plan come from that same model, so they are not independent.
+
+= file validation/heldout-resolved/README.md | claude-haiku-5-5
+- Claude Sonnet # made the other pass and the second computation, and Claude Haiku # decided where they differed on the new projects.
+
+= file validation/packet-heldout-v1/README.md | You are not told what the program decided
+- To learn how often, language models read samples of its answers against the projects: is this a statement about the project, is it true, did it really go stale?
+- They were not told what the program had said, but the items about statements gone stale give it away.
+
+= file validation/settled/README.md | shares no code with the study's checker
+- A second program without a model looks at the files of one commit alone and settles what they decide.
+- It shares no code with the first.
+
+= file validation/planted-truth/README.md | planted
+- Before the plan, the whole chain ran on made-up project histories with planted answers.
+
+= file data/frozen/SHA256SUMS | \.json\.gz
+- A hash of the # frozen project records was sent to public time-stamp servers at #:# UTC on # December #; the time of its Bitcoin block is #:#.
+- That the labels came before the results rests on this log alone.
+- The labels have no public time stamp.
+- By our own log the last was labelled, resolved and committed before any result on the new projects was computed; the statements at the end say what a public time stamp covers and what it does not.
+
+= file pipeline/src/ntr/groups.py | drawn|dealt|coin
+- Outcomes dealt out by lot.
+
+= cite ghimire2026map
+- Ghimire and Damian checked file paths in the notes of # projects.
+- They found that "about #% of path claims point to paths we cannot find, but we estimate that only #% are real errors".
+- "Nearly all sampled stale claims are real errors (# of #), but only #% of never-valid claims are."
+- They conclude:
+- "This is why the adjusted rate, not the raw rate, is the number to trust."
+- Half of the files in their study were seen for # days or less.
+
+= cite treude2026contextrot
+- Treude and Baltes ran a checker for ordinary documentation on # notes files.
+- They found # of # references stale.
+- A reading of # of them found # genuine, and they ask to read the share of affected projects "as a feasibility signal".
+
+= cite sheikh2026carrier
+- What this costs is less clear, and we do not measure it.
+
+= cite chatlatanagulchai2026readmes
+- Testing procedures are the most common content of these files, which is a reason to follow commands.
+
+= cite tan2024docer
+- In the most popular projects outdated references had been outdated for years on average.
+
+= cite tan2023docertool
+- The checker of that study can run on each proposed change.
+
+= cite hsu2026eagraph ren2026certificate
+- Others tie a note to the content of the files that supported it, or store a check that runs when the note is read.
+
+= cite gazit2026copilotmemory
+- One product checks the cited places before it uses a note, and lets notes expire.
+
+= cite ctxlint agentslint
+- Programs that check notes files exist, for paths and for commands.
+
+= cite galster2026dataset
+- The first sample was drawn by lot from a public list of projects with notes files, scanned between September # and March #.
+- Both closest studies use this list.
+
+= word what a word means, or how something is counted
+- A use is a later commit while the statement is there.
+- Statements.
+- A statement is true when written if the check succeeds in the commit that wrote it.
+- How fast the share of broken paths corrected in time rose inside the same projects.
+- Percentage points per quarter, with #% intervals.
+- In brackets #% intervals.
+- What became of # statements that were true when written
+- When a path in the notes is checked again: what each rule costs, and which share of the uses of stale paths it lets through
+- A use is a later commit while the path is in the notes.
+- “After a change”: the notes were edited, or a file that the path names, or one in a folder that it names, was added, deleted or renamed.
+- #% intervals over projects.
+- Two panels.
+- We call them notes files.
+- An age limit, a check on a schedule and a check after a change are replayed on the same commits, with what each misses and costs.
+- Each prediction stands in (tab predictions) with its answer.
+- A statement is a file path, a command or a version in a notes file that can be looked up in the project (the plan calls it a claim).
+- The program finds statements by fixed patterns, without a language model.
+- The answer of a check is true, false or cannot be checked.
+- All results describe the statements that it finds.
+- We follow the main branch commit by commit.
+- Only these enter the main results.
+- A later commit can break it: the check would then fail.
+- Two things can happen.
+- The same commit also takes out or rewords the line.
+- The statement was corrected in the same commit.
+- The line stays.
+- The statement goes stale.
+- A statement can also be taken out while it is true, or still be true at the end.
+- We count it for as long as we saw it.
+- A statement-month is one statement followed for # days.
+- We take each later commit on the main branch as a use of each statement that is there, and repeat the comparison with other uses: only commits with the mark of a coding agent, and moments spread evenly in time.
+- A use is stale if the statement is false at that moment.
+- Each rule was then replayed on the same commits.
+- A rule without a check only casts doubt: on a statement older than so many days, or on a statement whose file has changed since.
+- One thing is not a finding.
+- What such a rule costs, and what the others miss, is measured.
+- We count in two ways.
+- By project takes the mean over projects.
+- Neither is the main one.
+- A number without either word is counted by use.
+- There are three sets of labels ((tab labels)): one from the trial data, one for README and CONTRIBUTING files, and one from the new projects.
+- Share of equal answers and number of items; then Cohen's kappa with its #% interval, which is # for agreement by chance and # for full agreement.
+- On the new projects these controls ran:
+- One program gives all answers, by rules that were public before.
+- A result counts only if it keeps its answer without any single project, with the measured label error put in, and if the two samples do not contradict each other.
+- Otherwise it is called not established.
+- Statements of one project change together.
+- So all intervals come from drawing whole projects again and again, and models have errors grouped by project.
+- Brackets hold #% intervals.
+- Ratios of rates come from models with the age of the statement, the calendar quarter, the popularity of the project and the sample in them.
+- Paths, commands and versions are never added up.
+- The plan has all models.
+- Statements gone stale per # statement-months, as the program reads them.
+- The mean gives each quarter of # the same weight.
+- A reader who wants one number for "a project" will not find it here.
+- README and CONTRIBUTING.
+- Do notes for agents go stale faster than other documents of the same project?
+- Broken paths that the same commit corrected, in each sample alone.
+- Suppose a correction some days later counts as well.
+- Broken statements corrected in time, by the days allowed.
+- Share, and number of statements that a commit broke in that quarter.
+- Rows with days allowed use only statements that were followed for so long, so their numbers are smaller, most of all in the last quarter.
+- (tab rules) in the appendix has each rule for paths.
+- Results that change when label errors are put in.
+- A command is looked up, not run.
+- It counts as true if the project defines it, even if it fails.
+- What it stands for.
+- (sec who) names the models.
+- Each prediction as the plan judges it, what would speak for it and against it, and the answer.
+- Hypotheses carry the names of the plan.
+- Without intervals; the released tables have them.
+- In brackets #% intervals, before the factor of the controls.
+- Where the samples differ in size, the main analysis is not to be read as a common size; the rows for each sample alone stand beside it.
+- The other side: the interval lies on the other side of the value at which nothing differs, or of the margin.
+- Notes for coding agents, such as AGENTS.md, name file paths, commands and versions that can go out of date.
+- Notes files such as AGENTS.md and CLAUDE.md tell a coding agent about a project.
+- Three blocks of a hundred small squares: versions, file paths, commands.
+- (fig hundred) lets the others count for as long as they were followed.
+- We also replayed rules for trusting a statement.
+
+= word heading, name or question
+- Price: one more file to open.
+- Projects.
+- Use of AI:
+- Notes that rot
+- What this study adds, in five points:
+- Three kinds of statement.
+- A longer watch.
+- The commit that breaks a statement.
+- Rules compared on real history.
+- A plan that could fail.
+- What it does not add.
+- What to do about your own notes file, and what it costs.
+- Truth of notes files.
+- Ordinary documentation.
+- Rules for trusting a stored note.
+- Tools.
+- Neither sample is "the typical project".
+- The three kinds of statement
+- How often the two passes gave the same answer.
+- Dates dealt out by lot.
+- Halves made by a coin.
+- A published table.
+- In detail:
+- Why it rose we cannot say.
+- Our data describe the change and do not explain it.
+- Three things stay open.
+- What is measured.
+- How well it is measured.
+- Who measured.
+- What went otherwise than planned, and what it did to the results:
+- No effect.
+- Figures.
+- Data and code.
+- Interests.
+- Time stamps.
+- Funding.
+- None.
+- Use of AI.
+- Notes that rot: how statements in the notes for coding agents go stale, and which rule catches them
+- "Your program decides what is stale.
+- Your winning rule runs your program.
+- And you maintain a tool that is built on this rule.
+- Of course it wins."
+
+= word an example that opens the text
+- A coding agent reads a project's notes before it starts.
+- The notes say where the tests are, which command builds the project and which version of a language it uses.
+- Then somebody moves the tests.
+- The line in the notes stays, and the next agent looks in a folder that is gone.
+- Such notes live in files like AGENTS.md and CLAUDE.md.
+
+= limit what was not measured, not done or not known
+- We did not test this.
+- We watched files, not agents.
+- Whether a stale statement does harm is not measured here.
+- Only its price is a finding.
+- As far as our records show, no person has read the programs line by line, checked a label or compared each citation with its source.
+- What the program itself misses is not in the picture.
+- We add commands and versions.
+- Paths have been followed before us.
+- If you cannot watch changes, check on a schedule.
+- This follows from how versions went wrong; we did not test it.
+- We found no comparison of such rules on the real history of projects, by our search of # December #.
+- We tried none of them and claim nothing about them.
+- The first holds projects that adopted such notes early and kept them until the scan.
+- The second holds projects that were still active in # and gives popular ones more room than they have on GitHub.
+- Nobody records when an agent reads a notes file.
+- A program that looks things up can be wrong.
+- Agreement of two models is not proof.
+- They can share a mistake.
+- Language models did most of the work, all under the author's direction.
+- Language-model agents wrote code, ran the experiments, made labels and reviewed drafts, as stated in each section.
+- Work done by language models, all made by Anthropic
+- A separate session is not a separate judgement.
+- That is why our main results begin with statements that were true once.
+- It matters to whoever reads the output of such a checker.
+- We state no share of paths that are false today.
+- Two corrections pull against each other.
+- A number that hangs on so little is not a result.
+- This belongs beside each result about versions in this paper.
+- We do not know why the notes of the second sample go stale faster for paths and commands.
+- A version can fail at any release, a command only when its name goes.
+- A missing mark does not mean that no agent took part.
+- We do not say that more of them are corrected in the end.
+- The first half is right, and we do not offer it as a finding.
+- What the data could have refuted is the price.
+- And a reader may prefer a simple rule.
+- For a busy project that may be enough.
+- False is not harmful.
+- A stale statement can be harmless, and a true one misleading.
+- Commands that fail for other reasons are missed, so the rate for commands is a lower one.
+- If those go stale at another rate, our rates do not describe them.
+- If both models share a mistake, the error is larger than we say, in a direction that we do not know.
+- The labels are few.
+- If statements that are seen for a short time go stale at another rate later, the picture shifts.
+- Nothing here speaks about private code.
+- If abandoned projects have worse notes, our rates are too low.
+- Merged commits hide steps.
+- A project that merges a whole change as one commit will look as if it corrected its notes at once.
+- The author maintains Holdfast, an open tool that checks a statement in agents' notes when it is used.
+- Rules, margins and tests were public before the run, and the data are released, so that others can choose otherwise.
+- The program read it rightly.
+- All this is what a program can see.
+- The text of the lines is not, because some of them hold addresses.
+- So the records with the time stamp are held back, and their hashes are released.
+- The language models that did much of the work are made by Anthropic.
+- The author set the goals and the quality standard, directed and supervised the work through an agent harness, followed the runs and results throughout, and decided what was kept, changed or dropped.
+
+= advice what to do; its price stands beside it
+- Correct the note in the commit that breaks it.
+- Name the file that states a version, not the version.
+- Do not delete unread what a scan calls false.
+
+= data versions_faster rise_under_choices price_under_choices
+- Three panels with the main analysis on top and one row for each other choice.
+- Versions go stale faster than paths in each of # rows, with intervals from # up.
+- The difference in checks between the rule after a change and a check every # days reaches above the margin of # in some of # rows.
+
+= data versions_faster samples_apart h4
+- The two samples differ in size, so the main analysis is no common size.
+
+= word what a panel or a row of the figure shows
+- Three main results, each computed again with one choice of the analysis made another way
+- Going stale: how many times as fast versions go stale as paths.
+- Correction: how fast the share of broken paths corrected in the same commit rises.
+- #% intervals.
+
+= data fixed_sets
+- # (-# to #) points per quarter.
+- It is not shown for one fixed set of old statements.
+- The share corrected in the same commit rose there too, from #% to #% of # broken paths.
+- But inside projects the rise is # (-# to #) points per quarter, and an interval this wide shows nothing.
+- There it is # (# to #) inside projects, less than in either sample as a whole.
+- So part of the rise may come from the statements and projects that enter later.
+- The second computation ((sec recount)) looked at this first; our programs give the same.
+
+= data any_change
+- What counts as a change decides this.
+- If any edit of these files counts, the mark catches no more and doubts #% of the true uses, #% by project.
+- That is more than an age limit of # days does (#% and #%), and more than one of # days (#% and #%).
+
+= data second_computation
+- All four tests got the same answer, and the same six findings held ((tab recount)).
+- The rise for commands it calls not replicated, where the program of the plan says not established: inside projects neither shows it.
+- A program put # numbers of the two side by side.
+- # agree within narrow limits, which were set after the numbers were known.
+- The other # have three reasons that we could show.
+- On the same files our program gives its numbers:
+- # of # estimates are equal to within the last printed digit.
+- So the results do not hang on one program that reads the records.
+
+= data other_lots
+- The large projects blur it: with at most # statements from each project the ratio is # (# to #).
+- These # are drawn by lot, and of # other lots # give an interval above #.
+- With at most # statements from each project commands were corrected faster, # (# to #) times, and so it is under # of # other lots.
+- Inside projects the ratio is # (# to #), which leaves room for both.
+
+= data documents
+- The plan lets the main analysis decide, so there is no answer, but the question is not closed.
+
+= file results/recount/REPORT.md | Computed from the packet alone \(PROTOCOL\.md, DATA-DICTIONARY\.md, records\)\. No result of the study was seen
+- A second language model, Claude Sonnet #, computed the results again.
+- It had the plan, a description of the data and the frozen records, and it saw no result on the new projects.
+
+= file results/recount/REPORT.md | The label files are not in the packet
+- Two steps could not be done again: the search for copies among the trial projects, and the analysis with the real labels put in.
+
+= file results/recount/REPORT.md | Neither is in the packet, so copies were searched among the 4,000 held-out records only
+- First, the second model had no records of the trial projects, so it looked for copied files among the new projects alone.
+
+= file results/recount/README.md | locked before anybody compared them
+- It wrote programs of its own, and its numbers were locked before anyone compared them.
+
+= file results/recount/README.md | leaves its 7 paths and 9 commands out, the second model keeps them
+- Second, it kept CONTRIBUTING.md in two projects where our program leaves the file out.
+
+= file DEVIATIONS.md | A second computation was added, and three looks after it
+- The second computation was added ((sec recount)).
+- Three more analyses came after it: the rise for old statements, the rise in a fixed set of projects, and other lots of # statements per project.
+
+= word what a word means, or how something is counted, beside the second computation
+- Take only the paths that were written before October #.
+- Take instead only the projects that had notes before that date and commits in each of the five quarters.
+- Our mark counts additions, deletions and renamings of the files that a path names or that lie in a folder which it names.
+- Main results, in this study and in the second computation.
+- Both samples together, to compare the two computations; where the samples differ in size the plan gives no common size.
+- The words are those of the plan.
+- The intervals of H#d, H#a and H#b in their first rows are widened by the factor of the controls, which each computation found for itself.
+
+= limit what the second computation cannot show
+- Whether the records are right this cannot show, since both computations started from the same ones.
+
+= word what a word means, or how something is counted
+- The picture holds only statements that were true when written, of all ages and dates together.
+- Added after the results were known.
+- Two groups of five rows.
+- The group "taken out or reworded" is not quite pure.
+- We ask how this changed over five quarters.
+- True is meant loosely for paths.
+- A path also counts as true if any file of the project ends in it, has the same bare name, or differs only in capital letters.
+- A version is judged by the file that confirmed it.
+- In a project with several packages it can stay true when another package moves on.
+- Patterns such as cfg/.yml are never judged.
+- The last is given for places outside the project, for examples and placeholders, for folders that usually hold generated files, and for files that the project is told to ignore.
+- A line with new words starts a new statement, so the early life of a statement also holds the unrest around an edit.
+- After the results were known, a review read the programs line by line and found three faults:
+- A statement that the breaking commit reworded, and that was still false in the same notes, counted as corrected.
+- A missing file was never called wrong if one of its folders has a name that generated folders often have, such as bin or .claude, even if the file had been there before.
+- We wrote the tests first and then mended the three in a second version of the program.
+- The program of the plan stays the main one.
+- The repaired one stands beside it for each main number in (tab repaired).
+- The new readings come from the frozen records and from questions to GitHub about folders and ignore files.
+- Such a rule can reject a true statement, which we call a false alarm.
+- A test takes both samples together; where they differ, the text says in which one it is shown.
+- How many of these were really false depends on which labels one takes.
+- (tab starting) follows the statements written in each quarter alone.
+- Share stale, by the quarter of writing and the days since.
+- Added after a review, without intervals.
+- For each broken path we took the share of the unbroken paths of the same notes that left it in the same commit.
+- (tab scales) has it in points, as a ratio and in odds.
+- The rise and its background on three scales.
+- Last quarter against the first, both samples together.
+- In brackets #% intervals from drawing whole projects again.
+- The first row holds the broken paths with an unbroken path in the same notes, so its shares differ a little from those of the figure.
+- The rise by the kind of the breaking commit.
+- Points per quarter, in brackets #% intervals.
+- If a whole notes file ends in the breaking commit, its statements count neither way.
+- To know that a file came, went or moved one must compare commits.
+- (tab repaired) has each main number both ways.
+- Each main number with the program of the plan and with the repaired one.
+- In brackets #% intervals, for ratios before the factor of the controls.
+- Added after the results were known; not in the plan, no verdict.
+- Statements that never were true are not in it.
+
+= data a_year
+- Of the statements that were true when written, few paths and more of the versions were stale a year later.
+
+= data h4
+- The planned test: shown in the first sample, and by project in both (H#).
+- The check after a change costs less than # checks per # uses more than a check every # days in the first sample, and by project in both.
+- By use this is not shown in the second sample.
+- The rule of the plan takes both samples together, and by it the test held.
+- By use the difference is -# (-# to #) in the first sample and # (# to #) in the second, so there it could be larger than that.
+- For paths it did not in the first sample, nor by project; by use in the second it may.
+
+= limit what was not measured, not done or not known
+- In part we cannot tell.
+- The data span more than a year, where the study before us saw half of its files for some two months or less.
+- This is for paths only, and it is our inference from the price; we did not test it.
+- Nobody read them a second time.
+- An agreement built on that says little.
+- Thirty per quarter show no trend.
+- More agents that edit notes and other projects entering are possible, and so are other kinds of commits, as far as the numbers above leave room.
+- That is an inference from the price, for paths only.
+- The review of the programs came after the results ((sec following)).
+- The records leave three gaps.
+- A new wording that had stood in the note before cannot be told from an old one.
+- A path that opened only through a link when it was written stays false.
+- And a path whose folder became a link is followed to that commit and no further.
+- So we cannot rule out that the way of merging makes a part of it.
+- Two models of one maker are weak evidence for what a reader could have known.
+
+= data by_start
+- Of the versions written in the last quarter of #, #% were stale a year later.
+- Of the paths written in the last quarter of #, #% were stale after a year, of the versions #%.
+
+= data ended_with_the_note
+- It holds statements whose whole notes file ended in the commit that would have made them false, #% of all paths, #% of all commands and #% of all versions.
+
+= data events_right
+- In the new projects the models confirmed # of # for paths (#% to #%), # of # for commands (#% to #%) and # of # for versions (#% to #%).
+- In both sets together it is # of # (#% to #%), # of # (#% to #%) and # of # (#% to #%).
+
+= data two_labels
+- These # labels carry about #% of the estimate.
+- But for paths the upper end hangs on the # labels named above.
+
+= advice what to do; its price stands beside it
+- Do not doubt a path for its age alone.
+- Check a statement when you write it.
+
+= data false_when_written
+- Our program called # of # paths false in the commit that wrote them.
+- The program called # of # false.
+- The # paths of the new projects give # to #.
+- All # statements of the new projects give # to #, and the # paths of both sets # to #.
+
+= data doubt
+- By use, a limit of # days rejects #% of the uses of true paths and still misses #% of the stale ones.
+
+= cite ghimire2026map
+- Ghimire and Damian found that it often corrects the statement.
+- Per month # of # paths went stale, counting those corrected at once, and #% of these were fixed, most of the fixes in the same commit.
+- We do not call a statement stale that the breaking commit corrects, so their rate and ours are not like with like.
+- By our arithmetic from their figures about # of # paths per month were left stale, and #% of those were fixed later.
+- They also reported the difference that our labels show again:
+- This is what Ghimire and Damian reported before us, with # of # against #%.
+- Ghimire and Damian saw this before us: of the stale paths that they could date, #% went stale within a month.
+- Ghimire and Damian found nearly equal rates for notes and READMEs inside projects with both, # and # per # statement-months.
+- Ghimire and Damian's figures give about # in # for paths, in data that end in early #; this is our arithmetic, and the match is rough.
+
+= data born_false
+- Of # such statements in the new projects # were false (#% to #%).
+- In the trial data # of # were false.
+
+= cite treude2026contextrot
+- So neither study reads the share that a checker flags at one time as a share of errors, and we do not either.
+
+= data elsewhere
+- Of the broken paths #% instead of #% would be corrected in the same commit.
+
+= word heading, name or question
+- A repaired program.
+- Are these corrections?
+- Corrections were labelled later.
+- How can it lie so high, if so few of the statements called false are?
+- How many paths were false when they were written?
+- By the quarter of writing.
+- Are notes just rewritten more often?
+- Are notes edited more often in general?
+- Does the way of merging make it?
+- Notes that ended are left out.
+- Analyses after a review of the finished text.
+
+= data repaired
+- This was so for # statements.
+- # statements should have gone stale, and # were broken by the commit in which they left the note.
+- A path that still opens because its folder became a link was called wrong, # statements.
+- What the records do not say is when the added statements of the second fault were corrected.
+- Paths go stale a little faster with the repaired program, # (# to #) instead of # (# to #) in #.
+- The share corrected in the same commit starts lower and ends as high.
+- At most: the records do not say when the added stale statements were corrected, so they count as stale to the last day.
+
+= file validation/audit-events/README.md | filled in the common answer \("real"\) for 129 of the 150
+- There its own first pass had filled in the common answer, "really went stale", for # of # statements gone stale.
+- So the same model read all of these statements again, looking for faults, with both sheets open.
+- This lowered the share that is real, and we use it.
+
+= data corrections
+- After a review we drew # corrections in the same commit by lot, thirty per quarter and at most one per project, and # controls: statements that left the notes while they were true.
+- Of the others # were still false and # had left for another reason.
+- In each quarter it was # or # of #, where the exact intervals begin at #% or higher.
+- If each answer that one of them called unsure counts against us, it is # to # of #.
+- With the labels put in, the share rose by # (# to #) points from the first to the last quarter.
+- They called all # controls statements that left for another reason, but these were easy: the files show that the thing is still there.
+
+= data placebo
+- Other true paths of the same notes that left in that commit go from #% to #%.
+- This was #% in the first quarter and #% in the last.
+- The share corrected rose faster than this one, by # (# to #) points per quarter over all projects and # (# to #) inside projects.
+- That is how the stamped rule wanted it, in both samples.
+- But in the second sample the true paths left more often over time as well, by # (# to #) points per quarter inside projects.
+
+= data scales
+- How much larger the rise is depends on the scale.
+- In points and in odds the rise of corrections stands far above its background.
+- As a ratio it does not: corrections went up # times, the background # to # times.
+- In the second sample the true paths left # times as often, with a wide interval, against # times for corrections.
+- We made this comparison after seeing the data.
+- It lies outside the stamped rule, which looks at points only.
+- The comparison was made after the data were seen.
+- The background rose too.
+- In proportion the true paths beside a broken one left # times as often at the end as at the start, similar commits edited notes # times as often and all commits # times, against # times for corrections.
+- The gap is wide in points and in odds, not in ratios ((tab scales)).
+
+= data styles
+- So we asked GitHub for each of the # breaking commits how it came to the main branch, and got an answer for each.
+- Among single direct commits the share rose over all projects, but inside projects by # (-# to #) points per quarter.
+- That interval includes zero, so there we cannot tell.
+- It is # (-# to #) in the first sample and # (# to #) in the second.
+- By the stamped rule this weakens the result.
+- With the kind of commit held in the model the rise inside projects is # (# to #) ((tab styles)).
+- Direct commits broke #% of the paths at the start and #% at the end.
+- Had the mix stayed as it was, the last share would be #% instead of #%.
+
+= data sixty_days
+- With # days the last quarter rests on # of # broken paths.
+- With # days the last quarter rests on # of # broken paths, since the others were not followed for so long.
+
+= data forecasts
+- Two language models that saw only the questions foretold # of # results each, where guessing gives # ((sec forecast)); neither foresaw the rise in the same commit.
+- Each had # of # right, and guessing gives # on average.
+- These are # results.
+- Among them are that versions go stale fastest, that the first weeks are the riskiest and how high the rate for paths is.
+- The last is that with both samples together nothing clear is left with # days allowed inside projects.
+
+= data plasmic
+- Of # there was #, so this control missed its aim ((sec deviations)).
+
+= data h4 by_construction
+- Checking a path again after a change finds what a check every # days misses, for little more or for less in the first sample and by project; by use in the second sample the price may be higher.
+
+= data rise
+- Paths corrected in the commit that made them false grow from #% in the fourth quarter of # to #% in the fourth quarter of #.
+
+= data rise placebo scales
+- The commit that breaks a path now mostly corrects it; the true paths beside it leave far less often
+
+= data ends
+- If they counted as not corrected, the five shares would be #%, #%, #%, #% and #%.
+- If they counted as corrected, they would be #%, #%, #%, #% and #%.
+
+= data the_lot
+- We drew # paths that were taken out while true and found what # of them name.
+
+= cite ghimire2026map treude2026contextrot
+- Others have advised checks after changes too.
+
+= cite chakrabarti2026growing
+- Chakrabarti followed the lives of # instructions and found that one is the less likely to be deleted the older it is.
+
+= cite singh2026churnbench
+- Scheduled refresh has been compared with no refresh on a made-up timeline.
+
+= data the_funnel holding
+- From each project we followed at most # living and # ended notes files; # lay beyond that, in # projects.
+
+= file validation/settled/README.md | partly fitted
+- Some of its rules were changed after its answers had been compared with the labels of the trial data, so its agreement with those is partly fitted.
+
+= file PROTOCOL.md | more than three times
+- The plan says that an interval whose upper end is more than three times the lower stands without its estimate.
+
+= file validation/corrections-pass-B/NOTE.md | `new_place` against `taken_out` is not sharp
+- Both models name the same weak places of the codebook.
+- One is where a statement got a new place and where it was only taken out, the other a commit that also cuts the notes.
+
+= data partners
+- They are mostly large ones, with # changed files in the middle against #, and with fewer commits before them in the quarter, # against #.
+- For one more GitHub gave no answer.
+- The commits without a partner edited the notes in #% and #% of cases, against #% and #%.
+
+= data rise_by_commit
+- It rose with and without the mark of an agent.
+
+= file PROTOCOL.md | H3a \(direction predicted\).{0,8}Stale command claims are repaired faster than stale path claims
+- We had predicted that stale commands are corrected faster than stale paths.
+
+= file PROTOCOL.md | H3a, repair, commands against paths \| 1\.21 \| 0\.25
+- The plan gave this test a small chance to show an effect ((sec plan)).
+
+= file DEVIATIONS.md | Among the 3,455 with enough events for all three tests it is 239 \(6\.9%
+- A larger trial, written down before it ran, gave #% false alarms at a level of #% over all sets, but #% in those where all three tests could run.
+- The tests were kept as they are.
+
+= data corrections
+- They gave the same answer to # of #, with a kappa of # on the corrections alone, and Claude Haiku # decided the last one.
+
+= file LOOKS-AFTER-REVIEW-3.md | This file was committed, and its hash was sent to public time-stamp servers, before any number below was computed
+- The codebook and what each outcome would mean were stamped before the reading.
+- By the rule stamped before the reading, the word corrected stays.
+- Added after a review; the rule for direct commits was stamped before the numbers.
+- These are the true paths beside a broken one, the kinds of commits, the base rate of edits, the notes that ended, the labels on corrections, the repaired program, and four small analyses: finds elsewhere, the time to notice a change, (tab starting) and the paths false when written.
+- Definitions, and what each outcome would change in this text, were stamped before the numbers.
+
+= data false_when_written
+- Of the paths that were true when written # went stale later.
+
+= limit what was not measured, not done or not known
+- The share false at the newest commit is shown because the plan asks for it, and we make no statement from it; where the upper end is more than three times the lower, only the interval stands, as the plan wants.
+
+= data repaired_verdicts
+- All # answers in (tab predictions) stay the same.
+- Two things move.
+- H#d still has no answer, but it comes nearer to alike: without any one of # projects it is that, against # with the program of the plan.
+- And with # days allowed, the rise for paths inside projects is just shown, # (# to #) points per quarter, but not with the measured label error put in, -# to #.
+- So it stays unclear.
+
+= word what a word means, or how something is counted
+- Notes files for coding agents (AGENTS.md) name paths, commands and versions that can go stale.
+- We asked how often that happens, whether it is corrected, and when a check pays.
+- A statement is a file path, a command or a version in a notes file.
+- A program looks up in the project whether it is true or false; what it cannot check is left out.
+- A later commit can break a true statement.
+- If the statement still stands after that commit, it is stale.
+- A use is any later commit while the statement is there.
+- It does not mean that an agent read it: nobody records that.
+- By use counts each use the same, so busy projects weigh most.
+- By project counts each project the same.
+- The notes say "Tests live in tests/unit".
+- A commit moves that folder to checks/fast and leaves the notes alone.
+- The path is now stale, and each commit from then on is a use of a stale path.
+- Had the same commit changed the notes, the path would have been corrected in the breaking commit.
+- Two language models read a random sample of the changes that the program found.
+- We replayed the checks of advice # on real histories.
+- The author maintains Holdfast, a tool that does this, and so has an interest in it.
+- A change means that the notes were edited, or that a file which the path names, or one in a folder that it names, was added, deleted or renamed.
+- New here are the change over time, commands and versions, and a comparison of such rules on real histories.
+- The program looks up each statement at every commit of the main branch.
+- A path is true if the file or folder is there, a command if the project defines it, a version if the version that the project states allows it.
+- The rule for paths is loose: a file elsewhere with the same bare name counts too.
+- A review after the results found three faults in the program.
+- The program of the plan stays the main one, and a repaired one stands beside it.
+- Two language models, Claude Sonnet # and Claude Opus #, labelled the samples, and Claude Haiku # decided where they differed; Opus had finished the program.
+- Rise of the share of broken paths corrected in time, inside projects, in percentage points per quarter, with #% intervals.
+- We replayed each rule on the real commits ((fig rules)).
+- "stale" means that this check fails.
+- The plan compared it with a check every # days: the first use after that time checks again.
+- The answers come from the plan's own program; the full version has the numbers.
+- Alike: the interval of the ratio includes # and lies between # and #, which the plan names as speaking against the prediction.
+- These came after the results were known:
+- (fig hundred), the shares by the quarter of writing, (tab grace), the paths false when written, the time to list changes, the repaired program, the labels on corrections, the ratios, and the analyses of true paths, edited notes, kinds of commits and old paths.
+- The full version lists all changes.
+- Data and code are released with this paper: https://github.com/gallowforge/notes-that-rot.
+- Interests: the author maintains Holdfast, an open tool that checks a statement in agents' notes when it is used.
+- Time stamps: a hash of the project records was sent to public time-stamp servers before the results were computed.
+- Estimates: each statement counts for as long as it was followed, and all dates are mixed.
+- Stale for a while: within the year it was corrected, what it names came back, or the notes file ended.
+- In brackets:
+- #% interval.
+- Paths in notes files, by the quarter of the commit that made a path false
+- The lower rows, an analysis added after a review, take each broken path that had true paths beside it in the same notes, and show how many of those left in the same commit.
+- The last quarter ends on # December.
+- Not drawn: the # broken paths before October #, of which #% were corrected.
+- Both samples together.
+- By use each use counts the same, by project each project.
+- “After # days”: at the first use when the last check is older than that.
+- Shorter bars are better, on both sides.
+- Thin lines:
+- We measure how often it can happen: how often a file path, a command or a version in the notes becomes false, for how long, and which rule would have noticed.
+- We call each of these a statement.
+- It is stale if it was true when written, a later commit made it false, and it still stands there.
+- The author maintains Holdfast, a tool that checks a statement when it is used, and so has an interest in this advice.
+- This assumes that a false doubt is as bad as a missed error.
+- That study does not ask whether the instruction is true.
+- So the path src/util.py stays true here when the file moves to old/src/util.py, although a reader who follows it finds nothing.
+- A path that stands twice in the same notes is one statement, and it stays stale until both places are corrected.
+- By this rule a merge counts as one commit, and so does a pull request that is merged as one.
+- It is corrected later when a later commit changes the line, when the notes file ends, or when what it names comes back.
+- A rule with a check runs it at chosen moments and trusts the result until the next one.
+- A check after a change runs at the first use after one of two things: an edit of the notes file, or an addition, deletion or renaming of a file that the path names or that lies in a folder which it names.
+- A check every # days runs at the first use when the last result is older than that.
+- We define stale as "our check fails".
+- So a rule that runs the check after each change that could matter catches all stale uses by construction.
+- The harness shortened the context of each session once, during the last sheet.
+- In the text we say held for the first and no answer for the last.
+- Where another choice changes an answer, we add with a condition and name it.
+- One that left the notes before then counts as not stale.
+- An empty cell: fewer than # such statements.
+- The price counts checks, not the noticing.
+- It catches less than the check after a change, since it ignores changes made before the statement was last edited.
+- This count takes a false doubt to be as bad as a missed stale statement.
+- A reader for whom a stale one is much worse may weigh it otherwise.
+- What makes a command or a version false is an edit inside a file that changes for many other reasons.
+- (fig choices) shows three.
+- Both samples together, to compare the two programs; where the samples differ in size the plan gives no common size.
+- It would be true of a bad check as well.
+- Two analyses came later and have no such stamp: the three scales of (tab scales), and the breaking commits without a partner.
+- The plan, the programs, the lists of projects, each statement with its commits, the labels of each pass and all results are released with this paper: https://github.com/gallowforge/notes-that-rot.
+- Supported and replicated are the plan's words for what the text calls held, undecided for no answer.
+- A claim is a statement, instruction files are notes files, a hazard is a rate of going stale, repair is a later correction, a time-to-live is a check after so many days, and the structural touch flag is the mark after a change.
+- The readers were Claude Sonnet # and Claude Opus #, the model that finished the study, each in a session that saw only the packet.
+- The released files hold each question with both answers.
+- The same for corrections, in the same commit and later.
+- Squares are rounded.
+- Still stale: a later commit made the statement false, and it still stands in the notes.
+- Price: what a check after a change costs more than a check every # days, for paths, by use unless the row says otherwise.
+- Bars:
+- A bar that ends in an arrow runs on beyond the axis.
+- Not drawn:
+
+= data the_records holding
+- A program followed # of them, true when written, in # public projects.
+
+= data a_year
+- An estimated # in # paths and # in # versions are false and still there a year later, all dates mixed.
+- Estimate: a year later # of # paths and # of # versions that were true when written are stale
+- A year after they were written #% of versions are stale, against #% of file paths and #% of commands.
+- Of # file paths that were true when written into the notes for coding agents, about # is stale a year later (made false by a later commit and still there), against # of # stated versions.
+- By our estimate about # in # paths and # in # versions are false and still there a year later, all dates mixed.
+- This is an estimate: after a year about # in # paths and # in # versions are stale.
+
+= data rise styles fixed_sets
+- The share of broken paths that the breaking commit corrects rose from #% to #% in five quarters, but inside projects this is not shown for single direct commits (# points per quarter, -# to #) or for paths written before October #.
+- The share of broken paths that the same commit corrects rose from #% to #% in five quarters, but inside projects this is not shown for single direct commits (# points per quarter, -# to #) or for paths written before October #.
+
+= data grace
+- If later corrections count too, the rise is smaller.
+- The third is the first sample, once corrections up to # days later count too.
+- So paths are corrected sooner.
+- The more days a correction may take, the smaller the rise.
+- Counted for each sample alone after the results were known.
+
+= data h4
+- Checking a path after its file or the notes changed finds what a check every # days misses, for at most # more checks per # later commits: shown in one of two samples, and in both if projects count equally.
+- By use the difference is -# (-# to #) checks in the first sample, below the limit of #, and # (# to #) in the second, where it may be higher than that.
+- So it may if only the commits of coding agents count as uses.
+- By project the check after a change is the cheaper one in both samples.
+- A check every # days misses some stale paths; one after a change is cheaper by project, not by use
+- By use the two differ: the price of a check after a change, less that of one every # days, is -# checks in the first and # in the second.
+- Checking a path again after its file or the notes changed costs at most # checks per # later commits more than checking every # days: shown in the first sample, and in both if each project counts the same.
+- By project the check after a change is the cheaper one: the difference is -# (-# to -#) checks in the first sample and -# (-# to -#) in the second.
+
+= limit what was not measured, not done or not known
+- The labels were made by language models, and no person checked any of them.
+- It holds only statements true when written, so it is not the chance that a statement in your notes is false.
+- Advice # to # were not tested, and none of this was tried out with agents.
+- We infer this from the price, for paths only.
+- No alarm does not mean true: our program is silent if a moved file keeps its name, if a command exists and fails, or if it cannot read the statement.
+- Neither stands for all of GitHub.
+- That limit was chosen after the results on the trial projects were seen.
+- Both saw the commit message.
+- No person checked.
+- Thirty per quarter are too few to show a trend.
+- An edit may itself be the correction, so this says where the rise lies and not why it came.
+- So a part of it may come from statements and projects that enter later.
+- We do not say that more are corrected in the end, and we cannot say why.
+- A statement that the program cannot read is not counted.
+- A true statement can still be useless.
+- The labels are few and come from related models.
+- If these share a mistake, the error is larger than we say.
+- All this is what a program can see, checked with labels that language models made.
+- That the labels were final before then rests on our own log alone.
+- Notes corrected shortly before the break are among them, and (fig rise) does not count them as corrections.
+- A file that moved and kept its name raises no alarm in our program.
+- Neither does a command that exists and fails, nor a statement that it cannot read.
+- We did not test this advice.
+- This is the loosest point of our definition.
+- Both models read the items without the quarter and our verdict, but with the commit message and the difference.
+- Models of one maker wrote both, so they can share a misreading of the task.
+- That covers only paths that the program called false, and it also misses some.
+- An edit may itself be the correction.
+- So this says where the rise lies and not why it came.
+- So we do not take it for a finding that the two are corrected equally fast.
+- The labels come from language models of one maker, and no person checked any of them.
+
+= data rates_open_upwards
+- By these labels, paths and commands could go stale up to # and # times as fast as counted.
+- So paths could go stale up to # times as fast as counted, commands # times and versions # times.
+- The true rates may be higher.
+
+= cite mehtiyev2026stale
+- When a task needed something in them that was out of date, agents often followed it.
+
+= word heading, name or question
+- The words.
+- An example, made up.
+- How sure is this?
+- Labels.
+- Where does the rise come from?
+- Where is it not shown?
+- The price.
+- Were paths taken out just before what they name disappeared?
+- Life of an instruction.
+
+= data a_year a_full_year
+- (fig hundred) is an estimate, not one real year.
+
+= data ended_with_the_note
+- For #% of all paths the commit that broke them also ended the whole notes file; they count as taken out.
+
+= data events_right
+- They confirmed # of # for paths (#% interval #% to #%), # of # for commands (#% to #%) and # of # for versions (#% to #%).
+- The program is mostly right that a statement became false.
+
+= data undetected
+- The program also misses some.
+
+= data two_labels
+- For paths this upper end rests on # of # labels.
+
+= advice what to do; its price stands beside it
+- Check a path each time a person or an agent is about to rely on it, if the check only looks for the file.
+- If a check is expensive, run it after a change.
+- Correct a statement in the commit that breaks it.
+- Price: one line of text.
+- Check a statement when you write it, and read before you delete.
+- Price: one check, and one reading for each alarm.
+- If a check is expensive, run it after an edit of the notes, and after a file that the path names, or one in a folder that it names, is added, deleted or renamed.
+- Do not take silence for "true".
+
+= data prices
+- Such a check took # ms in local copies, so checking less often saves little.
+- For paths, to compare, it costs # checks per # uses, # in the average project; for commands #, for versions #.
+- If you cannot watch changes, a check every # commits costs # and misses #% of the uses of stale paths, but #% in the average project.
+- That rule costs # checks per # uses and misses #% of the uses of stale paths, or # and #% by project.
+- One check took # ms on our computer, in local copies, so checking less often saves little.
+- In a quiet project fewer uses fall into # days, so that rule checks at a larger share of them:
+- # checks per # uses by project against # by use.
+- The choice between rules matters where a check is expensive, as for versions with # ms, or for statements that need a model or a run.
+- One check took # ms for a command and # ms for a version, on that computer.
+
+= file pipeline/src/ntr/small3.py | "diff-tree", "-r", "--name-status", "--no-renames", old, shas
+- To list what changed between two commits took # ms in the middle case, in local copies: git diff-tree -r --name-status --no-renames OLD NEW marks added files A, deleted ones D and a renamed one as both.
+- The noticing comes on top. git diff-tree -r --name-status --no-renames OLD NEW lists what changed between two commits: added files as A, deleted ones as D, a renamed one as both.
+
+= data not_put_right
+- If that commit did not, #% of the paths were still stale at the end of our data, or #% if the removal of a whole notes file is no correction.
+- When the breaking commit did not correct a path, #% of these paths were still stale at the end of our data, or #% if the end of a whole notes file is no correction.
+- If the end of a whole notes file is no correction, #% of the paths were still stale, instead of #%.
+
+= data false_when_written
+- Our program called # of # paths false in the commit that wrote them; by the few labels # to # of these really were.
+- We have few labels; they suggest that # to # of these really were ((sec labels)).
+- Together these allow # to #.
+- So we cannot tell whether more paths were false from the start or became false later.
+
+= data born_false
+- Of # statements that it called false from the start, the labels found only # false.
+- About statements that it calls false from the start it is mostly wrong, so we give no share of paths that are false today.
+- The other # were true.
+
+= data versions_faster
+- Versions went stale fastest.
+- Versions went stale # (# to #) times as fast as paths in the first sample and # (# to #) times in the second.
+- Versions go stale faster than paths under each choice.
+
+= cite ghimire2026map
+- Ghimire and Damian followed paths before us.
+- They saw that paths go stale early, and that most corrections come in the breaking commit, by our arithmetic for about # in # broken paths.
+- They also found a checker mostly right about paths that became false, and mostly wrong about paths that never were true.
+- It was known that paths go stale, at about which rate and early in their life, that most corrections come in the breaking commit, and that a checker is mostly wrong about statements that never were true.
+- That is for paths, for READMEs only, and with those corrected at once counted in.
+
+= cite treude2026contextrot
+- Treude and Baltes found stale references in #% of projects, which they call a feasibility signal.
+
+= cite singh2026churnbench ren2026certificate
+- Rules for trusting a stored note have been compared on made-up changes.
+
+= cite ctxlint agentslint
+- We tried none of the existing tools that check paths.
+
+= cite galster2026dataset
+- The first sample is # projects drawn by lot from a public list of projects with notes files.
+
+= data the_records
+- The second sample is # drawn in December # from GitHub's search.
+- All this is about the main branches of public projects, up to # December #.
+
+= data the_funnel
+- # projects could be analysed.
+
+= data elsewhere
+- Without such finds # instead of # of # paths would go stale per month in #, and #% instead of #% of the broken ones would be corrected in the breaking commit.
+- If a file found only elsewhere counted as missing, # (# to #) of # paths would go stale per month in # instead of # (# to #), and # (# to #) commands instead of # (# to #).
+
+= data repaired
+- With it, the share of broken paths corrected in the breaking commit rises from # to #% over the five quarters, instead of # to #%.
+- Of # uses of a path at most # are stale with the repaired version, against #.
+- They count as stale to the last day, so the number of stale uses and the shares still stale after a year are upper limits.
+- The stale uses move most.
+- For them, and for the shares stale after a year, the repaired number is an upper limit.
+
+= data second_program
+- A second program without a model, partly tuned to labels, could settle #% of the stale paths and contradicts #% of those, but only #% of the versions, and contradicts #%.
+
+= file PROTOCOL.md | at 0\.02 checks per use, one check in fifty uses
+- It says that up to # more checks per # uses are too few to matter.
+- The plan had said that up to # more checks per # uses are too few to matter.
+
+= data second_computation
+- Claude Sonnet # computed the results again with programs of its own, but for two steps that it could not redo.
+- Third, the two computations drew different sets of # statements per project.
+
+= data answers_of_the_plan
+- All four tests got the same answer.
+- Of seven findings that we had seen before on trial projects, six held.
+- Of seven findings from trial projects six held.
+
+= data samples_apart
+- In the first sample # (# to #) of # paths went stale per month of #, in the second # (# to #).
+
+= data falls
+- In both together the rate fell from quarter to quarter:
+- #, #, # and #.
+
+= data early
+- A path is most at risk early: in its first # days its rate is # (# to #) times that of days # to #.
+
+= data rise
+- The breaking commit now corrects most of the paths that it breaks ((fig rise)).
+- The share rose in both samples, also inside projects ((tab grace)).
+- The commit that breaks a path corrects it more often than before, but inside projects this is not shown for single direct commits or for old paths, and the reason is open.
+
+= data corrections
+- Mostly yes.
+- Two language models called # of # of them real corrections (#% to #%).
+- The other alone said # of #.
+- In each quarter # or # of # were called real, and # to # if each unsure answer counts against us.
+- The first pass alone, by Claude Sonnet #, called # of # real corrections.
+- Two language models of one maker, one of them the model that finished the program, called # of # real corrections (#% to #%, exact interval).
+- The other model alone called # of # that.
+
+= file LOOKS-AFTER-REVIEW-3.md | The author of this program does not label
+- One of the two had finished the program, although our own rule had excluded it.
+- The file that we stamped before the reading said that the author of the program would not label.
+- The second pass was nevertheless made by the model that finished the program.
+- In three points we did not keep to that file.
+- It said that the author of the program would not label, and the model that finished the program made the second pass over the corrections; the first pass alone gives # of #.
+
+= data edited_notes
+- In part, more breaking commits touch the notes at all.
+- For #% of the broken paths they did so in the first quarter, for #% in the last.
+- Among those edits that had a true path beside the broken one, the share corrected rose from #% to #%, inside projects by # (# to #) points per quarter, against # for all broken paths with a true path beside them.
+- They edited the notes file for #% of the broken paths in the first quarter and for #% in the last.
+- Among those edits that had a true path beside the broken one, the share corrected went from #% to #%, and inside projects it rose by # (# to #) points per quarter, against # (# to #) for all broken paths with an unbroken one beside them.
+- Among commits that edited the notes, too, corrections rose faster than the true paths left, by # (# to #) points.
+- In part more of these commits touch the notes at all.
+
+= data placebo
+- That is not all of it.
+- Inside projects corrections rose faster than the true paths beside them left, by # (# to #) points per quarter.
+- But in the second sample those true paths left more often over time too, and all commits edited notes # times as often at the end as at the start.
+- If it were, the other, true paths of the same notes would leave as well.
+- For # broken paths no unbroken one stood in the notes.
+
+= data scales
+- And as a ratio the two are closer: corrections went up # times, the true paths # times.
+- We compared ratios only after seeing the data.
+- As a ratio the two are closer: these went up # times, the corrections # times.
+
+= data inside_rows
+- Three places matter most, all inside projects.
+- It is not shown inside projects for single direct commits, for old paths, or in the first sample once # days are allowed; in the first sample alone also not for merge commits ((tab styles)).
+- The share of paths corrected in the same commit rises over all projects under each choice, but not inside projects: in # of # rows there the interval includes zero.
+- These are single direct commits, paths written before October #, and the first sample with # days and with # days allowed.
+- Why, we do not know, and inside projects the rise is not shown for single direct commits or for paths written before October #.
+- The share of paths corrected in the same commit rises in each row over all projects; of # rows inside projects # have an interval that includes zero.
+
+= data styles
+- One is single direct commits, without a merge or a pull-request number:
+- They broke #% of the paths at the start and #% at the end, so a part of the rise may be the way in which commits are merged.
+- We tested it in more ways than any other result, and by the stamped rule it is weakened.
+- Fewer of the breaks came as single direct commits at the end, #% against #%, and among those inside projects the interval of the rise includes zero.
+
+= data fixed_sets
+- Another is paths written before October #:
+- # (-# to #).
+
+= data by_construction
+- A check after a change misses nothing that the program can see, by construction:
+- So where the check only looks for the file, a check at every use is simpler and misses nothing that the program can see either.
+
+= data doubt
+- Doubt without a check is a poor guide, if a false doubt is as bad as a missed error.
+- To doubt each path older than # days rejects #% of the uses of true paths and still misses #% of the stale ones.
+- To doubt a path once what it names was added, deleted or renamed, after the last edit of the statement, rejects #% and misses more than a check would.
+- Trusting each path blindly errs at # of # uses.
+- Doubting each path older than # days errs at #, nearly always by doubting a true one.
+- A mark after a change to the file is the better doubt and errs at #: it catches #% of the stale uses and doubts #% of the true ones.
+- Doubting a path for its age alone does more harm than good if a false doubt is as bad as a missed error.
+
+= data any_change
+- If an edit inside a named file counts as a change too, it rejects #%.
+
+= data answers_of_the_plan commands_repair
+- Of four planned tests two held with a condition, one found the two rates alike, with a condition, and one gave no answer ((tab predictions)).
+- Of four planned tests two held with a condition, one found two rates alike, with a condition, and one gave no answer.
+
+= file LOOKS-AFTER-REVIEW-3.md | This file was committed, and its hash was sent to public time-stamp servers, before any number below was computed
+- For all but the figure, the table, the ratios and the old paths we had stamped the definitions beforehand.
+
+= file DEVIATIONS.md | In four points the work or the text had left it
+- Not every stamped rule was kept, above all who labels ((sec same)).
+
+= data plasmic
+- One control missed its aim: of # statements that should never go stale, # did.
+- One control missed its aim, with no effect on the results.
+
+= data h4 by_construction prices
+- A check after a change finds what a check every # days misses, for little more or for less in the first sample and by project; by use in the second sample the price may be higher.
+
+= data most_never_wrong
+- Most of the others are still there and true, or were taken out or reworded before they were stale.
+- Most of the others never were.
+
+= data ends
+- Left out: paths whose whole notes file ended in that commit.
+- With these counted as not corrected the last share is #%, with these counted as corrected #%.
+
+= data beaten
+- Hollow bars: a rule that another one beats on both counts.
+
+= data by_start falls
+- So it is not the chance that a statement in a notes file is false, and no real year looked like it: the rates fell during # ((tab rates)), and (tab starting) has the picture for each starting quarter.
+
+= data the_lot
+- Mostly not.
+- For #% (#% to #%) of these it was gone # days later.
+
+= data noticing
+- This took # ms, and # ms over ten commits.
+- These are medians on this computer, for # local copies; in one of ten copies it took # and # ms or more.
+
+= data busy
+- By use adds up all uses, so busy projects weigh most: the uses of stale paths are spread as if they came from # projects of equal weight.
+
+= file validation/corrections-pass-A/NOTE.md | context compaction
+- The harness shortened the context of each session once.
+
+= file DEVIATIONS.md | reported 12 of 18,834 sizes
+- Dealing the outcomes out again should not change the size of a group.
+- We added that reason to the list of allowed ones after seeing it.
+
+= data controls
+- Of # group sizes # did change in the first full run, all in two slopes with too few commits to be fitted.
+
+= file PROTOCOL.md | H3a, repair, commands against paths \| 1\.21 \| 0\.25
+- The plan expected little of two tests.
+
+= data two_labels too_wide
+- Adjusted with the labels the interval is #% to #%.
+- #% (#% to #%) as the program reads it, and an interval of #% to #% when adjusted.
+
+= data second_on_corrections
+- Of the paths that the program calls corrected in the same commit, it settles #% and contradicts # of #, mostly because the same line still stands in the notes.
+
+= data by_start
+- Later quarters lie lower than this one at the same age, but most of their statements were written too late to be followed for a year.
+- Share, and number of statements written early enough to be followed for so long.
+
+= data rise_under_choices inside_rows
+- The rise is there over all projects under each choice, and inside projects under most.
+
+= file LOOKS-AFTER-REVIEW-3.md | the share of broken statements whose note was edited at all
+- Our first text left this out, although the stamped file had promised it; a reader found the gap.
+- It promised the shares among commits that edited the notes, and our first text left them out until a reader found the gap.
+
+= data partners
+- Yes, but breaking commits changed far more than similar commits that break nothing: they edited notes more often by # (# to #) points at the end than at the start, the others by # (# to #).
+- This holds for # of # breaking commits.
+- For the large ones, which had no similar commit to compare with, we cannot say.
+- In detail: of all commits #% edited followed notes in the first quarter and #% in the last.
+- For each breaking commit we looked for a partner: a commit shortly before, in the same quarter, that breaks nothing and changes about as many files.
+- # had none.
+
+= data one_day styles
+- One more sign speaks against merging as the whole reason: with corrections up to one day later counted, which covers short branches, the rise over all projects is # (# to #) points per quarter instead of # (# to #).
+
+= data label_error
+- With the measured label error put in, the rise stays, and the level is less firm.
+- The rise for paths stays with the errors that the labels measured on statements gone stale, and with each worse pattern of errors in (tab scenarios).
+
+= data put_right
+- With those never corrected included, the median statement was corrected after # (# to #) days for paths, # (# to #) for commands and # (# to #) for versions.
+
+= data commands_repair
+- H#a: alike, with a condition.
+- But this answer hangs on the large projects.
+
+= data margin
+- That limit was chosen after the trial data had been seen, and it is more than the whole price of a check every # days, # by use.
+
+= data prices noticing
+- On our computer and local copies this took # ms, more than the check itself with # ms.
+
+= data doubt price_under_choices
+- The differences in (sec rules) are far above that.
+
+= data choices
+- Only # of # results keep direction, conclusion and size under every choice that we tried.
+- # choices that give the main analysis again to the last printed digit.
+
+= data prices dearer
+- The rule could have cost far more than a check every # days, and for versions it does:
+
+= data earlier_names
+- Notes that began under another name, with no effect on the results.
+- We counted such statements.
+- Without all of these # results were computed again, and # differ, H#d among the #.
+
+= file LOOKS-AFTER-REVIEW-3.md | still followed
+- And (tab starting) asks for statements written early enough, not for statements still followed.
+
+= data rise_under_choices versions_faster price_under_choices
+- Versions go stale faster under each choice; the rise inside projects and the price do not hold under each
+
+= data row_counts
+- The counts are paths followed; in the last group, which came after the results, they are the broken paths on which that slope rests.

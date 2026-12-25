@@ -1,0 +1,621 @@
+{
+ "added": "25 December 2026, after the results were known",
+ "samples": {
+  "cohort": {
+   "path": {
+    "not corrected in the breaking commit": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -10.78,
+      "ci": [
+       -14.06,
+       -7.5
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -7.48,
+      "ci": [
+       -12.8,
+       -2.17
+      ],
+      "p": 0.0058
+     },
+     "breaking_changes": 5829,
+     "repositories": 737
+    },
+    "not corrected within 1 day": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -9.62,
+      "ci": [
+       -12.64,
+       -6.6
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -6.69,
+      "ci": [
+       -11.2,
+       -2.19
+      ],
+      "p": 0.00361
+     },
+     "breaking_changes": 5781,
+     "repositories": 724
+    },
+    "not corrected within 7 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -7.99,
+      "ci": [
+       -11.03,
+       -4.95
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -4.78,
+      "ci": [
+       -9.24,
+       -0.31
+      ],
+      "p": 0.03601
+     },
+     "breaking_changes": 5653,
+     "repositories": 712
+    },
+    "not corrected within 30 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -6.74,
+      "ci": [
+       -9.76,
+       -3.73
+      ],
+      "p": 1e-05
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -3.74,
+      "ci": [
+       -8.15,
+       0.66
+      ],
+      "p": 0.09572
+     },
+     "breaking_changes": 4795,
+     "repositories": 674
+    },
+    "not corrected within 60 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -5.13,
+      "ci": [
+       -8.33,
+       -1.94
+      ],
+      "p": 0.00162
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -1.62,
+      "ci": [
+       -6.3,
+       3.06
+      ],
+      "p": 0.49653
+     },
+     "breaking_changes": 4065,
+     "repositories": 626
+    }
+   },
+   "command": {
+    "not corrected in the breaking commit": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -5.04,
+      "ci": [
+       -9.33,
+       -0.75
+      ],
+      "p": 0.02118
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -2.3,
+      "ci": [
+       -9.44,
+       4.84
+      ],
+      "p": 0.52745
+     },
+     "breaking_changes": 883,
+     "repositories": 269
+    },
+    "not corrected within 1 day": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -4.58,
+      "ci": [
+       -8.12,
+       -1.04
+      ],
+      "p": 0.01121
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -3.71,
+      "ci": [
+       -8.27,
+       0.86
+      ],
+      "p": 0.11124
+     },
+     "breaking_changes": 877,
+     "repositories": 266
+    },
+    "not corrected within 7 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -2.5,
+      "ci": [
+       -5.92,
+       0.92
+      ],
+      "p": 0.15254
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -1.53,
+      "ci": [
+       -7.0,
+       3.94
+      ],
+      "p": 0.58327
+     },
+     "breaking_changes": 859,
+     "repositories": 262
+    },
+    "not corrected within 30 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -2.82,
+      "ci": [
+       -5.92,
+       0.27
+      ],
+      "p": 0.07332
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -0.63,
+      "ci": [
+       -4.56,
+       3.3
+      ],
+      "p": 0.75374
+     },
+     "breaking_changes": 783,
+     "repositories": 248
+    },
+    "not corrected within 60 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -2.41,
+      "ci": [
+       -6.06,
+       1.25
+      ],
+      "p": 0.19744
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -0.41,
+      "ci": [
+       -4.51,
+       3.69
+      ],
+      "p": 0.84313
+     },
+     "breaking_changes": 673,
+     "repositories": 222
+    }
+   },
+   "version": {
+    "not corrected in the breaking commit": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -12.19,
+      "ci": [
+       -16.05,
+       -8.34
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -12.54,
+      "ci": [
+       -17.0,
+       -8.07
+      ],
+      "p": 0.0
+     },
+     "breaking_changes": 677,
+     "repositories": 345
+    },
+    "not corrected within 1 day": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -11.84,
+      "ci": [
+       -15.87,
+       -7.82
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -9.46,
+      "ci": [
+       -15.59,
+       -3.33
+      ],
+      "p": 0.0025
+     },
+     "breaking_changes": 671,
+     "repositories": 341
+    },
+    "not corrected within 7 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -9.97,
+      "ci": [
+       -14.06,
+       -5.87
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -7.83,
+      "ci": [
+       -14.21,
+       -1.45
+      ],
+      "p": 0.01608
+     },
+     "breaking_changes": 656,
+     "repositories": 334
+    },
+    "not corrected within 30 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -9.62,
+      "ci": [
+       -14.31,
+       -4.94
+      ],
+      "p": 6e-05
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -6.38,
+      "ci": [
+       -13.97,
+       1.22
+      ],
+      "p": 0.09996
+     },
+     "breaking_changes": 616,
+     "repositories": 318
+    },
+    "not corrected within 60 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -9.07,
+      "ci": [
+       -14.42,
+       -3.71
+      ],
+      "p": 0.0009
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -5.02,
+      "ci": [
+       -14.54,
+       4.5
+      ],
+      "p": 0.30133
+     },
+     "breaking_changes": 536,
+     "repositories": 294
+    }
+   }
+  },
+  "fresh": {
+   "path": {
+    "not corrected in the breaking commit": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -14.22,
+      "ci": [
+       -16.98,
+       -11.47
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -16.82,
+      "ci": [
+       -20.7,
+       -12.95
+      ],
+      "p": 0.0
+     },
+     "breaking_changes": 7563,
+     "repositories": 647
+    },
+    "not corrected within 1 day": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -12.86,
+      "ci": [
+       -15.61,
+       -10.12
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -14.92,
+      "ci": [
+       -18.49,
+       -11.35
+      ],
+      "p": 0.0
+     },
+     "breaking_changes": 7289,
+     "repositories": 627
+    },
+    "not corrected within 7 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -11.6,
+      "ci": [
+       -14.34,
+       -8.86
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -12.92,
+      "ci": [
+       -16.52,
+       -9.33
+      ],
+      "p": 0.0
+     },
+     "breaking_changes": 7035,
+     "repositories": 601
+    },
+    "not corrected within 30 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -9.85,
+      "ci": [
+       -12.79,
+       -6.91
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -9.58,
+      "ci": [
+       -12.76,
+       -6.39
+      ],
+      "p": 0.0
+     },
+     "breaking_changes": 6044,
+     "repositories": 532
+    },
+    "not corrected within 60 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -8.53,
+      "ci": [
+       -11.29,
+       -5.78
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -4.74,
+      "ci": [
+       -9.34,
+       -0.14
+      ],
+      "p": 0.04334
+     },
+     "breaking_changes": 5065,
+     "repositories": 464
+    }
+   },
+   "command": {
+    "not corrected in the breaking commit": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -15.76,
+      "ci": [
+       -20.98,
+       -10.54
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -14.02,
+      "ci": [
+       -22.02,
+       -6.02
+      ],
+      "p": 0.00059
+     },
+     "breaking_changes": 694,
+     "repositories": 183
+    },
+    "not corrected within 1 day": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -14.27,
+      "ci": [
+       -19.89,
+       -8.65
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -12.57,
+      "ci": [
+       -21.85,
+       -3.28
+      ],
+      "p": 0.00798
+     },
+     "breaking_changes": 650,
+     "repositories": 175
+    },
+    "not corrected within 7 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -12.8,
+      "ci": [
+       -18.26,
+       -7.35
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -8.71,
+      "ci": [
+       -19.33,
+       1.92
+      ],
+      "p": 0.10816
+     },
+     "breaking_changes": 628,
+     "repositories": 168
+    },
+    "not corrected within 30 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -11.32,
+      "ci": [
+       -16.32,
+       -6.31
+      ],
+      "p": 1e-05
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -3.63,
+      "ci": [
+       -12.3,
+       5.04
+      ],
+      "p": 0.41212
+     },
+     "breaking_changes": 578,
+     "repositories": 149
+    },
+    "not corrected within 60 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -10.17,
+      "ci": [
+       -14.56,
+       -5.78
+      ],
+      "p": 1e-05
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": 0.08,
+      "ci": [
+       -10.95,
+       11.12
+      ],
+      "p": 0.98844
+     },
+     "breaking_changes": 486,
+     "repositories": 129
+    }
+   },
+   "version": {
+    "not corrected in the breaking commit": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -15.24,
+      "ci": [
+       -19.51,
+       -10.98
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -14.48,
+      "ci": [
+       -22.77,
+       -6.18
+      ],
+      "p": 0.00062
+     },
+     "breaking_changes": 253,
+     "repositories": 139
+    },
+    "not corrected within 1 day": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -15.15,
+      "ci": [
+       -19.65,
+       -10.64
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -18.17,
+      "ci": [
+       -26.92,
+       -9.41
+      ],
+      "p": 5e-05
+     },
+     "breaking_changes": 235,
+     "repositories": 132
+    },
+    "not corrected within 7 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -12.66,
+      "ci": [
+       -17.65,
+       -7.68
+      ],
+      "p": 0.0
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -16.94,
+      "ci": [
+       -26.59,
+       -7.29
+      ],
+      "p": 0.00058
+     },
+     "breaking_changes": 229,
+     "repositories": 128
+    },
+    "not corrected within 30 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -12.14,
+      "ci": [
+       -18.47,
+       -5.81
+      ],
+      "p": 0.00017
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -17.74,
+      "ci": [
+       -30.93,
+       -4.56
+      ],
+      "p": 0.00834
+     },
+     "breaking_changes": 204,
+     "repositories": 114
+    },
+    "not corrected within 60 days": {
+     "adjusted_for_claim_age": {
+      "points_per_quarter": -8.69,
+      "ci": [
+       -16.96,
+       -0.42
+      ],
+      "p": 0.03955
+     },
+     "adjusted_for_claim_age, inside repositories": {
+      "points_per_quarter": -26.36,
+      "ci": [
+       -43.74,
+       -8.99
+      ],
+      "p": 0.00294
+     },
+     "breaking_changes": 171,
+     "repositories": 98
+    }
+   }
+  }
+ }
+}

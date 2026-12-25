@@ -1,0 +1,168 @@
+{
+ "added": "added on 25 December 2026, after the results were known, in answer to a review (LOOKS-AFTER-REVIEW-3.md)",
+ "asked": 2191,
+ "left_out": {
+  "no partner": 948,
+  "GitHub gave no answer, asked four times": 1
+ },
+ "both": {
+  "2025Q4": {
+   "pairs": 112,
+   "breaking_edit_a_note": 0.3929,
+   "partners_edit_a_note": 0.1429,
+   "median_files_breaking": 13.5,
+   "median_files_partner": 12.0
+  },
+  "2026Q1": {
+   "pairs": 227,
+   "breaking_edit_a_note": 0.4846,
+   "partners_edit_a_note": 0.1542,
+   "median_files_breaking": 20.0,
+   "median_files_partner": 17.0
+  },
+  "2026Q2": {
+   "pairs": 251,
+   "breaking_edit_a_note": 0.6255,
+   "partners_edit_a_note": 0.1554,
+   "median_files_breaking": 20.0,
+   "median_files_partner": 19.0
+  },
+  "2026Q3": {
+   "pairs": 311,
+   "breaking_edit_a_note": 0.7042,
+   "partners_edit_a_note": 0.2379,
+   "median_files_breaking": 23.0,
+   "median_files_partner": 22.0
+  },
+  "2026Q4": {
+   "pairs": 341,
+   "breaking_edit_a_note": 0.8328,
+   "partners_edit_a_note": 0.2375,
+   "median_files_breaking": 21.0,
+   "median_files_partner": 20.0
+  },
+  "rise_first_to_last_quarter": {
+   "breaking_edit_a_note": {
+    "points": 44.0,
+    "ci": [
+     33.8,
+     53.7
+    ]
+   },
+   "partners_edit_a_note": {
+    "points": 9.5,
+    "ci": [
+     1.3,
+     17.4
+    ]
+   }
+  }
+ },
+ "cohort": {
+  "2025Q4": {
+   "pairs": 67,
+   "breaking_edit_a_note": 0.403,
+   "partners_edit_a_note": 0.0597,
+   "median_files_breaking": 10.0,
+   "median_files_partner": 10.0
+  },
+  "2026Q1": {
+   "pairs": 133,
+   "breaking_edit_a_note": 0.5038,
+   "partners_edit_a_note": 0.1053,
+   "median_files_breaking": 18.0,
+   "median_files_partner": 17.0
+  },
+  "2026Q2": {
+   "pairs": 139,
+   "breaking_edit_a_note": 0.6331,
+   "partners_edit_a_note": 0.1007,
+   "median_files_breaking": 19.0,
+   "median_files_partner": 18.0
+  },
+  "2026Q3": {
+   "pairs": 161,
+   "breaking_edit_a_note": 0.6832,
+   "partners_edit_a_note": 0.1615,
+   "median_files_breaking": 25.0,
+   "median_files_partner": 22.0
+  },
+  "2026Q4": {
+   "pairs": 170,
+   "breaking_edit_a_note": 0.8529,
+   "partners_edit_a_note": 0.1412,
+   "median_files_breaking": 20.0,
+   "median_files_partner": 20.0
+  },
+  "rise_first_to_last_quarter": {
+   "breaking_edit_a_note": {
+    "points": 45.0,
+    "ci": [
+     32.1,
+     57.8
+    ]
+   },
+   "partners_edit_a_note": {
+    "points": 8.1,
+    "ci": [
+     0.0,
+     15.8
+    ]
+   }
+  }
+ },
+ "fresh": {
+  "2025Q4": {
+   "pairs": 45,
+   "breaking_edit_a_note": 0.3778,
+   "partners_edit_a_note": 0.2667,
+   "median_files_breaking": 23.0,
+   "median_files_partner": 16.0
+  },
+  "2026Q1": {
+   "pairs": 94,
+   "breaking_edit_a_note": 0.4574,
+   "partners_edit_a_note": 0.2234,
+   "median_files_breaking": 20.0,
+   "median_files_partner": 18.0
+  },
+  "2026Q2": {
+   "pairs": 112,
+   "breaking_edit_a_note": 0.6161,
+   "partners_edit_a_note": 0.2232,
+   "median_files_breaking": 21.0,
+   "median_files_partner": 21.0
+  },
+  "2026Q3": {
+   "pairs": 150,
+   "breaking_edit_a_note": 0.7267,
+   "partners_edit_a_note": 0.32,
+   "median_files_breaking": 22.5,
+   "median_files_partner": 21.0
+  },
+  "2026Q4": {
+   "pairs": 171,
+   "breaking_edit_a_note": 0.8129,
+   "partners_edit_a_note": 0.3333,
+   "median_files_breaking": 24.0,
+   "median_files_partner": 21.0
+  },
+  "rise_first_to_last_quarter": {
+   "breaking_edit_a_note": {
+    "points": 43.5,
+    "ci": [
+     28.2,
+     58.3
+    ]
+   },
+   "partners_edit_a_note": {
+    "points": 6.7,
+    "ci": [
+     -8.5,
+     21.4
+    ]
+   }
+  }
+ },
+ "partners_rise_as_much": false
+}

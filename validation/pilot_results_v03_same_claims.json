@@ -1,0 +1,53 @@
+{
+ "note": "The same 120 claims re-scored under grammar v0.3. Not an independent estimate: the fixes were written after reading these claims.",
+ "agreement_with_hand_verdict": {
+  "command/all": [
+   49,
+   54
+  ],
+  "version/all": [
+   9,
+   12
+  ],
+  "path/all": [
+   47,
+   54
+  ]
+ },
+ "decided_verdicts_right": {
+  "command/false": [
+   7,
+   9
+  ],
+  "command/true": [
+   22,
+   22
+  ],
+  "version/false": [
+   3,
+   4
+  ],
+  "version/true": [
+   2,
+   3
+  ],
+  "path/true": [
+   24,
+   25
+  ],
+  "path/false": [
+   4,
+   9
+  ]
+ },
+ "verdict_changes(old,new,now_right)": {
+  "('false', 'nc', True)": 7,
+  "('nc', 'gone', False)": 1,
+  "('nc', 'gone', True)": 1,
+  "('true', 'gone', False)": 1,
+  "('false', 'true', True)": 3,
+  "('nc', 'false', True)": 1,
+  "('false', 'gone', True)": 3,
+  "('nc', 'true', True)": 6
+ }
+}

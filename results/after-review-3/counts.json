@@ -1,0 +1,19 @@
+{
+ "added": "added on 25 December 2026, after the results were known, in answer to a review (LOOKS-AFTER-REVIEW-3.md)",
+ "statements": {
+  "command": 30950,
+  "path": 199113,
+  "version": 4159
+ },
+ "projects_that_hold_a_followed_statement": {
+  "any kind": 3575,
+  "path": 3529,
+  "command": 2613,
+  "version": 1315
+ },
+ "notes_files_beyond_the_cap": {
+  "projects": 28,
+  "files": 23295,
+  "in_the_ten_largest": 22590
+ }
+}

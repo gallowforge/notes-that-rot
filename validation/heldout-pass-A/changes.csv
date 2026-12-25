@@ -1,0 +1,3 @@
+item,grammar,is_claim,truth,elsewhere,event,why_not,rule,confidence,note
+S060,1.1,yes,false,no,,,CODEBOOK 2.2 (false: the thing is not there) and 2.3,low,"I had overlooked the package name: crates/cortex-core/Cargo.toml says name = cortex-memory-core and sets no other library name; I had judged from the folder name in the workspace members list"
+E006,1.1,,,,not_real,other,"CODEBOOK 2.2 (which package.json is relevant for a script) and 3.1 (real needs the claim to hold before the commit), AMENDMENTS 13",low,"wrong before: the root package.json had no prepack script at the introducing commit or at the parent; it was only in workspace packages that the note and command do not name"

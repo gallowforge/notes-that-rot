@@ -1,0 +1,162 @@
+{
+ "grammar": "1.1",
+ "items": {
+  "claims": 0,
+  "events": 97,
+  "still": 0
+ },
+ "pass_A": {
+  "claims": {},
+  "events": {
+   "doc/path": {
+    "labels": {
+     "real": 91,
+     "not_real": 6
+    },
+    "real": {
+     "k": 91,
+     "n": 97,
+     "share": 0.9381,
+     "wilson95": [
+      0.8716,
+      0.9713
+     ]
+    },
+    "why_not": {
+     "moved_note_still_right": 2,
+     "not_a_claim": 3,
+     "generated_or_local": 1
+    }
+   }
+  }
+ },
+ "pass_B": {
+  "claims": {},
+  "events": {
+   "doc/path": {
+    "labels": {
+     "real": 91,
+     "not_real": 6
+    },
+    "real": {
+     "k": 91,
+     "n": 97,
+     "share": 0.9381,
+     "wilson95": [
+      0.8716,
+      0.9713
+     ]
+    },
+    "why_not": {
+     "moved_note_still_right": 2,
+     "not_a_claim": 3,
+     "not_about_this_repository": 1
+    }
+   }
+  }
+ },
+ "resolved": {
+  "claims": {},
+  "events": {
+   "doc/path": {
+    "labels": {
+     "real": 90,
+     "not_real": 7
+    },
+    "real": {
+     "k": 90,
+     "n": 97,
+     "share": 0.9278,
+     "wilson95": [
+      0.8585,
+      0.9646
+     ]
+    },
+    "why_not": {
+     "moved_note_still_right": 3,
+     "not_a_claim": 3,
+     "generated_or_local": 1
+    }
+   }
+  }
+ },
+ "agreement": {
+  "claims_label_4_categories": {
+   "n": 0,
+   "agreement": null,
+   "kappa": null,
+   "ci95": null
+  },
+  "claims_is_claim": {
+   "n": 0,
+   "agreement": null,
+   "kappa": null,
+   "ci95": null
+  },
+  "still_label_4_categories": {
+   "n": 0,
+   "agreement": null,
+   "kappa": null,
+   "ci95": null
+  },
+  "events_3_categories": {
+   "n": 97,
+   "agreement": 0.9794,
+   "kappa": 0.8223,
+   "ci95": [
+    0.4799,
+    1.0
+   ]
+  },
+  "claims_label_path": {
+   "n": 0,
+   "agreement": null,
+   "kappa": null,
+   "ci95": null
+  },
+  "claims_label_command": {
+   "n": 0,
+   "agreement": null,
+   "kappa": null,
+   "ci95": null
+  },
+  "claims_label_version": {
+   "n": 0,
+   "agreement": null,
+   "kappa": null,
+   "ci95": null
+  }
+ },
+ "disagreements": {
+  "claims": [],
+  "still": [],
+  "events": [
+   "E058",
+   "E077"
+  ]
+ },
+ "both_agree_only": {
+  "claims": {},
+  "events": {
+   "doc/path": {
+    "labels": {
+     "real": 90,
+     "not_real": 5
+    },
+    "real": {
+     "k": 90,
+     "n": 95,
+     "share": 0.9474,
+     "wilson95": [
+      0.8827,
+      0.9773
+     ]
+    },
+    "why_not": {
+     "moved_note_still_right": 2,
+     "not_a_claim": 3
+    }
+   }
+  }
+ }
+}

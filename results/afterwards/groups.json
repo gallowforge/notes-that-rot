@@ -1,0 +1,27 @@
+{
+ "added": "25 December 2026, after the results were known",
+ "records": 4000,
+ "repositories": 3802,
+ "dealt": {
+  "corrected or left": {
+   "group_sizes_compared": 9417,
+   "changed_without_a_reason": [],
+   "changed_with_a_reason": {
+    "^study/breaking_changes/.*/trend_of_share_left_stale/|^rise/.*/slope of the share of commits that left a claim stale/": "a slope is only fitted with 30 breaking changes (or commits) of each outcome or more (section 8.4): the rule decides whether the number exists, not who is in it. Accepted only where the whole slope is missing on one side; a size that changes from one number to another is a fault",
+    "^study/repair/|^study/period/.*/became_stale$": "the group is the claims that were left stale, and the coin has just decided anew which these are; the sentences about them ask what came after",
+    "^study/replay/": "a claim that is corrected leaves the note, and one that is left stale is used on until somebody repairs it: these uses are what the study counts, not a group it compares"
+   },
+   "reasons_not_needed": []
+  },
+  "repaired or not": {
+   "group_sizes_compared": 9417,
+   "changed_without_a_reason": [],
+   "changed_with_a_reason": {
+    "^study/replay/": "a claim that is corrected leaves the note, and one that is left stale is used on until somebody repairs it: these uses are what the study counts, not a group it compares"
+   },
+   "reasons_not_needed": [
+    "^study/breaking_changes/.*/trend_of_share_left_stale/|^rise/.*/slope of the share of commits that left a claim stale/"
+   ]
+  }
+ }
+}

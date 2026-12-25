@@ -1,0 +1,48 @@
+{
+ "seed": 20261226,
+ "drawn": "150 path statements that the program calls corrected in the breaking commit, 30 per quarter; 30 controls that left their note while still true, 6 per quarter; at most one item per project",
+ "pools": {
+  "corrected/2025Q4": {
+   "statements": 271,
+   "projects": 71
+  },
+  "corrected/2026Q1": {
+   "statements": 1145,
+   "projects": 194
+  },
+  "corrected/2026Q2": {
+   "statements": 1449,
+   "projects": 291
+  },
+  "corrected/2026Q3": {
+   "statements": 2294,
+   "projects": 393
+  },
+  "corrected/2026Q4": {
+   "statements": 3834,
+   "projects": 536
+  },
+  "out/2025Q4": {
+   "statements": 1678,
+   "projects": 167
+  },
+  "out/2026Q1": {
+   "statements": 6983,
+   "projects": 454
+  },
+  "out/2026Q2": {
+   "statements": 7056,
+   "projects": 478
+  },
+  "out/2026Q3": {
+   "statements": 10859,
+   "projects": 609
+  },
+  "out/2026Q4": {
+   "statements": 15589,
+   "projects": 758
+  }
+ },
+ "replaced because a text could not be fetched": 1,
+ "items": 180
+}

@@ -1,0 +1,13 @@
+kind = "choices"
+print = "page"
+data = "derived/choices.json"
+title = "Versions go stale faster under each choice; the rise inside projects and the price do not hold under each"
+holds = "choice.faster.lowest.v > 1 and choice.rise.rest.v > 0 and choice.inside.open.v >= 3 and choice.h4.highest.v > h4.margin.v"
+subtitle = "Three main results, each computed again with one choice of the analysis made another way"
+note = "Going stale: how many times as fast versions go stale as paths. Correction: how fast the share of broken paths corrected in the same commit rises. Price: what a check after a change costs more than a check every 7 days, for paths, by use unless the row says otherwise. Bars: 95% intervals. A bar that ends in an arrow runs on beyond the axis. The counts are paths followed; in the last group, which came after the results, they are the broken paths on which that slope rests. Not drawn: {{choice.same}} choices that give the main analysis again to the last printed digit. The two samples differ in size, so the main analysis is no common size."
+alt = "Three panels with the main analysis on top and one row for each other choice. Versions go stale faster than paths in each of {{choice.faster.n}} rows, with intervals from {{choice.faster.lowest}} up. The share of paths corrected in the same commit rises in each row over all projects; of {{choice.inside.open:n}} rows inside projects {{choice.inside.open:k}} have an interval that includes zero. The difference in checks between the rule after a change and a check every 7 days reaches above the margin of 2 in some of {{choice.h4.n}} rows."
+
+[typed]
+"95%" = "level of the intervals"
+"7 days" = "parameter of a rule"
+"2" = "the margin fixed in the plan"

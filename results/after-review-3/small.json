@@ -1,0 +1,918 @@
+{
+ "added": "added on 25 December 2026, after the results were known, in answer to a review (LOOKS-AFTER-REVIEW-3.md)",
+ "D3": {
+  "path": {
+   "2025Q4": {
+    "written": 16330,
+    "after_days": {
+     "30": {
+      "followed": 15846,
+      "projects": 699,
+      "wrong_and_there": 0.0192,
+      "ever_went_stale": 0.0242
+     },
+     "60": {
+      "followed": 15577,
+      "projects": 689,
+      "wrong_and_there": 0.023,
+      "ever_went_stale": 0.0315
+     },
+     "90": {
+      "followed": 15394,
+      "projects": 686,
+      "wrong_and_there": 0.0163,
+      "ever_went_stale": 0.0348
+     },
+     "120": {
+      "followed": 15250,
+      "projects": 682,
+      "wrong_and_there": 0.0169,
+      "ever_went_stale": 0.0384
+     },
+     "180": {
+      "followed": 14731,
+      "projects": 666,
+      "wrong_and_there": 0.018,
+      "ever_went_stale": 0.0473
+     },
+     "240": {
+      "followed": 14306,
+      "projects": 648,
+      "wrong_and_there": 0.0175,
+      "ever_went_stale": 0.0525
+     },
+     "300": {
+      "followed": 13865,
+      "projects": 624,
+      "wrong_and_there": 0.0164,
+      "ever_went_stale": 0.0552
+     },
+     "365": {
+      "followed": 11502,
+      "projects": 509,
+      "wrong_and_there": 0.0124,
+      "ever_went_stale": 0.0568
+     }
+    }
+   },
+   "2026Q1": {
+    "written": 43802,
+    "after_days": {
+     "30": {
+      "followed": 40362,
+      "projects": 1527,
+      "wrong_and_there": 0.0074,
+      "ever_went_stale": 0.0164
+     },
+     "60": {
+      "followed": 39624,
+      "projects": 1509,
+      "wrong_and_there": 0.0088,
+      "ever_went_stale": 0.0207
+     },
+     "90": {
+      "followed": 38816,
+      "projects": 1484,
+      "wrong_and_there": 0.0085,
+      "ever_went_stale": 0.0228
+     },
+     "120": {
+      "followed": 38190,
+      "projects": 1459,
+      "wrong_and_there": 0.009,
+      "ever_went_stale": 0.0251
+     },
+     "180": {
+      "followed": 36556,
+      "projects": 1415,
+      "wrong_and_there": 0.0093,
+      "ever_went_stale": 0.027
+     },
+     "240": {
+      "followed": 34453,
+      "projects": 1341,
+      "wrong_and_there": 0.009,
+      "ever_went_stale": 0.0294
+     },
+     "300": {
+      "followed": 16509,
+      "projects": 733,
+      "wrong_and_there": 0.0087,
+      "ever_went_stale": 0.032
+     }
+    }
+   },
+   "2026Q2": {
+    "written": 35449,
+    "after_days": {
+     "30": {
+      "followed": 33494,
+      "projects": 1205,
+      "wrong_and_there": 0.0074,
+      "ever_went_stale": 0.0122
+     },
+     "60": {
+      "followed": 32056,
+      "projects": 1182,
+      "wrong_and_there": 0.0089,
+      "ever_went_stale": 0.0181
+     },
+     "90": {
+      "followed": 31359,
+      "projects": 1163,
+      "wrong_and_there": 0.0086,
+      "ever_went_stale": 0.0217
+     },
+     "120": {
+      "followed": 29113,
+      "projects": 1145,
+      "wrong_and_there": 0.0089,
+      "ever_went_stale": 0.0243
+     },
+     "180": {
+      "followed": 24756,
+      "projects": 1005,
+      "wrong_and_there": 0.0091,
+      "ever_went_stale": 0.0259
+     },
+     "240": {
+      "followed": 6540,
+      "projects": 415,
+      "wrong_and_there": 0.0096,
+      "ever_went_stale": 0.0344
+     }
+    }
+   },
+   "2026Q3": {
+    "written": 37696,
+    "after_days": {
+     "30": {
+      "followed": 34634,
+      "projects": 1388,
+      "wrong_and_there": 0.0054,
+      "ever_went_stale": 0.0118
+     },
+     "60": {
+      "followed": 33114,
+      "projects": 1329,
+      "wrong_and_there": 0.0059,
+      "ever_went_stale": 0.0147
+     },
+     "90": {
+      "followed": 28222,
+      "projects": 1189,
+      "wrong_and_there": 0.0055,
+      "ever_went_stale": 0.0165
+     },
+     "120": {
+      "followed": 15680,
+      "projects": 864,
+      "wrong_and_there": 0.0063,
+      "ever_went_stale": 0.0153
+     }
+    }
+   }
+  },
+  "version": {
+   "2025Q4": {
+    "written": 469,
+    "after_days": {
+     "30": {
+      "followed": 454,
+      "projects": 235,
+      "wrong_and_there": 0.0705,
+      "ever_went_stale": 0.0771
+     },
+     "60": {
+      "followed": 451,
+      "projects": 232,
+      "wrong_and_there": 0.1042,
+      "ever_went_stale": 0.1242
+     },
+     "90": {
+      "followed": 447,
+      "projects": 228,
+      "wrong_and_there": 0.1051,
+      "ever_went_stale": 0.1521
+     },
+     "120": {
+      "followed": 445,
+      "projects": 227,
+      "wrong_and_there": 0.1124,
+      "ever_went_stale": 0.173
+     },
+     "180": {
+      "followed": 435,
+      "projects": 223,
+      "wrong_and_there": 0.1241,
+      "ever_went_stale": 0.2184
+     },
+     "240": {
+      "followed": 419,
+      "projects": 218,
+      "wrong_and_there": 0.148,
+      "ever_went_stale": 0.2697
+     },
+     "300": {
+      "followed": 395,
+      "projects": 208,
+      "wrong_and_there": 0.1772,
+      "ever_went_stale": 0.3215
+     },
+     "365": {
+      "followed": 331,
+      "projects": 174,
+      "wrong_and_there": 0.1601,
+      "ever_went_stale": 0.3656
+     }
+    }
+   },
+   "2026Q1": {
+    "written": 1257,
+    "after_days": {
+     "30": {
+      "followed": 1151,
+      "projects": 479,
+      "wrong_and_there": 0.0313,
+      "ever_went_stale": 0.0417
+     },
+     "60": {
+      "followed": 1125,
+      "projects": 474,
+      "wrong_and_there": 0.048,
+      "ever_went_stale": 0.0667
+     },
+     "90": {
+      "followed": 1097,
+      "projects": 467,
+      "wrong_and_there": 0.062,
+      "ever_went_stale": 0.0857
+     },
+     "120": {
+      "followed": 1061,
+      "projects": 459,
+      "wrong_and_there": 0.0773,
+      "ever_went_stale": 0.1074
+     },
+     "180": {
+      "followed": 1001,
+      "projects": 444,
+      "wrong_and_there": 0.0929,
+      "ever_went_stale": 0.1369
+     },
+     "240": {
+      "followed": 942,
+      "projects": 422,
+      "wrong_and_there": 0.0817,
+      "ever_went_stale": 0.1677
+     },
+     "300": {
+      "followed": 481,
+      "projects": 228,
+      "wrong_and_there": 0.0644,
+      "ever_went_stale": 0.1788
+     }
+    }
+   },
+   "2026Q2": {
+    "written": 660,
+    "after_days": {
+     "30": {
+      "followed": 619,
+      "projects": 281,
+      "wrong_and_there": 0.0404,
+      "ever_went_stale": 0.0452
+     },
+     "60": {
+      "followed": 587,
+      "projects": 271,
+      "wrong_and_there": 0.0528,
+      "ever_went_stale": 0.0647
+     },
+     "90": {
+      "followed": 566,
+      "projects": 264,
+      "wrong_and_there": 0.0601,
+      "ever_went_stale": 0.083
+     },
+     "120": {
+      "followed": 551,
+      "projects": 258,
+      "wrong_and_there": 0.0581,
+      "ever_went_stale": 0.0962
+     },
+     "180": {
+      "followed": 447,
+      "projects": 213,
+      "wrong_and_there": 0.0537,
+      "ever_went_stale": 0.123
+     },
+     "240": {
+      "followed": 122,
+      "projects": 63,
+      "wrong_and_there": 0.0492,
+      "ever_went_stale": 0.123
+     }
+    }
+   },
+   "2026Q3": {
+    "written": 602,
+    "after_days": {
+     "30": {
+      "followed": 535,
+      "projects": 284,
+      "wrong_and_there": 0.0206,
+      "ever_went_stale": 0.0336
+     },
+     "60": {
+      "followed": 507,
+      "projects": 271,
+      "wrong_and_there": 0.0355,
+      "ever_went_stale": 0.0631
+     },
+     "90": {
+      "followed": 442,
+      "projects": 233,
+      "wrong_and_there": 0.0339,
+      "ever_went_stale": 0.0679
+     },
+     "120": {
+      "followed": 236,
+      "projects": 152,
+      "wrong_and_there": 0.0424,
+      "ever_went_stale": 0.1017
+     }
+    }
+   }
+  }
+ },
+ "D4": {
+  "paths_introduced": 270224,
+  "called_false": 9580,
+  "true": 130367,
+  "by_labels": {
+   "all kinds, new projects": {
+    "k": 14,
+    "n": 48,
+    "ci": [
+     0.1824,
+     0.4318
+    ],
+    "really_false": 2794,
+    "really_false_ci": [
+     1748,
+     4137
+    ]
+   },
+   "paths, new projects": {
+    "k": 3,
+    "n": 20,
+    "ci": [
+     0.0524,
+     0.3604
+    ],
+    "really_false": 1437,
+    "really_false_ci": [
+     502,
+     3453
+    ]
+   },
+   "paths, both label sets": {
+    "k": 30,
+    "n": 100,
+    "ci": [
+     0.2189,
+     0.3958
+    ],
+    "really_false": 2874,
+    "really_false_ci": [
+     2098,
+     3792
+    ]
+   }
+  },
+  "corrected_share_of_the_study": {
+   "est": 0.07989,
+   "ci": [
+    0.04553,
+    0.13847
+   ],
+   "labels_flagged_false": {
+    "true": 18,
+    "false": 30,
+    "not_claim": 52
+   },
+   "labels_flagged_true": {
+    "true": 93,
+    "false": 6,
+    "not_claim": 1
+   }
+  },
+  "went_stale_later": 4619
+ },
+ "D2": {
+  "projects": 201,
+  "files_median": 747.0,
+  "starting_git_alone_ms_median": 0.78,
+  "one commit back": {
+   "projects": 201,
+   "ms_median": 1.22,
+   "ms_90th_percentile": 1.68,
+   "ms_largest": 3.5
+  },
+  "ten commits back": {
+   "projects": 201,
+   "ms_median": 1.37,
+   "ms_90th_percentile": 2.3,
+   "ms_largest": 9.3
+  }
+ },
+ "D1: a match elsewhere counts as gone": {
+  "main": {
+   "RQ2 gone stale per 100 claim-months, all follow-up, corrected with the labels": {
+    "path": {
+     "est": 0.46254,
+     "ci": [
+      0.43685,
+      1.26769
+     ]
+    },
+    "command": {
+     "est": 0.23383,
+     "ci": [
+      0.218,
+      0.98831
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, 2026": {
+    "path": {
+     "est": 0.57188,
+     "ci": [
+      0.47451,
+      0.68621
+     ]
+    },
+    "command": {
+     "est": 0.247,
+     "ci": [
+      0.1816,
+      0.32299
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, 2026, by repository": {
+    "path": {
+     "est": 0.38791,
+     "ci": [
+      0.34063,
+      0.43829
+     ]
+    },
+    "command": {
+     "est": 0.21922,
+     "ci": [
+      0.16537,
+      0.27873
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, all follow-up": {
+    "path": {
+     "est": 0.51997,
+     "ci": [
+      0.44688,
+      0.60415
+     ]
+    },
+    "command": {
+     "est": 0.2709,
+     "ci": [
+      0.21188,
+      0.33703
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, all follow-up, capped": {
+    "path": {
+     "est": 0.39249,
+     "ci": [
+      0.35627,
+      0.43039
+     ]
+    },
+    "command": {
+     "est": 0.25806,
+     "ci": [
+      0.20646,
+      0.31508
+     ]
+    }
+   },
+   "RQ3 share corrected in the breaking commit": {
+    "path": {
+     "est": 0.66363,
+     "ci": [
+      0.63318,
+      0.6939
+     ]
+    },
+    "command": {
+     "est": 0.70415,
+     "ci": [
+      0.64907,
+      0.75516
+     ]
+    }
+   },
+   "RQ3 share corrected in the breaking commit, by repository": {
+    "path": {
+     "est": 0.58347,
+     "ci": [
+      0.56161,
+      0.6052
+     ]
+    },
+    "command": {
+     "est": 0.67038,
+     "ci": [
+      0.63017,
+      0.70989
+     ]
+    }
+   },
+   "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit)": {
+    "path": {
+     "est": -12.53,
+     "ci": [
+      -14.9,
+      -10.17
+     ]
+    },
+    "command": {
+     "est": -9.04,
+     "ci": [
+      -12.7,
+      -5.37
+     ]
+    }
+   },
+   "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit, crude)": {
+    "path": {
+     "est": -12.22,
+     "ci": [
+      -14.59,
+      -9.86
+     ]
+    },
+    "command": {
+     "est": -9.13,
+     "ci": [
+      -12.84,
+      -5.42
+     ]
+    }
+   },
+   "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit, inside repositories)": {
+    "path": {
+     "est": -11.76,
+     "ci": [
+      -16.35,
+      -7.16
+     ]
+    },
+    "command": {
+     "est": -4.11,
+     "ci": [
+      -11.04,
+      2.82
+     ]
+    }
+   }
+  },
+  "S6: only claims matched exactly at the place the note names": {
+   "RQ2 gone stale per 100 claim-months, all follow-up, corrected with the labels": {
+    "path": {
+     "est": 0.46944,
+     "ci": [
+      0.44529,
+      1.5592
+     ]
+    },
+    "command": {
+     "est": 0.22761,
+     "ci": [
+      0.2147,
+      1.06204
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, 2026": {
+    "path": {
+     "est": 0.57303,
+     "ci": [
+      0.45969,
+      0.71036
+     ]
+    },
+    "command": {
+     "est": 0.23499,
+     "ci": [
+      0.17363,
+      0.30398
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, 2026, by repository": {
+    "path": {
+     "est": 0.39897,
+     "ci": [
+      0.34675,
+      0.45549
+     ]
+    },
+    "command": {
+     "est": 0.19886,
+     "ci": [
+      0.14691,
+      0.25697
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, all follow-up": {
+    "path": {
+     "est": 0.51625,
+     "ci": [
+      0.43216,
+      0.61618
+     ]
+    },
+    "command": {
+     "est": 0.26122,
+     "ci": [
+      0.20339,
+      0.3257
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, all follow-up, capped": {
+    "path": {
+     "est": 0.40896,
+     "ci": [
+      0.3684,
+      0.45166
+     ]
+    },
+    "command": {
+     "est": 0.2488,
+     "ci": [
+      0.19537,
+      0.30808
+     ]
+    }
+   },
+   "RQ3 share corrected in the breaking commit": {
+    "path": {
+     "est": 0.67545,
+     "ci": [
+      0.6422,
+      0.70864
+     ]
+    },
+    "command": {
+     "est": 0.71525,
+     "ci": [
+      0.65952,
+      0.76689
+     ]
+    }
+   },
+   "RQ3 share corrected in the breaking commit, by repository": {
+    "path": {
+     "est": 0.60586,
+     "ci": [
+      0.58282,
+      0.62874
+     ]
+    },
+    "command": {
+     "est": 0.68126,
+     "ci": [
+      0.63933,
+      0.72238
+     ]
+    }
+   },
+   "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit)": {
+    "path": {
+     "est": -12.77,
+     "ci": [
+      -15.2,
+      -10.34
+     ]
+    },
+    "command": {
+     "est": -9.25,
+     "ci": [
+      -12.71,
+      -5.78
+     ]
+    }
+   },
+   "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit, crude)": {
+    "path": {
+     "est": -12.51,
+     "ci": [
+      -14.95,
+      -10.07
+     ]
+    },
+    "command": {
+     "est": -9.34,
+     "ci": [
+      -12.83,
+      -5.86
+     ]
+    }
+   },
+   "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit, inside repositories)": {
+    "path": {
+     "est": -13.27,
+     "ci": [
+      -17.82,
+      -8.72
+     ]
+    },
+    "command": {
+     "est": -5.87,
+     "ci": [
+      -11.36,
+      -0.37
+     ]
+    }
+   }
+  },
+  "S16: a claim found only at another place than the note names counts as stale": {
+   "RQ2 gone stale per 100 claim-months, all follow-up, corrected with the labels": {
+    "path": {
+     "est": 0.53103,
+     "ci": [
+      0.49919,
+      1.33183
+     ]
+    },
+    "command": {
+     "est": 0.30015,
+     "ci": [
+      0.27608,
+      1.07249
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, 2026": {
+    "path": {
+     "est": 0.68883,
+     "ci": [
+      0.57289,
+      0.82193
+     ]
+    },
+    "command": {
+     "est": 0.34009,
+     "ci": [
+      0.26109,
+      0.42949
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, 2026, by repository": {
+    "path": {
+     "est": 0.45606,
+     "ci": [
+      0.40256,
+      0.51281
+     ]
+    },
+    "command": {
+     "est": 0.26636,
+     "ci": [
+      0.20875,
+      0.32971
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, all follow-up": {
+    "path": {
+     "est": 0.63362,
+     "ci": [
+      0.54737,
+      0.7305
+     ]
+    },
+    "command": {
+     "est": 0.36811,
+     "ci": [
+      0.29551,
+      0.44853
+     ]
+    }
+   },
+   "RQ2 gone stale per 100 claim-months, all follow-up, capped": {
+    "path": {
+     "est": 0.47631,
+     "ci": [
+      0.43181,
+      0.52303
+     ]
+    },
+    "command": {
+     "est": 0.3434,
+     "ci": [
+      0.2817,
+      0.41068
+     ]
+    }
+   },
+   "RQ3 share corrected in the breaking commit": {
+    "path": {
+     "est": 0.61583,
+     "ci": [
+      0.58356,
+      0.64826
+     ]
+    },
+    "command": {
+     "est": 0.63686,
+     "ci": [
+      0.5807,
+      0.69014
+     ]
+    }
+   },
+   "RQ3 share corrected in the breaking commit, by repository": {
+    "path": {
+     "est": 0.55942,
+     "ci": [
+      0.53773,
+      0.58101
+     ]
+    },
+    "command": {
+     "est": 0.61956,
+     "ci": [
+      0.57955,
+      0.6591
+     ]
+    }
+   },
+   "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit)": {
+    "path": {
+     "est": -12.61,
+     "ci": [
+      -15.14,
+      -10.08
+     ]
+    },
+    "command": {
+     "est": -9.0,
+     "ci": [
+      -12.98,
+      -5.02
+     ]
+    }
+   },
+   "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit, crude)": {
+    "path": {
+     "est": -12.01,
+     "ci": [
+      -14.62,
+      -9.4
+     ]
+    },
+    "command": {
+     "est": -9.06,
+     "ci": [
+      -13.0,
+      -5.11
+     ]
+    }
+   },
+   "RQ3 trend of the share left stale, points per quarter (not corrected in the breaking commit, inside repositories)": {
+    "path": {
+     "est": -12.13,
+     "ci": [
+      -17.01,
+      -7.26
+     ]
+    },
+    "command": {
+     "est": -4.07,
+     "ci": [
+      -11.82,
+      3.69
+     ]
+    }
+   }
+  }
+ }
+}

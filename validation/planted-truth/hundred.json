@@ -1,0 +1,385 @@
+{
+ "repositories": 40,
+ "states": [
+  "still there and true",
+  "taken out before it was wrong",
+  "corrected in that commit",
+  "wrong for a while",
+  "still wrong"
+ ],
+ "limit_points": 0.5,
+ "largest_difference_points": 0.019,
+ "passed": true,
+ "sets": {
+  "many changes, half left": {
+   "path, day 90": {
+    "planted": [
+     77.76,
+     9.59,
+     6.46,
+     1.85,
+     4.35
+    ],
+    "found": [
+     77.76,
+     9.59,
+     6.46,
+     1.85,
+     4.35
+    ],
+    "largest_difference_points": 0.01
+   },
+   "path, day 180": {
+    "planted": [
+     62.56,
+     18.25,
+     9.89,
+     4.44,
+     4.87
+    ],
+    "found": [
+     62.57,
+     18.24,
+     9.88,
+     4.44,
+     4.86
+    ],
+    "largest_difference_points": 0.01
+   },
+   "path, day 365": {
+    "planted": [
+     41.18,
+     30.48,
+     15.43,
+     9.0,
+     3.91
+    ],
+    "found": [
+     41.19,
+     30.47,
+     15.43,
+     9.0,
+     3.91
+    ],
+    "largest_difference_points": 0.02
+   },
+   "path, claims": {
+    "planted": 1548,
+    "found": 1548,
+    "fates": {
+     "removed_true": 338,
+     "became_false": 155,
+     "corrected": 176,
+     "still_true": 879
+    }
+   },
+   "command, day 90": {
+    "planted": [
+     79.62,
+     10.17,
+     3.55,
+     1.97,
+     4.7
+    ],
+    "found": [
+     79.62,
+     10.17,
+     3.55,
+     1.97,
+     4.7
+    ],
+    "largest_difference_points": 0.0
+   },
+   "command, day 180": {
+    "planted": [
+     64.47,
+     17.84,
+     7.54,
+     5.92,
+     4.23
+    ],
+    "found": [
+     64.48,
+     17.84,
+     7.53,
+     5.92,
+     4.23
+    ],
+    "largest_difference_points": 0.01
+   },
+   "command, day 365": {
+    "planted": [
+     43.94,
+     31.07,
+     11.84,
+     10.7,
+     2.44
+    ],
+    "found": [
+     43.96,
+     31.06,
+     11.83,
+     10.7,
+     2.44
+    ],
+    "largest_difference_points": 0.01
+   },
+   "command, claims": {
+    "planted": 565,
+    "found": 565,
+    "fates": {
+     "removed_true": 135,
+     "still_true": 317,
+     "became_false": 62,
+     "corrected": 51
+    }
+   },
+   "version, day 90": {
+    "planted": [
+     51.24,
+     6.7,
+     20.87,
+     5.53,
+     15.65
+    ],
+    "found": [
+     51.25,
+     6.7,
+     20.87,
+     5.53,
+     15.65
+    ],
+    "largest_difference_points": 0.01
+   },
+   "version, day 180": {
+    "planted": [
+     37.23,
+     9.49,
+     25.74,
+     13.95,
+     13.59
+    ],
+    "found": [
+     37.24,
+     9.48,
+     25.74,
+     13.95,
+     13.58
+    ],
+    "largest_difference_points": 0.01
+   },
+   "version, day 365": {
+    "planted": [
+     17.4,
+     14.11,
+     33.15,
+     27.9,
+     7.43
+    ],
+    "found": [
+     17.41,
+     14.11,
+     33.15,
+     27.9,
+     7.43
+    ],
+    "largest_difference_points": 0.01
+   },
+   "version, claims": {
+    "planted": 374,
+    "found": 374,
+    "fates": {
+     "corrected": 102,
+     "removed_true": 42,
+     "became_false": 112,
+     "still_true": 118
+    }
+   }
+  },
+  "few repairs": {
+   "path, day 90": {
+    "planted": [
+     77.33,
+     7.05,
+     2.72,
+     1.35,
+     11.55
+    ],
+    "found": [
+     77.33,
+     7.05,
+     2.72,
+     1.35,
+     11.55
+    ],
+    "largest_difference_points": 0.01
+   },
+   "path, day 180": {
+    "planted": [
+     61.47,
+     14.25,
+     5.07,
+     4.31,
+     14.9
+    ],
+    "found": [
+     61.49,
+     14.24,
+     5.07,
+     4.3,
+     14.9
+    ],
+    "largest_difference_points": 0.01
+   },
+   "path, day 365": {
+    "planted": [
+     42.69,
+     21.07,
+     7.94,
+     10.13,
+     18.17
+    ],
+    "found": [
+     42.7,
+     21.06,
+     7.94,
+     10.12,
+     18.17
+    ],
+    "largest_difference_points": 0.02
+   },
+   "path, claims": {
+    "planted": 1404,
+    "found": 1404,
+    "fates": {
+     "became_false": 312,
+     "still_true": 790,
+     "removed_true": 221,
+     "corrected": 81
+    }
+   },
+   "command, day 90": {
+    "planted": [
+     77.23,
+     7.55,
+     2.8,
+     2.12,
+     10.3
+    ],
+    "found": [
+     77.24,
+     7.54,
+     2.8,
+     2.12,
+     10.3
+    ],
+    "largest_difference_points": 0.0
+   },
+   "command, day 180": {
+    "planted": [
+     62.93,
+     13.89,
+     3.59,
+     3.59,
+     16.01
+    ],
+    "found": [
+     62.93,
+     13.89,
+     3.59,
+     3.58,
+     16.0
+    ],
+    "largest_difference_points": 0.01
+   },
+   "command, day 365": {
+    "planted": [
+     45.45,
+     18.4,
+     6.28,
+     8.65,
+     21.23
+    ],
+    "found": [
+     45.46,
+     18.4,
+     6.28,
+     8.64,
+     21.22
+    ],
+    "largest_difference_points": 0.01
+   },
+   "command, claims": {
+    "planted": 517,
+    "found": 517,
+    "fates": {
+     "still_true": 294,
+     "became_false": 120,
+     "removed_true": 77,
+     "corrected": 26
+    }
+   },
+   "version, day 90": {
+    "planted": [
+     58.48,
+     5.42,
+     5.99,
+     3.09,
+     27.02
+    ],
+    "found": [
+     58.49,
+     5.42,
+     5.99,
+     3.09,
+     27.02
+    ],
+    "largest_difference_points": 0.01
+   },
+   "version, day 180": {
+    "planted": [
+     38.1,
+     9.95,
+     9.93,
+     9.1,
+     32.92
+    ],
+    "found": [
+     38.11,
+     9.95,
+     9.93,
+     9.1,
+     32.92
+    ],
+    "largest_difference_points": 0.0
+   },
+   "version, day 365": {
+    "planted": [
+     17.62,
+     12.54,
+     13.32,
+     22.03,
+     34.49
+    ],
+    "found": [
+     17.63,
+     12.54,
+     13.32,
+     22.02,
+     34.49
+    ],
+    "largest_difference_points": 0.01
+   },
+   "version, claims": {
+    "planted": 362,
+    "found": 362,
+    "fates": {
+     "corrected": 37,
+     "became_false": 162,
+     "still_true": 127,
+     "removed_true": 36
+    }
+   }
+  }
+ }
+}

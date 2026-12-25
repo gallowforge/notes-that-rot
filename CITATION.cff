@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use the data, the programs or the results, please cite the paper."
+title: "Notes that rot: how statements in the notes for coding agents go stale, and which rule catches them"
+type: dataset
+version: "1.0"
+authors:
+  - family-names: Husain
+    given-names: Ali
+    website: "https://gallowforge.dev/"
+repository-code: "https://github.com/gallowforge/notes-that-rot"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords: [coding agents, AGENTS.md, instruction files, outdated documentation, mining software repositories]
+references:
+  - type: generic
+    title: "Notes That Rot: how claims in coding-agent instruction files go stale, and which invalidation policy catches them. Study protocol and analysis plan, version 1.2"
+    authors:
+      - family-names: Husain
+        given-names: Ali
+    year: 2026
+    url: "https://github.com/gallowforge/notes-that-rot-protocol/releases/tag/v1.2"

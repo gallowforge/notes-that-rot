@@ -1,0 +1,13 @@
+The text, data and figures of this repository are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The programs are under the MIT licence (LICENSE-CODE.txt): all .py and .sh files, and paper-kit/ but for the parts named below.
+
+Parts by others:
+
+- sample/calibration_slice.txt and sample/full_cohort.txt, and the fields about a project (scan time, language, stars, size) in records-calib.tar and records-cohort.tar, are derived from the dataset of Galster et al., A Dataset of Agentic AI Coding
+Tool Configurations (https://doi.org/10.1145/3805760.3814922), under its CC BY 4.0 licence. We drew projects from it by lot and changed the format.
+- paper-kit/fonts/: Geist, JetBrains Mono and Source Serif 4, under the SIL Open Font Licence 1.1; its text lies beside them.
+- paper-kit/styles/ieee.csl: from the Citation Style Language project, under CC BY-SA 3.0.
+
+The records name statements (paths, commands, versions), files, line numbers and commits of public projects at GitHub. The texts of those projects are not here and stay under the licences of their projects.

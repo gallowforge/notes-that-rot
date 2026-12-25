@@ -1,0 +1,116 @@
+{
+ "x": {
+  "min": 0,
+  "max": 15,
+  "ticks": [
+   0,
+   5,
+   10,
+   15
+  ],
+  "label": "checks per 100 uses of a path"
+ },
+ "y": {
+  "min": 0,
+  "max": 100,
+  "ticks": [
+   0,
+   25,
+   50,
+   75,
+   100
+  ],
+  "tick_unit": "%",
+  "label": "stale uses not caught"
+ },
+ "panels": [
+  {
+   "name": "Counted by use",
+   "n_text": "1,642,524 stale of 145,509,895 uses",
+   "points": [
+    {
+     "label": "never",
+     "x": 0.0,
+     "v": 100.0,
+     "s": 1,
+     "exact": "holds by construction: nothing is checked"
+    },
+    {
+     "label": "after 90 days",
+     "x": 0.143,
+     "v": 51.912,
+     "s": 1,
+     "lo": 44.568,
+     "hi": 59.095
+    },
+    {
+     "label": "after 30 days",
+     "x": 0.474,
+     "v": 24.167,
+     "s": 1,
+     "lo": 20.252,
+     "hi": 29.778
+    },
+    {
+     "label": "after 7 days",
+     "x": 1.788,
+     "v": 8.065,
+     "s": 1,
+     "lo": 5.769,
+     "hi": 11.599
+    },
+    {
+     "label": "after a change",
+     "x": 2.559,
+     "v": 0.0,
+     "s": 1,
+     "exact": "holds by construction: the check defines what is stale"
+    }
+   ]
+  },
+  {
+   "name": "Counted by project",
+   "n_text": "915 projects with a stale use, of 3,469",
+   "points": [
+    {
+     "label": "never",
+     "x": 0.0,
+     "v": 100.0,
+     "s": 1,
+     "exact": "holds by construction: nothing is checked"
+    },
+    {
+     "label": "after 90 days",
+     "x": 2.067,
+     "v": 65.495,
+     "s": 1,
+     "lo": 63.218,
+     "hi": 67.758
+    },
+    {
+     "label": "after 30 days",
+     "x": 5.108,
+     "v": 44.574,
+     "s": 1,
+     "lo": 42.11,
+     "hi": 47.057
+    },
+    {
+     "label": "after 7 days",
+     "x": 12.333,
+     "v": 25.03,
+     "s": 1,
+     "lo": 22.857,
+     "hi": 27.254
+    },
+    {
+     "label": "after a change",
+     "x": 6.922,
+     "v": 0.0,
+     "s": 1,
+     "exact": "holds by construction: the check defines what is stale"
+    }
+   ]
+  }
+ ]
+}

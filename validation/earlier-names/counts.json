@@ -1,0 +1,42 @@
+{
+ "calib": {
+  "notes with claims": 1408,
+  "claims": 44191,
+  "notes that began under a name that is no instruction file's": 9,
+  "in repositories": 6,
+  "claims written there before": 110,
+  "notes whose names could not be read": 1,
+  "repositories where README and CONTRIBUTING count from too early": 1,
+  "their claims from that time": 0
+ },
+ "fresh215": {
+  "notes with claims": 873,
+  "claims": 20978,
+  "notes that began under a name that is no instruction file's": 10,
+  "in repositories": 5,
+  "claims written there before": 137,
+  "notes whose names could not be read": 0,
+  "repositories where README and CONTRIBUTING count from too early": 2,
+  "their claims from that time": 0
+ },
+ "cohort": {
+  "notes with claims": 5732,
+  "claims": 162490,
+  "notes that began under a name that is no instruction file's": 38,
+  "in repositories": 31,
+  "claims written there before": 1321,
+  "notes whose names could not be read": 2,
+  "repositories where README and CONTRIBUTING count from too early": 16,
+  "their claims from that time": 18
+ },
+ "fresh": {
+  "notes with claims": 6156,
+  "claims": 167904,
+  "notes that began under a name that is no instruction file's": 36,
+  "in repositories": 28,
+  "claims written there before": 712,
+  "notes whose names could not be read": 0,
+  "repositories where README and CONTRIBUTING count from too early": 11,
+  "their claims from that time": 78
+ }
+}

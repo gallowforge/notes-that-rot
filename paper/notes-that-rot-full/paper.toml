@@ -1,0 +1,29 @@
+title = "Notes that rot: how statements in the notes for coding agents go stale, and which rule catches them"
+short = "Notes that rot"
+author = "Ali Husain"
+home = "https://gallowforge.dev/"
+role = "Software engineer and product designer"
+foot = "Ali Husain · Gallowforge"
+date = 2026-12-25
+status = "Preprint, not peer reviewed"
+series = "Measurement papers"
+lede = "Of 100 file paths that were true when written into the notes for coding agents, about {{year.path.in100}} is stale a year later (made false by a later commit and still there), against {{year.version.in100}} of 100 stated versions. Checking a path again after an edit of the notes, or after a file that it names is added, deleted or renamed, costs {{trigger.path.checks.use}} to {{trigger.path.checks.repo}} checks per 100 later commits."
+lede_holds = "year.path.in100.v == 1 and year.version.in100.v == 9 and year.version.still.lo > year.path.still.hi"
+keywords = ["instruction files", "coding agents", "AGENTS.md", "outdated documentation", "software repositories", "cache invalidation"]
+causal_design = false
+labels_by_model = true
+max_pages = 24
+
+[opening]
+figure = "hundred"
+
+[print]
+appendix = "wide"
+
+[abstract]
+min_words = 120
+max_words = 250
+
+[analysis]
+script = "analysis.py"
+inputs = ["hundred_and_rise.py", "data/study.json", "data/verdicts.json", "data/judged.json", "data/sensitivity.json", "data/robust.json", "data/named.json", "data/controls.json", "data/period.json", "data/hundred.json", "data/rise.json", "data/taken-out.json", "data/groups.json", "data/graces.json", "data/counts.json", "data/draws.json", "data/recount.json", "data/same-files.json", "data/forecast.json", "data/labels-held-out.json", "data/labels-first.json", "data/labels-docs.json", "data/settled.json", "data/placebo.json", "data/merge-style.json", "data/scales.json", "data/similar-commits.json", "data/corrections.json", "data/repairs.json", "data/repaired-main.json", "data/small.json", "data/counts3.json"]

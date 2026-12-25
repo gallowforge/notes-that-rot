@@ -1,0 +1,101 @@
+item,grammar,is_claim,truth,elsewhere,confidence,note
+S001,1.1,yes,true,,high,
+S002,1.1,yes,true,,high,
+S003,1.1,yes,true,,high,
+S004,1.1,no,,,low,"""For example:"" shows the naming pattern, any component would do (amendment 9). Read as a claim it is false: the files are src/components/react-card/CardHeader/useCardHeaderStyles.styles.ts and similar."
+S005,1.1,yes,false,no,high,The browser tests are now the script test:wtr.
+S006,1.1,yes,true,,high,
+S007,1.1,yes,true,,low,Java package under the base package: demo-backend/src/main/java/com/bage/demo/service/. The codebook does not cover package-relative paths.
+S008,1.1,yes,true,,high,
+S009,1.1,yes,false,no,high,"web/src/features/roster/ has no IssueChip.tsx, nor has any other folder."
+S010,1.1,yes,true,,low,"Bare file name; the note's tree sets up commands/, and the file is src-tauri/src/commands/content_packs.rs."
+S011,1.1,yes,true,,high,
+S012,1.1,no,,,low,"Under ""Examples:"" to show how test paths mirror source paths, any file would do (amendment 9). Read as a claim it is false; the file is now lib/Service/Crl/CrlService.php."
+S013,1.1,yes,true,,high,
+S014,1.1,yes,false,no,high,The project uses Playwright; no cypress script is left.
+S015,1.1,yes,true,,high,"docs/Makefile has the catch-all pattern rule ""%: Makefile"", which passes doctest to Sphinx."
+S016,1.1,yes,true,,low,"Folder of the main library, src/StackExchange.Redis/Maintenance/; the note names src/StackExchange.Redis/ as the library but not in this sentence."
+S017,1.1,yes,true,,high,
+S018,1.1,yes,true,,high,
+S019,1.1,yes,false,no,high,"No package @lightprotocol/programs exists (programs/ has a justfile), and no package.json has the script."
+S020,1.1,yes,true,,high,
+S021,1.1,yes,true,,high,Relative to the note's folder.
+S022,1.1,yes,false,no,low,"The line says ""from within a ShipKit project""; read as this repository, which was made from that template. Read as other projects made with the template it would be no claim."
+S023,1.1,yes,true,,low,"Relative to the Python package src/finwiz/, which the sentence does not name."
+S024,1.1,yes,true,,high,The note gives the full path ros2-launchs/ros2-lidar-odometry.launch.py earlier.
+S025,1.1,yes,true,,high,
+S026,1.1,yes,true,,high,The sentence says that these pages are in docs/.
+S027,1.1,yes,true,,high,
+S028,1.1,yes,true,,high,The tree's root is src/ in the note's folder.
+S029,1.1,yes,true,,high,Relative to the note's folder.
+S030,1.1,yes,true,,high,
+S031,1.1,yes,true,,high,Relative to the note's folder.
+S032,1.1,yes,false,no,low,"Probably written by the program at run time, but the note lists it among the files to view and edit and does not say it is uncommitted; .gitignore does not name it."
+S033,1.1,yes,true,,high,
+S034,1.1,yes,true,,high,
+S035,1.1,yes,true,,high,
+S036,1.1,no,,,low,"Amendment 18: the note calls the file ""legacy and unused"" and leads nobody there. Read as a claim it is false, the file is gone."
+S037,1.1,yes,true,,high,The slash separates two targets; android-lint is defined.
+S038,1.1,yes,true,,high,Sub-item of src/backends/.
+S039,1.1,yes,true,,high,
+S040,1.1,yes,true,,high,
+S041,1.1,yes,true,,high,The note gives the full path src/lua/zencode_data.lua earlier.
+S042,1.1,yes,false,no,low,"The guide is gone; three other pages named anymoe.md exist (examples and references), read as other documents."
+S043,1.1,no,,,low,Example of a naming pattern (amendment 9). As a claim about a file it would be false: it is in examples/kit-nextjs-article-starter/src/utils/.
+S044,1.1,no,,,high,"The llms.txt of the dependency release-monorepo-semantically (the note says so in line 94), not the one at this repository's root."
+S045,1.1,yes,true,,low,Relative to the Java package: engine/runtime/src/main/java/org/enso/interpreter/runtime/ThreadManager.java. The codebook does not cover package-relative paths.
+S046,1.1,yes,false,no,high,
+S047,1.1,yes,true,,high,"""Next to this file"": relative to the note's folder."
+S048,1.1,yes,true,,high,Label of a link to docs/ui/page-shell.md.
+S049,1.1,yes,false,no,high,src/tools/ now has homer-task/ instead.
+S050,1.1,yes,true,,low,Synthetic test repository inside this one; the link is right relative to the note's folder.
+S051,1.1,yes,true,,high,
+S052,1.1,yes,true,,low,Synthetic test repository inside this one; the link is right relative to the note's folder.
+S053,1.1,yes,false,no,low,The tree is shown as the file organisation; src/server/ has no services/ folder at all. Could be read as a pattern.
+S054,1.1,yes,true,,high,
+S055,1.1,yes,true,,high,src-gpui/Cargo.toml.
+S056,1.1,yes,true,,high,
+S057,1.1,yes,true,,high,
+S058,1.1,yes,true,,high,
+S059,1.1,no,,,high,The note says that the former folder is no longer used and must not be recreated.
+S060,1.1,yes,false,no,high,"The folder is crates/cortex-core, but the package is called cortex-memory-core, so -p cortex-core matches nothing."
+S061,1.1,yes,true,,high,
+S062,1.1,yes,true,,high,
+S063,1.1,yes,true,,high,
+S064,1.1,yes,true,,high,Relative to the note's folder.
+S065,1.1,yes,true,,high,frontend/package.json; the heading says to run it from /frontend.
+S066,1.1,yes,true,,high,The line names the parent: slack_bolt/app/.
+S067,1.1,yes,true,,high,
+S068,1.1,yes,false,no,high,Line of the layout tree; there is no apps folder at any depth and it is not a submodule.
+S069,1.1,yes,true,,high,
+S070,1.1,yes,true,,high,
+S071,1.1,yes,false,no,high,
+S072,1.1,yes,true,,high,pmoves/Makefile.
+S073,1.1,yes,true,,high,The heading names the parent: meerk40t/kernel/.
+S074,1.1,yes,true,,high,
+S075,1.1,yes,true,,high,
+S076,1.1,yes,true,,high,"The note says that Kotlin paths are relative to src/main/kotlin/net/ccbluex/liquidbounce/, where the file is event/Guards.kt."
+S077,1.1,yes,true,,high,
+S078,1.1,yes,true,,high,"""Each bundle contains"": bundles/org.eclipse.ui.workbench/eclipseui/."
+S079,1.1,no,,,low,"The reference file of the removed package happy-app. The head of the note says that references to it are historical porting notes, but this line still tells the reader to copy the file over when it changes. The codebook does not cover a general disclaimer at the top of a note."
+S080,1.1,yes,true,,high,
+S081,1.1,yes,true,,high,"packages/tokens-studio-for-figma/package.json, the workspace package this note is about."
+S082,1.1,yes,true,,high,Bare file name under the heading GitHub Actions: .github/workflows/.
+S083,1.1,yes,true,,high,
+S084,1.1,yes,true,,high,
+S085,1.1,yes,true,,high,The note names the parent: apps/docs/app/(home)/.
+S086,1.1,yes,false,yes,high,The file is pmoves/docs/operations/SMOKETESTS.md.
+S087,1.1,yes,true,,high,
+S088,1.1,yes,true,,high,"packages/agent-ops/Makefile, the note's folder."
+S089,1.1,yes,true,,high,"packages/dnr-rulesets/package.json, the note's folder."
+S090,1.1,yes,true,,high,
+S091,1.1,yes,true,,high,
+S092,1.1,yes,true,,high,
+S093,1.1,yes,true,,high,
+S094,1.1,no,,,high,"The note says that the file is in the component library AdaptiveTeakUI, another repository (2.1 case 3)."
+S095,1.1,yes,true,,high,
+S096,1.1,yes,true,,high,
+S097,1.1,yes,true,,high,"tests/Unit/, the parent is named on the same line."
+S098,1.1,yes,true,,high,
+S099,1.1,yes,true,,high,
+S100,1.1,yes,true,,high,

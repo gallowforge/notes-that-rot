@@ -1,0 +1,1928 @@
+{
+ "breaking_changes": {
+  "corrected/2023Q3": {
+   "changes": 1,
+   "settled": {
+    "k": 1,
+    "n": 1,
+    "share": 1.0,
+    "wilson95": [
+     0.2065,
+     1.0
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "why": {}
+  },
+  "corrected/2024Q2": {
+   "changes": 1,
+   "settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 0,
+    "share": null,
+    "wilson95": null
+   },
+   "why": {}
+  },
+  "corrected/2024Q3": {
+   "changes": 2,
+   "settled": {
+    "k": 2,
+    "n": 2,
+    "share": 1.0,
+    "wilson95": [
+     0.3424,
+     1.0
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 2,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.6576
+    ]
+   },
+   "why": {}
+  },
+  "corrected/2025Q1": {
+   "changes": 7,
+   "settled": {
+    "k": 1,
+    "n": 7,
+    "share": 0.1429,
+    "wilson95": [
+     0.0257,
+     0.5131
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "why": {}
+  },
+  "corrected/2025Q2": {
+   "changes": 32,
+   "settled": {
+    "k": 21,
+    "n": 32,
+    "share": 0.6562,
+    "wilson95": [
+     0.4831,
+     0.7959
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 21,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.1546
+    ]
+   },
+   "why": {}
+  },
+  "corrected/2025Q3": {
+   "changes": 127,
+   "settled": {
+    "k": 111,
+    "n": 127,
+    "share": 0.874,
+    "wilson95": [
+     0.8051,
+     0.9209
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 111,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.0335
+    ]
+   },
+   "why": {}
+  },
+  "corrected/2025Q4": {
+   "changes": 424,
+   "settled": {
+    "k": 331,
+    "n": 424,
+    "share": 0.7807,
+    "wilson95": [
+     0.7388,
+     0.8174
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 9,
+    "n": 331,
+    "share": 0.0272,
+    "wilson95": [
+     0.0144,
+     0.0509
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 9
+   }
+  },
+  "corrected/2026Q1": {
+   "changes": 1370,
+   "settled": {
+    "k": 1131,
+    "n": 1370,
+    "share": 0.8255,
+    "wilson95": [
+     0.8045,
+     0.8447
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 21,
+    "n": 1131,
+    "share": 0.0186,
+    "wilson95": [
+     0.0122,
+     0.0282
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 20,
+    "true > true, note: gone": 1
+   }
+  },
+  "corrected/2026Q2": {
+   "changes": 1748,
+   "settled": {
+    "k": 1438,
+    "n": 1748,
+    "share": 0.8227,
+    "wilson95": [
+     0.804,
+     0.8398
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 23,
+    "n": 1438,
+    "share": 0.016,
+    "wilson95": [
+     0.0107,
+     0.0239
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 23
+   }
+  },
+  "corrected/2026Q3": {
+   "changes": 2701,
+   "settled": {
+    "k": 2080,
+    "n": 2701,
+    "share": 0.7701,
+    "wilson95": [
+     0.7538,
+     0.7856
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 32,
+    "n": 2080,
+    "share": 0.0154,
+    "wilson95": [
+     0.0109,
+     0.0216
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 30,
+    "true > true, note: gone": 2
+   }
+  },
+  "corrected/2026Q4": {
+   "changes": 4483,
+   "settled": {
+    "k": 3512,
+    "n": 4483,
+    "share": 0.7834,
+    "wilson95": [
+     0.7711,
+     0.7952
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 7,
+    "n": 3512,
+    "share": 0.002,
+    "wilson95": [
+     0.001,
+     0.0041
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 6,
+    "true > true, note: gone": 1
+   }
+  },
+  "corrected/all": {
+   "changes": 10896,
+   "settled": {
+    "k": 8628,
+    "n": 10896,
+    "share": 0.7919,
+    "wilson95": [
+     0.7841,
+     0.7994
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 92,
+    "n": 8628,
+    "share": 0.0107,
+    "wilson95": [
+     0.0087,
+     0.0131
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 88,
+    "true > true, note: gone": 4
+   }
+  },
+  "corrected/command": {
+   "changes": 1179,
+   "settled": {
+    "k": 805,
+    "n": 1179,
+    "share": 0.6828,
+    "wilson95": [
+     0.6557,
+     0.7087
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 805,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.0047
+    ]
+   },
+   "why": {}
+  },
+  "corrected/command 2025Q2": {
+   "changes": 15,
+   "settled": {
+    "k": 8,
+    "n": 15,
+    "share": 0.5333,
+    "wilson95": [
+     0.3012,
+     0.7519
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 8,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "why": {}
+  },
+  "corrected/command 2025Q3": {
+   "changes": 28,
+   "settled": {
+    "k": 25,
+    "n": 28,
+    "share": 0.8929,
+    "wilson95": [
+     0.728,
+     0.9629
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 25,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.1332
+    ]
+   },
+   "why": {}
+  },
+  "corrected/command 2025Q4": {
+   "changes": 125,
+   "settled": {
+    "k": 86,
+    "n": 125,
+    "share": 0.688,
+    "wilson95": [
+     0.6022,
+     0.7626
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 86,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.0428
+    ]
+   },
+   "why": {}
+  },
+  "corrected/command 2026Q1": {
+   "changes": 146,
+   "settled": {
+    "k": 95,
+    "n": 146,
+    "share": 0.6507,
+    "wilson95": [
+     0.5704,
+     0.7233
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 95,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.0389
+    ]
+   },
+   "why": {}
+  },
+  "corrected/command 2026Q2": {
+   "changes": 229,
+   "settled": {
+    "k": 167,
+    "n": 229,
+    "share": 0.7293,
+    "wilson95": [
+     0.6683,
+     0.7827
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 167,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.0225
+    ]
+   },
+   "why": {}
+  },
+  "corrected/command 2026Q3": {
+   "changes": 274,
+   "settled": {
+    "k": 195,
+    "n": 274,
+    "share": 0.7117,
+    "wilson95": [
+     0.6554,
+     0.7621
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 195,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.0193
+    ]
+   },
+   "why": {}
+  },
+  "corrected/command 2026Q4": {
+   "changes": 362,
+   "settled": {
+    "k": 229,
+    "n": 362,
+    "share": 0.6326,
+    "wilson95": [
+     0.5818,
+     0.6806
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 229,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.0165
+    ]
+   },
+   "why": {}
+  },
+  "corrected/path": {
+   "changes": 9326,
+   "settled": {
+    "k": 7734,
+    "n": 9326,
+    "share": 0.8293,
+    "wilson95": [
+     0.8215,
+     0.8368
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 89,
+    "n": 7734,
+    "share": 0.0115,
+    "wilson95": [
+     0.0094,
+     0.0141
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 88,
+    "true > true, note: gone": 1
+   }
+  },
+  "corrected/path 2023Q3": {
+   "changes": 1,
+   "settled": {
+    "k": 1,
+    "n": 1,
+    "share": 1.0,
+    "wilson95": [
+     0.2065,
+     1.0
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "why": {}
+  },
+  "corrected/path 2024Q2": {
+   "changes": 1,
+   "settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 0,
+    "share": null,
+    "wilson95": null
+   },
+   "why": {}
+  },
+  "corrected/path 2024Q3": {
+   "changes": 2,
+   "settled": {
+    "k": 2,
+    "n": 2,
+    "share": 1.0,
+    "wilson95": [
+     0.3424,
+     1.0
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 2,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.6576
+    ]
+   },
+   "why": {}
+  },
+  "corrected/path 2025Q1": {
+   "changes": 7,
+   "settled": {
+    "k": 1,
+    "n": 7,
+    "share": 0.1429,
+    "wilson95": [
+     0.0257,
+     0.5131
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "why": {}
+  },
+  "corrected/path 2025Q2": {
+   "changes": 17,
+   "settled": {
+    "k": 13,
+    "n": 17,
+    "share": 0.7647,
+    "wilson95": [
+     0.5274,
+     0.9044
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 13,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.2281
+    ]
+   },
+   "why": {}
+  },
+  "corrected/path 2025Q3": {
+   "changes": 94,
+   "settled": {
+    "k": 85,
+    "n": 94,
+    "share": 0.9043,
+    "wilson95": [
+     0.828,
+     0.9488
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 85,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.0432
+    ]
+   },
+   "why": {}
+  },
+  "corrected/path 2025Q4": {
+   "changes": 273,
+   "settled": {
+    "k": 235,
+    "n": 273,
+    "share": 0.8608,
+    "wilson95": [
+     0.8147,
+     0.8969
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 9,
+    "n": 235,
+    "share": 0.0383,
+    "wilson95": [
+     0.0203,
+     0.0712
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 9
+   }
+  },
+  "corrected/path 2026Q1": {
+   "changes": 1193,
+   "settled": {
+    "k": 1027,
+    "n": 1193,
+    "share": 0.8609,
+    "wilson95": [
+     0.8401,
+     0.8793
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 20,
+    "n": 1027,
+    "share": 0.0195,
+    "wilson95": [
+     0.0126,
+     0.0299
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 20
+   }
+  },
+  "corrected/path 2026Q2": {
+   "changes": 1466,
+   "settled": {
+    "k": 1264,
+    "n": 1466,
+    "share": 0.8622,
+    "wilson95": [
+     0.8436,
+     0.8789
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 23,
+    "n": 1264,
+    "share": 0.0182,
+    "wilson95": [
+     0.0122,
+     0.0272
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 23
+   }
+  },
+  "corrected/path 2026Q3": {
+   "changes": 2330,
+   "settled": {
+    "k": 1866,
+    "n": 2330,
+    "share": 0.8009,
+    "wilson95": [
+     0.7842,
+     0.8166
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 30,
+    "n": 1866,
+    "share": 0.0161,
+    "wilson95": [
+     0.0113,
+     0.0229
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 30
+   }
+  },
+  "corrected/path 2026Q4": {
+   "changes": 3942,
+   "settled": {
+    "k": 3240,
+    "n": 3942,
+    "share": 0.8219,
+    "wilson95": [
+     0.8097,
+     0.8335
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 7,
+    "n": 3240,
+    "share": 0.0022,
+    "wilson95": [
+     0.001,
+     0.0045
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 6,
+    "true > true, note: gone": 1
+   }
+  },
+  "corrected/stars above 1000": {
+   "changes": 4927,
+   "settled": {
+    "k": 3900,
+    "n": 4927,
+    "share": 0.7916,
+    "wilson95": [
+     0.78,
+     0.8027
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 27,
+    "n": 3900,
+    "share": 0.0069,
+    "wilson95": [
+     0.0048,
+     0.0101
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 24,
+    "true > true, note: gone": 3
+   }
+  },
+  "corrected/stars up to 1000": {
+   "changes": 5969,
+   "settled": {
+    "k": 4728,
+    "n": 5969,
+    "share": 0.7921,
+    "wilson95": [
+     0.7816,
+     0.8022
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 65,
+    "n": 4728,
+    "share": 0.0137,
+    "wilson95": [
+     0.0108,
+     0.0175
+    ]
+   },
+   "why": {
+    "true > false, note: same line": 64,
+    "true > true, note: gone": 1
+   }
+  },
+  "corrected/version": {
+   "changes": 391,
+   "settled": {
+    "k": 89,
+    "n": 391,
+    "share": 0.2276,
+    "wilson95": [
+     0.1888,
+     0.2717
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 3,
+    "n": 89,
+    "share": 0.0337,
+    "wilson95": [
+     0.0115,
+     0.0945
+    ]
+   },
+   "why": {
+    "true > true, note: gone": 3
+   }
+  },
+  "corrected/version 2025Q3": {
+   "changes": 5,
+   "settled": {
+    "k": 1,
+    "n": 5,
+    "share": 0.2,
+    "wilson95": [
+     0.0362,
+     0.6245
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "why": {}
+  },
+  "corrected/version 2025Q4": {
+   "changes": 26,
+   "settled": {
+    "k": 10,
+    "n": 26,
+    "share": 0.3846,
+    "wilson95": [
+     0.2243,
+     0.5747
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 10,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.2775
+    ]
+   },
+   "why": {}
+  },
+  "corrected/version 2026Q1": {
+   "changes": 31,
+   "settled": {
+    "k": 9,
+    "n": 31,
+    "share": 0.2903,
+    "wilson95": [
+     0.161,
+     0.4659
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 1,
+    "n": 9,
+    "share": 0.1111,
+    "wilson95": [
+     0.0199,
+     0.435
+    ]
+   },
+   "why": {
+    "true > true, note: gone": 1
+   }
+  },
+  "corrected/version 2026Q2": {
+   "changes": 53,
+   "settled": {
+    "k": 7,
+    "n": 53,
+    "share": 0.1321,
+    "wilson95": [
+     0.0655,
+     0.2484
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 7,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.3543
+    ]
+   },
+   "why": {}
+  },
+  "corrected/version 2026Q3": {
+   "changes": 97,
+   "settled": {
+    "k": 19,
+    "n": 97,
+    "share": 0.1959,
+    "wilson95": [
+     0.1291,
+     0.2858
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 2,
+    "n": 19,
+    "share": 0.1053,
+    "wilson95": [
+     0.0294,
+     0.3139
+    ]
+   },
+   "why": {
+    "true > true, note: gone": 2
+   }
+  },
+  "corrected/version 2026Q4": {
+   "changes": 179,
+   "settled": {
+    "k": 43,
+    "n": 179,
+    "share": 0.2402,
+    "wilson95": [
+     0.1835,
+     0.3078
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 43,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.082
+    ]
+   },
+   "why": {}
+  },
+  "left stale/2023Q3": {
+   "changes": 1,
+   "settled": {
+    "k": 1,
+    "n": 1,
+    "share": 1.0,
+    "wilson95": [
+     0.2065,
+     1.0
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "why": {}
+  },
+  "left stale/2024Q3": {
+   "changes": 1,
+   "settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 0,
+    "share": null,
+    "wilson95": null
+   },
+   "why": {}
+  },
+  "left stale/2024Q4": {
+   "changes": 1,
+   "settled": {
+    "k": 1,
+    "n": 1,
+    "share": 1.0,
+    "wilson95": [
+     0.2065,
+     1.0
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "why": {}
+  },
+  "left stale/2025Q1": {
+   "changes": 15,
+   "settled": {
+    "k": 13,
+    "n": 15,
+    "share": 0.8667,
+    "wilson95": [
+     0.6212,
+     0.9626
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 13,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.2281
+    ]
+   },
+   "why": {}
+  },
+  "left stale/2025Q2": {
+   "changes": 56,
+   "settled": {
+    "k": 39,
+    "n": 56,
+    "share": 0.6964,
+    "wilson95": [
+     0.5666,
+     0.801
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 39,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.0897
+    ]
+   },
+   "why": {}
+  },
+  "left stale/2025Q3": {
+   "changes": 229,
+   "settled": {
+    "k": 155,
+    "n": 229,
+    "share": 0.6769,
+    "wilson95": [
+     0.6138,
+     0.7341
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 2,
+    "n": 155,
+    "share": 0.0129,
+    "wilson95": [
+     0.0035,
+     0.0458
+    ]
+   },
+   "why": {
+    "true > true, note: same line": 1,
+    "true > false, note: gone": 1
+   }
+  },
+  "left stale/2025Q4": {
+   "changes": 622,
+   "settled": {
+    "k": 465,
+    "n": 622,
+    "share": 0.7476,
+    "wilson95": [
+     0.712,
+     0.7801
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 4,
+    "n": 465,
+    "share": 0.0086,
+    "wilson95": [
+     0.0034,
+     0.0219
+    ]
+   },
+   "why": {
+    "true > true, note: same line": 2,
+    "true > false, note: gone": 1,
+    "true > true, note: no such note": 1
+   }
+  },
+  "left stale/2026Q1": {
+   "changes": 1432,
+   "settled": {
+    "k": 1008,
+    "n": 1432,
+    "share": 0.7039,
+    "wilson95": [
+     0.6797,
+     0.727
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 1,
+    "n": 1008,
+    "share": 0.001,
+    "wilson95": [
+     0.0002,
+     0.0056
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 1
+   }
+  },
+  "left stale/2026Q2": {
+   "changes": 1489,
+   "settled": {
+    "k": 1077,
+    "n": 1489,
+    "share": 0.7233,
+    "wilson95": [
+     0.7,
+     0.7454
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 15,
+    "n": 1077,
+    "share": 0.0139,
+    "wilson95": [
+     0.0085,
+     0.0229
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 7,
+    "true > true, note: same line": 5,
+    "true > true, note: other words": 3
+   }
+  },
+  "left stale/2026Q3": {
+   "changes": 1175,
+   "settled": {
+    "k": 721,
+    "n": 1175,
+    "share": 0.6136,
+    "wilson95": [
+     0.5854,
+     0.641
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 4,
+    "n": 721,
+    "share": 0.0055,
+    "wilson95": [
+     0.0022,
+     0.0142
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 4
+   }
+  },
+  "left stale/2026Q4": {
+   "changes": 799,
+   "settled": {
+    "k": 536,
+    "n": 799,
+    "share": 0.6708,
+    "wilson95": [
+     0.6375,
+     0.7025
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 3,
+    "n": 536,
+    "share": 0.0056,
+    "wilson95": [
+     0.0019,
+     0.0163
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 2,
+    "true > true, note: same line": 1
+   }
+  },
+  "left stale/all": {
+   "changes": 5820,
+   "settled": {
+    "k": 4016,
+    "n": 5820,
+    "share": 0.69,
+    "wilson95": [
+     0.678,
+     0.7018
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 29,
+    "n": 4016,
+    "share": 0.0072,
+    "wilson95": [
+     0.005,
+     0.0104
+    ]
+   },
+   "why": {
+    "true > true, note: same line": 9,
+    "true > false, note: gone": 16,
+    "true > true, note: no such note": 1,
+    "true > true, note: other words": 3
+   }
+  },
+  "left stale/command": {
+   "changes": 501,
+   "settled": {
+    "k": 324,
+    "n": 501,
+    "share": 0.6467,
+    "wilson95": [
+     0.6039,
+     0.6873
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 3,
+    "n": 324,
+    "share": 0.0093,
+    "wilson95": [
+     0.0032,
+     0.0269
+    ]
+   },
+   "why": {
+    "true > true, note: same line": 2,
+    "true > false, note: gone": 1
+   }
+  },
+  "left stale/command 2025Q2": {
+   "changes": 9,
+   "settled": {
+    "k": 4,
+    "n": 9,
+    "share": 0.4444,
+    "wilson95": [
+     0.1888,
+     0.7333
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 4,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "why": {}
+  },
+  "left stale/command 2025Q3": {
+   "changes": 35,
+   "settled": {
+    "k": 30,
+    "n": 35,
+    "share": 0.8571,
+    "wilson95": [
+     0.7062,
+     0.9374
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 1,
+    "n": 30,
+    "share": 0.0333,
+    "wilson95": [
+     0.0059,
+     0.1667
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 1
+   }
+  },
+  "left stale/command 2025Q4": {
+   "changes": 90,
+   "settled": {
+    "k": 67,
+    "n": 90,
+    "share": 0.7444,
+    "wilson95": [
+     0.6456,
+     0.8233
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 1,
+    "n": 67,
+    "share": 0.0149,
+    "wilson95": [
+     0.0026,
+     0.0798
+    ]
+   },
+   "why": {
+    "true > true, note: same line": 1
+   }
+  },
+  "left stale/command 2026Q1": {
+   "changes": 115,
+   "settled": {
+    "k": 85,
+    "n": 115,
+    "share": 0.7391,
+    "wilson95": [
+     0.6521,
+     0.8107
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 85,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.0432
+    ]
+   },
+   "why": {}
+  },
+  "left stale/command 2026Q2": {
+   "changes": 132,
+   "settled": {
+    "k": 89,
+    "n": 132,
+    "share": 0.6742,
+    "wilson95": [
+     0.5904,
+     0.7483
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 1,
+    "n": 89,
+    "share": 0.0112,
+    "wilson95": [
+     0.002,
+     0.0609
+    ]
+   },
+   "why": {
+    "true > true, note: same line": 1
+   }
+  },
+  "left stale/command 2026Q3": {
+   "changes": 75,
+   "settled": {
+    "k": 33,
+    "n": 75,
+    "share": 0.44,
+    "wilson95": [
+     0.3333,
+     0.5525
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 33,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.1043
+    ]
+   },
+   "why": {}
+  },
+  "left stale/command 2026Q4": {
+   "changes": 45,
+   "settled": {
+    "k": 16,
+    "n": 45,
+    "share": 0.3556,
+    "wilson95": [
+     0.2322,
+     0.5016
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 16,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.1936
+    ]
+   },
+   "why": {}
+  },
+  "left stale/path": {
+   "changes": 4700,
+   "settled": {
+    "k": 3529,
+    "n": 4700,
+    "share": 0.7509,
+    "wilson95": [
+     0.7383,
+     0.763
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 13,
+    "n": 3529,
+    "share": 0.0037,
+    "wilson95": [
+     0.0022,
+     0.0063
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 13
+   }
+  },
+  "left stale/path 2023Q3": {
+   "changes": 1,
+   "settled": {
+    "k": 1,
+    "n": 1,
+    "share": 1.0,
+    "wilson95": [
+     0.2065,
+     1.0
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "why": {}
+  },
+  "left stale/path 2024Q3": {
+   "changes": 1,
+   "settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 0,
+    "share": null,
+    "wilson95": null
+   },
+   "why": {}
+  },
+  "left stale/path 2024Q4": {
+   "changes": 1,
+   "settled": {
+    "k": 1,
+    "n": 1,
+    "share": 1.0,
+    "wilson95": [
+     0.2065,
+     1.0
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 1,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.7935
+    ]
+   },
+   "why": {}
+  },
+  "left stale/path 2025Q1": {
+   "changes": 15,
+   "settled": {
+    "k": 13,
+    "n": 15,
+    "share": 0.8667,
+    "wilson95": [
+     0.6212,
+     0.9626
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 13,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.2281
+    ]
+   },
+   "why": {}
+  },
+  "left stale/path 2025Q2": {
+   "changes": 40,
+   "settled": {
+    "k": 33,
+    "n": 40,
+    "share": 0.825,
+    "wilson95": [
+     0.6805,
+     0.9125
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 33,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.1043
+    ]
+   },
+   "why": {}
+  },
+  "left stale/path 2025Q3": {
+   "changes": 162,
+   "settled": {
+    "k": 117,
+    "n": 162,
+    "share": 0.7222,
+    "wilson95": [
+     0.6487,
+     0.7854
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 117,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.0318
+    ]
+   },
+   "why": {}
+  },
+  "left stale/path 2025Q4": {
+   "changes": 445,
+   "settled": {
+    "k": 380,
+    "n": 445,
+    "share": 0.8539,
+    "wilson95": [
+     0.8181,
+     0.8837
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 1,
+    "n": 380,
+    "share": 0.0026,
+    "wilson95": [
+     0.0005,
+     0.0148
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 1
+   }
+  },
+  "left stale/path 2026Q1": {
+   "changes": 1190,
+   "settled": {
+    "k": 896,
+    "n": 1190,
+    "share": 0.7529,
+    "wilson95": [
+     0.7276,
+     0.7766
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 1,
+    "n": 896,
+    "share": 0.0011,
+    "wilson95": [
+     0.0002,
+     0.0063
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 1
+   }
+  },
+  "left stale/path 2026Q2": {
+   "changes": 1204,
+   "settled": {
+    "k": 935,
+    "n": 1204,
+    "share": 0.7766,
+    "wilson95": [
+     0.7522,
+     0.7992
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 5,
+    "n": 935,
+    "share": 0.0053,
+    "wilson95": [
+     0.0023,
+     0.0125
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 5
+   }
+  },
+  "left stale/path 2026Q3": {
+   "changes": 970,
+   "settled": {
+    "k": 655,
+    "n": 970,
+    "share": 0.6753,
+    "wilson95": [
+     0.6451,
+     0.704
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 4,
+    "n": 655,
+    "share": 0.0061,
+    "wilson95": [
+     0.0024,
+     0.0156
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 4
+   }
+  },
+  "left stale/path 2026Q4": {
+   "changes": 671,
+   "settled": {
+    "k": 498,
+    "n": 671,
+    "share": 0.7422,
+    "wilson95": [
+     0.7078,
+     0.7738
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 2,
+    "n": 498,
+    "share": 0.004,
+    "wilson95": [
+     0.0011,
+     0.0145
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 2
+   }
+  },
+  "left stale/stars above 1000": {
+   "changes": 2221,
+   "settled": {
+    "k": 1532,
+    "n": 2221,
+    "share": 0.6898,
+    "wilson95": [
+     0.6702,
+     0.7087
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 17,
+    "n": 1532,
+    "share": 0.0111,
+    "wilson95": [
+     0.0069,
+     0.0177
+    ]
+   },
+   "why": {
+    "true > true, note: same line": 3,
+    "true > false, note: gone": 13,
+    "true > true, note: no such note": 1
+   }
+  },
+  "left stale/stars up to 1000": {
+   "changes": 3599,
+   "settled": {
+    "k": 2484,
+    "n": 3599,
+    "share": 0.6902,
+    "wilson95": [
+     0.6749,
+     0.7051
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 12,
+    "n": 2484,
+    "share": 0.0048,
+    "wilson95": [
+     0.0028,
+     0.0084
+    ]
+   },
+   "why": {
+    "true > true, note: same line": 6,
+    "true > true, note: other words": 3,
+    "true > false, note: gone": 3
+   }
+  },
+  "left stale/version": {
+   "changes": 619,
+   "settled": {
+    "k": 163,
+    "n": 619,
+    "share": 0.2633,
+    "wilson95": [
+     0.2302,
+     0.2994
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 13,
+    "n": 163,
+    "share": 0.0798,
+    "wilson95": [
+     0.0472,
+     0.1317
+    ]
+   },
+   "why": {
+    "true > true, note: same line": 7,
+    "true > false, note: gone": 2,
+    "true > true, note: no such note": 1,
+    "true > true, note: other words": 3
+   }
+  },
+  "left stale/version 2025Q2": {
+   "changes": 7,
+   "settled": {
+    "k": 2,
+    "n": 7,
+    "share": 0.2857,
+    "wilson95": [
+     0.0822,
+     0.6411
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 2,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.6576
+    ]
+   },
+   "why": {}
+  },
+  "left stale/version 2025Q3": {
+   "changes": 32,
+   "settled": {
+    "k": 8,
+    "n": 32,
+    "share": 0.25,
+    "wilson95": [
+     0.1325,
+     0.4211
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 1,
+    "n": 8,
+    "share": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "why": {
+    "true > true, note: same line": 1
+   }
+  },
+  "left stale/version 2025Q4": {
+   "changes": 87,
+   "settled": {
+    "k": 18,
+    "n": 87,
+    "share": 0.2069,
+    "wilson95": [
+     0.1351,
+     0.3035
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 2,
+    "n": 18,
+    "share": 0.1111,
+    "wilson95": [
+     0.031,
+     0.328
+    ]
+   },
+   "why": {
+    "true > true, note: no such note": 1,
+    "true > true, note: same line": 1
+   }
+  },
+  "left stale/version 2026Q1": {
+   "changes": 127,
+   "settled": {
+    "k": 27,
+    "n": 127,
+    "share": 0.2126,
+    "wilson95": [
+     0.1504,
+     0.2916
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 27,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.1246
+    ]
+   },
+   "why": {}
+  },
+  "left stale/version 2026Q2": {
+   "changes": 153,
+   "settled": {
+    "k": 53,
+    "n": 153,
+    "share": 0.3464,
+    "wilson95": [
+     0.2756,
+     0.4247
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 9,
+    "n": 53,
+    "share": 0.1698,
+    "wilson95": [
+     0.092,
+     0.2923
+    ]
+   },
+   "why": {
+    "true > false, note: gone": 2,
+    "true > true, note: same line": 4,
+    "true > true, note: other words": 3
+   }
+  },
+  "left stale/version 2026Q3": {
+   "changes": 130,
+   "settled": {
+    "k": 33,
+    "n": 130,
+    "share": 0.2538,
+    "wilson95": [
+     0.1868,
+     0.335
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 0,
+    "n": 33,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.1043
+    ]
+   },
+   "why": {}
+  },
+  "left stale/version 2026Q4": {
+   "changes": 83,
+   "settled": {
+    "k": 22,
+    "n": 83,
+    "share": 0.2651,
+    "wilson95": [
+     0.182,
+     0.3689
+    ]
+   },
+   "contradicted_of_settled": {
+    "k": 1,
+    "n": 22,
+    "share": 0.0455,
+    "wilson95": [
+     0.0081,
+     0.218
+    ]
+   },
+   "why": {
+    "true > true, note: same line": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,61 @@
+item,grammar,event,why_not,confidence,note
+E001,1.1,real,,high,
+E002,1.1,not_real,moved_note_still_right,high,"The same commit changed the note: its tree now has the root steerability/, and steerability/evaluation/ exists."
+E003,1.1,real,,high,Moved to restai/integrations/sync.py; the note still names restai/sync.py.
+E004,1.1,real,,high,
+E005,1.1,real,,high,The file became index.web.jsx; the sentence still names discover/index.web.js.
+E006,1.1,not_real,other,high,"wrong before: the root package.json, where the note runs the command, had no script prepack before this commit either; only the workspace packages had it."
+E007,1.1,real,,high,engines.node lost ^20; the note still lists it.
+E008,1.1,real,,high,
+E009,1.1,real,,high,
+E010,1.1,real,,high,felix/bpf/perf/ was deleted; the table of bpf/ packages still lists it.
+E011,1.1,real,,high,Moved to src/finwiz/reporting/.
+E012,1.1,real,,high,Link relative to the note's folder; the target was deleted.
+E013,1.1,real,,high,
+E014,1.1,real,,high,
+E015,1.1,real,,high,
+E016,1.1,real,,high,
+E017,1.1,real,,high,Moved to .agents/skills/; the note still names .github/skills/.
+E018,1.1,real,,high,"go.mod went from 1.25.0 to 1.27.0, more than the stated minimum."
+E019,1.1,real,,high,"go.mod went from 1.24.8 to 1.25.0, more than the stated minimum."
+E020,1.1,not_real,moved_note_still_right,high,The same commit changed the note to npm run generate-api-docs.
+E021,1.1,real,,high,
+E022,1.1,real,,high,"go.mod went from 1.24.4 to 1.25.0, more than the stated minimum."
+E023,1.1,real,,high,
+E024,1.1,real,,high,
+E025,1.1,real,,high,All PublicAPI.Unshipped.txt files were merged into PublicAPI.txt; the note still tells to use them.
+E026,1.1,real,,high,
+E027,1.1,real,,high,
+E028,1.1,real,,high,
+E029,1.1,not_real,still_there,high,deno.json at the root still defines test-kv; the commit only changed versions and settings.
+E030,1.1,real,,low,"The same commit moved the note to docs/requirements/CLAUDE.md with its text unchanged, and the script to scripts/check-requirements-coverage.sh; the moved note still names the old path. The codebook does not say how to treat a note that moves itself."
+E031,1.1,real,,high,
+E032,1.1,real,,high,Renamed to serve:page; the note still says pricing:serve.
+E033,1.1,real,,high,
+E034,1.1,real,,high,
+E035,1.1,not_real,moved_note_still_right,high,"The note's gate had already been changed by an earlier commit (its own text dates it 2026-08-28, #265); before and after this commit it names cargo fmt and cargo test, not bun run check."
+E036,1.1,real,,high,Replaced by bazel-build-fuzz.
+E037,1.1,not_real,not_a_claim,high,Instruction to write provider.py in a new folder for a new provider.
+E038,1.1,real,,high,
+E039,1.1,real,,high,
+E040,1.1,real,,high,The section sets up crates/openpencil-shell-core/src/ as the parent; the file moved to crates/op-mcp/src/.
+E041,1.1,real,,high,
+E042,1.1,not_real,still_there,high,deno.json at the root still defines test-obj; the commit only changed versions and settings.
+E043,1.1,real,,high,"Generated and committed file; the same commit deleted the workflow that wrote it, while the note still describes both."
+E044,1.1,real,,high,packageManager went from 10.12.1 to 10.18.3.
+E045,1.1,real,,high,
+E046,1.1,real,,high,
+E047,1.1,real,,high,
+E048,1.1,real,,high,
+E049,1.1,real,,high,Moved to .agents/skills/; the note still names .github/skills/.
+E050,1.1,real,,high,
+E051,1.1,real,,high,Moved to frontend/src/.
+E052,1.1,real,,high,
+E053,1.1,real,,high,The note's command was changed earlier from pnpm to bun run; it is the same script.
+E054,1.1,real,,high,
+E055,1.1,real,,high,".github/labels.yml, named under .github/ in the note's list."
+E056,1.1,real,,high,The commit removed the whole scripts block of package.json.
+E057,1.1,real,,high,Renamed to build:css.
+E058,1.1,real,,high,"The module became a package, handlers/; the file handlers.py is gone."
+E059,1.1,real,,high,iris/ was renamed to rikugan/.
+E060,1.1,real,,low,"The line says ""from within a ShipKit project""; read as this repository, which was made from that template and had the script until this commit."

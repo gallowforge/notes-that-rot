@@ -1,0 +1,317 @@
+{
+ "compared with": "the held-out set",
+ "readers": {
+  "forecast_f1": {
+   "right": 8,
+   "near": 1,
+   "wrong": 8,
+   "cannot say": 0
+  },
+  "forecast_f2": {
+   "right": 8,
+   "near": 1,
+   "wrong": 8,
+   "cannot say": 0
+  }
+ },
+ "questions": {
+  "Q01": {
+   "right": "0.5 to 1",
+   "near": [
+    "0.2 to 0.5"
+   ],
+   "est": 0.57188,
+   "ci": [
+    0.46894,
+    0.69479
+   ],
+   "marks": {
+    "forecast_f1": "right",
+    "forecast_f2": "right"
+   },
+   "say": "foreseen by every reader: measured here, not discovered"
+  },
+  "Q02": {
+   "right": "2 to 4",
+   "near": [],
+   "est": 2.79225,
+   "ci": [
+    2.39459,
+    3.21317
+   ],
+   "marks": {
+    "forecast_f1": "wrong",
+    "forecast_f2": "right"
+   },
+   "say": "foreseen by 1 of 2 readers"
+  },
+  "Q03": {
+   "right": "version",
+   "near": [],
+   "values": {
+    "path": [
+     0.57188,
+     [
+      0.46894,
+      0.69479
+     ]
+    ],
+    "command": [
+     0.247,
+     [
+      0.17928,
+      0.32549
+     ]
+    ],
+    "version": [
+     2.79225,
+     [
+      2.39459,
+      3.21317
+     ]
+    ]
+   },
+   "marks": {
+    "forecast_f1": "right",
+    "forecast_f2": "right"
+   },
+   "say": "foreseen by every reader: measured here, not discovered"
+  },
+  "Q04": {
+   "right": "higher",
+   "near": [],
+   "est": 3.4674,
+   "ci": [
+    2.558,
+    4.7001
+   ],
+   "conclusion": "holds without any one and without the five strongest (above)",
+   "marks": {
+    "forecast_f1": "right",
+    "forecast_f2": "right"
+   },
+   "say": "foreseen by every reader: measured here, not discovered"
+  },
+  "Q05": {
+   "right": "no clear difference",
+   "near": [],
+   "est": 1.2108,
+   "ci": [
+    0.915,
+    1.6022
+   ],
+   "conclusion": "holds without any one and without the five strongest (null value inside)",
+   "marks": {
+    "forecast_f1": "right",
+    "forecast_f2": "wrong"
+   },
+   "say": "foreseen by 1 of 2 readers"
+  },
+  "Q06": {
+   "right": "60 to 80%",
+   "near": [],
+   "est": 66.363,
+   "ci": [
+    63.318,
+    69.39
+   ],
+   "marks": {
+    "forecast_f1": "wrong",
+    "forecast_f2": "wrong"
+   },
+   "say": "not foreseen by any of 2 readers"
+  },
+  "Q07": {
+   "right": "no clear order",
+   "near": [],
+   "values": {
+    "path": [
+     0.66363,
+     [
+      0.63318,
+      0.6939
+     ]
+    ],
+    "command": [
+     0.70415,
+     [
+      0.64907,
+      0.75516
+     ]
+    ],
+    "version": [
+     0.39959,
+     [
+      0.35383,
+      0.44599
+     ]
+    ]
+   },
+   "marks": {
+    "forecast_f1": "right",
+    "forecast_f2": "right"
+   },
+   "say": "foreseen by every reader: measured here, not discovered"
+  },
+  "Q08": {
+   "right": "rises",
+   "near": [],
+   "est": -12.53,
+   "ci": [
+    -14.9,
+    -10.17
+   ],
+   "conclusion": "holds without any one and without the five strongest (below)",
+   "marks": {
+    "forecast_f1": "wrong",
+    "forecast_f2": "wrong"
+   },
+   "say": "not foreseen by any of 2 readers"
+  },
+  "Q09": {
+   "right": "20 to 40%",
+   "near": [
+    "40 to 60%"
+   ],
+   "est": 38.062000000000005,
+   "ci": [
+    27.512999999999998,
+    48.495
+   ],
+   "marks": {
+    "forecast_f1": "right",
+    "forecast_f2": "right"
+   },
+   "say": "foreseen by every reader: measured here, not discovered"
+  },
+  "Q10": {
+   "right": "over 80%",
+   "near": [],
+   "est": 85.295,
+   "ci": [
+    81.687,
+    88.423
+   ],
+   "marks": {
+    "forecast_f1": "wrong",
+    "forecast_f2": "wrong"
+   },
+   "say": "not foreseen by any of 2 readers"
+  },
+  "Q11": {
+   "right": "60 to 80%",
+   "near": [],
+   "est": 68.15299999999999,
+   "ci": [
+    62.824000000000005,
+    72.978
+   ],
+   "marks": {
+    "forecast_f1": "wrong",
+    "forecast_f2": "wrong"
+   },
+   "say": "not foreseen by any of 2 readers"
+  },
+  "Q12": {
+   "right": "slower",
+   "near": [],
+   "est": 0.6387,
+   "ci": [
+    0.5084,
+    0.8025
+   ],
+   "conclusion": "holds without any one and without the five strongest (below)",
+   "marks": {
+    "forecast_f1": "wrong",
+    "forecast_f2": "wrong"
+   },
+   "say": "not foreseen by any of 2 readers"
+  },
+  "Q13": {
+   "right": "60 to 80%",
+   "near": [],
+   "est": 75.833,
+   "ci": [
+    69.925,
+    79.955
+   ],
+   "marks": {
+    "forecast_f1": "wrong",
+    "forecast_f2": "wrong"
+   },
+   "say": "not foreseen by any of 2 readers"
+  },
+  "Q14": {
+   "right": "40 to 60%",
+   "near": [],
+   "est": 55.425999999999995,
+   "ci": [
+    52.943,
+    57.89
+   ],
+   "marks": {
+    "forecast_f1": "wrong",
+    "forecast_f2": "wrong"
+   },
+   "say": "not foreseen by any of 2 readers"
+  },
+  "Q15": {
+   "right": "20 to 40%",
+   "near": [
+    "40 to 60%"
+   ],
+   "est": 37.523,
+   "ci": [
+    33.491,
+    42.126000000000005
+   ],
+   "marks": {
+    "forecast_f1": "near",
+    "forecast_f2": "near"
+   },
+   "say": "not foreseen by any of 2 readers"
+  },
+  "Q16": {
+   "right": "after 7 days",
+   "near": [],
+   "est": -0.05411,
+   "ci": [
+    -0.05961,
+    -0.04863
+   ],
+   "conclusion": "holds without any one and without the five strongest (below)",
+   "marks": {
+    "forecast_f1": "right",
+    "forecast_f2": "right"
+   },
+   "say": "foreseen by every reader: measured here, not discovered"
+  },
+  "Q17": {
+   "right": "no clear change",
+   "near": [],
+   "est": -2.76,
+   "ci": [
+    -6.24,
+    0.71
+   ],
+   "conclusion": "turns on one repository (null value inside; without srbhr/Resume-Matcher below; 2 repositories do this)",
+   "marks": {
+    "forecast_f1": "right",
+    "forecast_f2": "right"
+   },
+   "say": "foreseen by every reader: measured here, not discovered"
+  }
+ },
+ "guessing": 4.3,
+ "always the middle option": {
+  "right": 5,
+  "near": 2,
+  "wrong": 10,
+  "cannot say": 0
+ },
+ "case": "B: part of it was known",
+ "the change over the five quarters": {
+  "foreseen by": [],
+  "may be called unexpected": true
+ }
+}

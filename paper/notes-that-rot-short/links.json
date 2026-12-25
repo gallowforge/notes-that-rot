@@ -1,0 +1,52 @@
+{
+ "https://arxiv.org/abs/2611.09802": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://arxiv.org/abs/2611.29916": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://arxiv.org/abs/2606.09090": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://doi.org/10.1007/s10664-023-10397-6": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "the DOI resolves"
+ },
+ "https://arxiv.org/abs/2609.11515": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://arxiv.org/abs/2611.40585": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://github.com/YawLabs/ctxlint": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://github.com/giacomo/agents-lint": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://doi.org/10.1145/3805760.3814922": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "the DOI resolves"
+ },
+ "https://github.com/gallowforge/notes-that-rot-protocol/releases/tag/v1.2": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ }
+}

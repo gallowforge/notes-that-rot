@@ -1,0 +1,341 @@
+{
+ "added": "25 December 2026, after the results were known, and after the blind recount had been read",
+ "factor_on_standard_errors": 1.07,
+ "cap": {
+  "study": {
+   "rule": "50 drawn from all statements of the kind, then those that were true when written",
+   "statements_left": 175910,
+   "H2d": {
+    "hazard_ratio_2.5_50_97.5": [
+     1.2239,
+     1.2965,
+     1.3578
+    ],
+    "lower_end": [
+     0.9795,
+     1.0402,
+     1.0883
+    ],
+    "upper_end": [
+     1.5142,
+     1.6173,
+     1.7015
+    ],
+    "draws": 200,
+    "draws_with_an_interval_above_1": 186,
+    "draws_with_an_interval_below_1": 0
+   },
+   "H3a": {
+    "hazard_ratio_2.5_50_97.5": [
+     1.3582,
+     1.4368,
+     1.5205
+    ],
+    "lower_end": [
+     1.0058,
+     1.0663,
+     1.1341
+    ],
+    "upper_end": [
+     1.8408,
+     1.9285,
+     2.0327
+    ],
+    "draws": 200,
+    "draws_with_an_interval_above_1": 195,
+    "draws_with_an_interval_below_1": 0
+   },
+   "H3b": {
+    "hazard_ratio_2.5_50_97.5": [
+     0.8451,
+     0.8794,
+     0.9155
+    ],
+    "lower_end": [
+     0.6846,
+     0.7142,
+     0.7445
+    ],
+    "upper_end": [
+     1.0435,
+     1.0825,
+     1.1274
+    ],
+    "draws": 200,
+    "draws_with_an_interval_above_1": 0,
+    "draws_with_an_interval_below_1": 0
+   },
+   "versions against paths": {
+    "hazard_ratio_2.5_50_97.5": [
+     7.1436,
+     7.359,
+     7.5455
+    ],
+    "lower_end": [
+     6.0753,
+     6.2522,
+     6.4149
+    ],
+    "upper_end": [
+     8.3997,
+     8.6591,
+     8.8957
+    ],
+    "draws": 200,
+    "draws_with_an_interval_above_1": 200,
+    "draws_with_an_interval_below_1": 0
+   }
+  },
+  "recount": {
+   "rule": "50 drawn from the statements that are analysed",
+   "statements_left": 165577,
+   "H2d": {
+    "hazard_ratio_2.5_50_97.5": [
+     1.2893,
+     1.3321,
+     1.3889
+    ],
+    "lower_end": [
+     1.0239,
+     1.0561,
+     1.0997
+    ],
+    "upper_end": [
+     1.628,
+     1.679,
+     1.7537
+    ],
+    "draws": 200,
+    "draws_with_an_interval_above_1": 199,
+    "draws_with_an_interval_below_1": 0
+   },
+   "H3a": {
+    "hazard_ratio_2.5_50_97.5": [
+     1.2857,
+     1.3517,
+     1.4071
+    ],
+    "lower_end": [
+     0.9548,
+     1.008,
+     1.0528
+    ],
+    "upper_end": [
+     1.7228,
+     1.8091,
+     1.8825
+    ],
+    "draws": 200,
+    "draws_with_an_interval_above_1": 121,
+    "draws_with_an_interval_below_1": 0
+   },
+   "H3b": {
+    "hazard_ratio_2.5_50_97.5": [
+     0.8132,
+     0.8406,
+     0.8716
+    ],
+    "lower_end": [
+     0.6647,
+     0.6871,
+     0.7122
+    ],
+    "upper_end": [
+     0.9951,
+     1.0288,
+     1.0672
+    ],
+    "draws": 200,
+    "draws_with_an_interval_above_1": 0,
+    "draws_with_an_interval_below_1": 11
+   },
+   "versions against paths": {
+    "hazard_ratio_2.5_50_97.5": [
+     6.8498,
+     6.9973,
+     7.1597
+    ],
+    "lower_end": [
+     5.8293,
+     5.9379,
+     6.0722
+    ],
+    "upper_end": [
+     8.0734,
+     8.245,
+     8.4403
+    ],
+    "draws": 200,
+    "draws_with_an_interval_above_1": 200,
+    "draws_with_an_interval_below_1": 0
+   }
+  }
+ },
+ "old statements": {
+  "path": {
+   "breaking_changes": 679,
+   "repositories": 210,
+   "share_left_stale": {
+    "2025Q4": 0.7921,
+    "2026Q1": 0.5369,
+    "2026Q2": 0.4833,
+    "2026Q3": 0.3559,
+    "2026Q4": 0.2619
+   },
+   "all": {
+    "points_per_quarter": -12.8,
+    "ci": [
+     -19.59,
+     -6.01
+    ],
+    "p": 0.00022
+   },
+   "inside repositories": {
+    "points_per_quarter": -1.54,
+    "ci": [
+     -15.29,
+     12.2
+    ],
+    "p": 0.82591
+   }
+  },
+  "command": {
+   "breaking_changes": 205,
+   "repositories": 87,
+   "share_left_stale": {
+    "2025Q4": 0.4767,
+    "2026Q1": 0.3793,
+    "2026Q2": 0.5385,
+    "2026Q3": 0.1389,
+    "2026Q4": 0.2667
+   },
+   "all": {
+    "points_per_quarter": -2.9,
+    "ci": [
+     -15.2,
+     9.4
+    ],
+    "p": 0.64404
+   },
+   "inside repositories": {
+    "points_per_quarter": -15.04,
+    "ci": [
+     -36.58,
+     6.5
+    ],
+    "p": 0.17122
+   }
+  },
+  "version": {
+   "breaking_changes": 121,
+   "repositories": 91,
+   "share_left_stale": {
+    "2025Q4": 0.7292,
+    "2026Q1": 0.7143,
+    "2026Q2": 0.5882,
+    "2026Q3": 0.6429,
+    "2026Q4": 0.5
+   },
+   "all": {
+    "points_per_quarter": -7.0,
+    "ci": [
+     -16.48,
+     2.48
+    ],
+    "p": 0.14766
+   },
+   "inside repositories": {
+    "points_per_quarter": -29.86,
+    "ci": [
+     -54.76,
+     -4.96
+    ],
+    "p": 0.01874
+   }
+  }
+ },
+ "fixed panel": {
+  "repositories": 679,
+  "path": {
+   "breaking_changes": 3575,
+   "repositories": 334,
+   "share_left_stale": {
+    "2025Q4": 0.5789,
+    "2026Q1": 0.4768,
+    "2026Q2": 0.3712,
+    "2026Q3": 0.3279,
+    "2026Q4": 0.1392
+   },
+   "all": {
+    "points_per_quarter": -10.98,
+    "ci": [
+     -15.19,
+     -6.78
+    ],
+    "p": 0.0
+   },
+   "inside repositories": {
+    "points_per_quarter": -6.09,
+    "ci": [
+     -11.79,
+     -0.39
+    ],
+    "p": 0.03638
+   }
+  },
+  "command": {
+   "breaking_changes": 482,
+   "repositories": 133,
+   "share_left_stale": {
+    "2025Q4": 0.3551,
+    "2026Q1": 0.6857,
+    "2026Q2": 0.4842,
+    "2026Q3": 0.2639,
+    "2026Q4": 0.1028
+   },
+   "all": {
+    "points_per_quarter": -6.81,
+    "ci": [
+     -12.52,
+     -1.09
+    ],
+    "p": 0.01958
+   },
+   "inside repositories": {
+    "points_per_quarter": 1.48,
+    "ci": [
+     -3.35,
+     6.32
+    ],
+    "p": 0.54812
+   }
+  },
+  "version": {
+   "breaking_changes": 310,
+   "repositories": 139,
+   "share_left_stale": {
+    "2025Q4": 0.7719,
+    "2026Q1": 0.7143,
+    "2026Q2": 0.6875,
+    "2026Q3": 0.6724,
+    "2026Q4": 0.2809
+   },
+   "all": {
+    "points_per_quarter": -10.89,
+    "ci": [
+     -15.19,
+     -6.59
+    ],
+    "p": 0.0
+   },
+   "inside repositories": {
+    "points_per_quarter": -13.97,
+    "ci": [
+     -19.03,
+     -8.92
+    ],
+    "p": 0.0
+   }
+  }
+ }
+}

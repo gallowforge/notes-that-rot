@@ -1,0 +1,121 @@
+item,grammar,is_claim,truth,elsewhere,confidence,note
+C001,1.1,yes,true,,high,
+C002,1.1,yes,false,no,high,No package.json at this commit defines check:impact.
+C003,1.1,yes,true,,high,
+C004,1.1,yes,true,,high,
+C005,1.1,no,,,high,2.1 case 8: the file is a stored copy of another project's note (hermes-agent) in a study corpus.
+C006,1.1,no,,,high,"2.1 case 3: the command runs inside a clone of adyen-sdk-automation, not in this repository."
+C007,1.1,yes,true,,low,"Named without extension, as Hoon libraries are; the file is desk/lib/negotiate.hoon, relative to the note's folder. The codebook does not cover references without an extension."
+C008,1.1,yes,true,,low,Named without extension (class name); the file is Query/Expressions/MongoExpression.cs next to the note. The codebook does not cover references without an extension.
+C009,1.1,no,,,high,2.1 case 3: URL route.
+C010,1.1,yes,false,no,high,Misspelt in the note; src/everything/package.json has start:streamableHttp.
+C011,1.1,yes,false,no,high,"posthog/test/ exists, the file does not exist at this commit."
+C012,1.1,yes,false,no,low,"Reads like the target design of a new project (pkg/ holds only client/ and tools/), but the note presents the tree as the present structure."
+C013,1.1,yes,true,,high,
+C014,1.1,no,,,high,"Describes the content of a skill in a mirrored repository, not a version this project uses (2.1 cases 6 and 8)."
+C015,1.1,yes,true,,low,Exists as Tinycast/Features/WindowManagement/; the note itself sets up Tinycast/Features/<Name>/ as the place of features.
+C016,1.1,no,,,high,2.1 case 3: the table column names files in the other repository PostHog/secrets.
+C017,1.1,yes,true,,high,
+C018,1.1,yes,true,,high,
+C019,1.1,yes,true,,high,
+C020,1.1,yes,true,,high,
+C021,1.1,yes,true,,high,
+C022,1.1,yes,true,,high,Root package.json has ^3.0.5; the admin packages run the root's vitest.
+C023,1.1,no,,,low,"The file is an adapter meant to be copied into other projects, and the note says ""if available""; read as not about this repository (2.1 case 8). scripts/popia_scan.py exists nowhere at this commit."
+C024,1.1,no,,,high,"File extensions, not a path."
+C025,1.1,no,,,high,The slash separates several targets (make deps / setup / setup-force); it is not a target.
+C026,1.1,no,,,high,2.1 case 6: external tool mypy.
+C027,1.1,yes,true,,low,Vendored copy of the compiler with its own manifest: engines.node >=20.11.0 in the same folder.
+C028,1.1,yes,true,,high,The tree stands under the heading Frontend (src/).
+C029,1.1,yes,true,,high,
+C030,1.1,no,,,high,"Part of a library description (kotlinx-coroutines-jdk8 bridge), not the Java version of the project."
+C031,1.1,no,,,high,2.1 case 8: mirrored copy of another project's note; only the note is stored here.
+C032,1.1,yes,false,no,low,.python-version pins 3.11 and pyproject.toml states no version; the pin is below the stated minimum. Read as a contradiction and not as a lower minimum (which would be cannot_tell).
+C033,1.1,no,,,high,Hypothetical newer server release used as an example.
+C034,1.1,no,,,high,"2.1 case 6: module of the Python standard library, in a synthetic trap file."
+C035,1.1,yes,false,no,high,"Only scripts/update-rpc-bindings.sh exists, under another name."
+C036,1.1,no,,,low,"2.1 case 7: ""use Go 1.21+ features"" tells which features may be used. Read as a minimum it would be false (go.mod says 1.25.5)."
+C037,1.1,no,,,low,"Codebook contradiction on generated files (2.1 case 4 against 3.1 generated_or_local): hack/tools is git-ignored and filled by .devcontainer/install-dependencies.sh, which the note tells to run first, but the note does not say it is uncommitted."
+C038,1.1,yes,true,,high,Relative link from the note's folder: src/core/service_config/GEMINI.md.
+C039,1.1,yes,true,,high,apps/web pins 14.2.35.
+C040,1.1,yes,true,,high,Glob; the folder holds 8 files that match.
+C041,1.1,no,,,high,"Next25 is the name of an event, not a version of Next.js."
+C042,1.1,yes,false,no,high,The folder is apps/labrinth.
+C043,1.1,yes,true,,high,
+C044,1.1,yes,true,,high,
+C045,1.1,yes,true,,low,"Bare file name; the same paragraph sets up features/usage/Usage.tsx, and the file is web/src/features/usage/UsageSections.tsx."
+C046,1.1,no,,,high,2.1 case 8: mirrored copy of another project's note.
+C047,1.1,yes,true,,low,app/ is frontend/apps/remark42/app; the note names apps/remark42 as the working directory of every script.
+C048,1.1,no,,,low,"turbo is an installed tool (devDependency) that pnpm runs, not a script of package.json; no script of that name exists. 2.1 case 6."
+C049,1.1,yes,true,,high,
+C050,1.1,yes,true,,high,The table is under Cql/ and the row names the project Elm: Cql/Elm/Elm.g.cs.
+C051,1.1,no,,,high,2.1 case 3: URL route.
+C052,1.1,yes,false,no,low,"Parts of the note are a plan, but the commands and the tree are shown as existing; only src/03_image_features.py exists."
+C053,1.1,no,,,high,Placeholders and run-time state.
+C054,1.1,no,,,high,2.1 case 4: the note says the file is git-ignored and local.
+C055,1.1,yes,true,,high,"Defined in checks.mk, which the Makefile includes."
+C056,1.1,yes,true,,high,
+C057,1.1,no,,,high,2.1 case 8: stored copy of another project's note in a study corpus.
+C058,1.1,yes,false,no,low,"Cargo.toml of the form's back end has axum 0.8; the same sentence also says ""axum 0.8"", probably a slip for another framework."
+C059,1.1,yes,true,,low,"The text is the glob *.tsx in the components folder of the tree, read by the program as "".tsx""; judged as the glob, which matches many files."
+C060,1.1,yes,true,,high,
+C061,1.1,no,,,high,2.1 case 3: package of a Go dependency.
+C062,1.1,yes,true,,high,
+C063,1.1,yes,true,,low,Named without extension and by its package path; the file is app/src/test/kotlin/com/slopus/happy/ui/layout/FontScaleLayoutTest.kt in the note's project. The codebook does not cover such short forms.
+C064,1.1,yes,false,no,high,composer.json has laravel/framework ^10.0.
+C065,1.1,no,,,high,Method names.
+C066,1.1,yes,true,,high,
+C067,1.1,yes,true,,high,
+C068,1.1,no,,,high,Share of a programming language in percent.
+C069,1.1,no,,,low,"""Entry point files like AGENTS.md"": names a kind of file as an example. No AGENTS.md exists at this commit."
+C070,1.1,yes,true,,low,"The note says ""when that file exists""; it exists."
+C071,1.1,yes,false,no,high,"packages/ai-safety/bff/go.mod says go 1.26.0, more than the stated minimum."
+C072,1.1,no,,,high,"A ceiling for class files, not the Java version in use."
+C073,1.1,unsure,,,low,"The note does not exist at this commit: the folder holds only docs/, and AGENTS.md was added on 2026-07-30 by 97e0d63c68da. The marked line cannot be read there."
+C074,1.1,yes,true,,high,
+C075,1.1,yes,true,,high,Link relative to the note's folder.
+C076,1.1,yes,true,,high,go/go.mod says 1.24.1.
+C077,1.1,no,,,high,2.1 case 8: stored copy of another project's note in a study corpus.
+C078,1.1,no,,,high,"Cut-off name of a document in a run-time workspace, not a script of the repository."
+C079,1.1,no,,,high,2.1 case 8: mirrored copy of another project's note.
+C080,1.1,no,,,high,"Word of the target's description, not a target."
+C081,1.1,yes,true,,high,
+C082,1.1,no,,,high,2.1 case 7: the version in which sync.OnceFunc appeared.
+C083,1.1,no,,,low,"Local SDK made by a build; the note says ""if available, otherwise use global dotnet"". Codebook contradiction on generated files: the note does not say it is uncommitted."
+C084,1.1,yes,true,,high,Relative to the note's folder.
+C085,1.1,yes,true,,high,
+C086,1.1,no,,,high,"Example of the path convention of the original repository (tools/llm-oneshot), stored here as input of a run."
+C087,1.1,yes,true,,high,
+C088,1.1,no,,,low,"Local worktrees made at run time, git-ignored. Codebook contradiction on generated files: the note does not say they are uncommitted."
+C089,1.1,yes,cannot_tell,,high,No manifest states the Bend version; only a step name of the CI workflow mentions 2.0.37.
+C090,1.1,yes,false,no,high,".ruby-version, which the Gemfile reads, says 3.4.7."
+C091,1.1,no,,,high,"2.1 case 4: output of the build (""emits"")."
+C092,1.1,no,,,high,Placeholder.
+C093,1.1,yes,true,,high,"Root package.json; the comment says ""from repo root""."
+C094,1.1,yes,true,,high,
+C095,1.1,yes,true,,high,
+C096,1.1,yes,false,no,high,global.json says 10.0.101.
+C097,1.1,yes,true,,high,
+C098,1.1,yes,false,no,high,
+C099,1.1,no,,,high,"The text is Lucide React v0.487.0, not React."
+C100,1.1,yes,true,,high,
+C101,1.1,yes,true,,high,
+C102,1.1,no,,,high,"Word of the target's description, not a target."
+C103,1.1,yes,true,,high,
+C104,1.1,yes,false,yes,low,"The section names no directory; the root has web:build and build:all, web/package.json has build. The note calls web/ the main development folder, but not at this place."
+C105,1.1,no,,,high,CSS selector.
+C106,1.1,yes,true,,high,Relative to the note's folder.
+C107,1.1,no,,,high,Placeholder.
+C108,1.1,yes,cannot_tell,,low,A tool one test needs; no manifest in the repository states a Python version.
+C109,1.1,no,,,high,"Word of the target's description, not a target."
+C110,1.1,no,,,high,Naming pattern.
+C111,1.1,no,,,low,2.1 case 7: the version from which Just has the escape sequences. Read as a requirement it would be cannot_tell (no manifest states a version of Just).
+C112,1.1,yes,false,no,high,"pyproject.toml requires >=0.24.0, more than the stated minimum."
+C113,1.1,no,,,high,Name of a GitHub action in another repository.
+C114,1.1,no,,,low,"Runtime of the oldest supported Typora, not the version the project uses; the note asks for Node >= 22 for its commands."
+C115,1.1,yes,true,,high,
+C116,1.1,no,,,high,2.1 case 8: mirrored copy of another project's note.
+C117,1.1,yes,true,,high,
+C118,1.1,yes,true,,low,Said in passing about the installer; pyproject.toml has requires-python >=3.10.
+C119,1.1,yes,true,,low,"No manifest states Solr; compose.yaml runs solr:9.9.0, the service the note speaks of (amendment 1)."
+C120,1.1,no,,,high,"Cut-off name of a document in a run-time workspace, not a script of the repository."

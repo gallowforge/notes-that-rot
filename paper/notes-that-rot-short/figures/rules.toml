@@ -1,0 +1,16 @@
+kind = "trade"
+print = "page"
+data = "derived/rules.json"
+title = "A check every 7 days misses some stale paths; one after a change is cheaper by project, not by use"
+holds = "ttl7.path.missed.use.lo > 0 and ttl7.path.missed.repo.lo > 0 and h4.cohort.hi > 0 and h4.fresh.lo > 0 and h4.repo.cohort.hi < 0 and h4.repo.fresh.hi < 0"
+subtitle = "When a path in the notes is checked again: what each rule costs, and which share of the uses of stale paths it lets through"
+note = "Both samples together. By use the two differ: the price of a check after a change, less that of one every 7 days, is {{h4.cohort}} checks in the first and {{h4.fresh}} in the second. A use is a later commit while the path is in the notes. By use each use counts the same, by project each project. “After a change”: the notes were edited, or a file that the path names, or one in a folder that it names, was added, deleted or renamed. “After 7 days”: at the first use when the last check is older than that. Shorter bars are better, on both sides. Hollow bars: a rule that another one beats on both counts. Thin lines: 95% intervals over projects. “Never” and “after a change” have none, because they miss everything and nothing by construction. What the program itself misses is not in the picture."
+alt = "Two panels. Counted by use, a check after 90 days, 30 days and 7 days lets fewer and fewer stale uses through, {{ttl7.path.missed.use}} with 7 days at {{ttl7.path.checks.use}} checks per 100 uses; a check after a change lets none through at {{trigger.path.checks.use}}. Counted by project, 7 days lets {{ttl7.path.missed.repo}} through at {{ttl7.path.checks.repo}} checks, and a check after a change none at {{trigger.path.checks.repo}}."
+
+[typed]
+"95%" = "level of the intervals"
+"7 days" = "parameter of a rule"
+"30 days" = "parameter of a rule"
+"90 days" = "parameter of a rule"
+"7 days”" = "parameter of a rule"
+"100 uses" = "unit of the axis"

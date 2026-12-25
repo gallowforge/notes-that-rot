@@ -1,0 +1,2 @@
+item,answer,how,confidence,note
+K164,still_wrong,,low,"file removed; notes now name bazel/crates/oak_crate_specs.MODULE.bazel which is not in files.txt; successor is MODULE.bazel per commit message, so a careful reader could read it as put_right new_place"

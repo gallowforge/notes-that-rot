@@ -1,0 +1,581 @@
+{
+ "added": "25 December 2026, after the results were known",
+ "choices": {
+  "main": {
+   "agent/path": {
+    "projects": 3529,
+    "true_when_written": 199113,
+    "gone_stale": 4619
+   },
+   "agent/command": {
+    "projects": 2613,
+    "true_when_written": 30950,
+    "gone_stale": 492
+   },
+   "agent/version": {
+    "projects": 1315,
+    "true_when_written": 4159,
+    "gone_stale": 583
+   },
+   "doc/path": {
+    "projects": 2290,
+    "true_when_written": 39339,
+    "gone_stale": 941
+   },
+   "doc/command": {
+    "projects": 1333,
+    "true_when_written": 8145,
+    "gone_stale": 159
+   },
+   "doc/version": {
+    "projects": 705,
+    "true_when_written": 1581,
+    "gone_stale": 107
+   }
+  },
+  "S1": {
+   "agent/path": {
+    "projects": 3529,
+    "true_when_written": 80204,
+    "gone_stale": 1650
+   },
+   "agent/command": {
+    "projects": 2613,
+    "true_when_written": 26424,
+    "gone_stale": 415
+   },
+   "agent/version": {
+    "projects": 1315,
+    "true_when_written": 4062,
+    "gone_stale": 581
+   },
+   "doc/path": {
+    "projects": 2286,
+    "true_when_written": 25668,
+    "gone_stale": 496
+   },
+   "doc/command": {
+    "projects": 1333,
+    "true_when_written": 7965,
+    "gone_stale": 152
+   },
+   "doc/version": {
+    "projects": 705,
+    "true_when_written": 1581,
+    "gone_stale": 107
+   }
+  },
+  "S2a": {
+   "agent/path": {
+    "projects": 1783,
+    "true_when_written": 100622,
+    "gone_stale": 1940
+   },
+   "agent/command": {
+    "projects": 1407,
+    "true_when_written": 18513,
+    "gone_stale": 271
+   },
+   "agent/version": {
+    "projects": 718,
+    "true_when_written": 2383,
+    "gone_stale": 428
+   },
+   "doc/path": {
+    "projects": 1100,
+    "true_when_written": 12675,
+    "gone_stale": 262
+   },
+   "doc/command": {
+    "projects": 601,
+    "true_when_written": 3317,
+    "gone_stale": 58
+   },
+   "doc/version": {
+    "projects": 331,
+    "true_when_written": 717,
+    "gone_stale": 62
+   }
+  },
+  "S2b": {
+   "agent/path": {
+    "projects": 1746,
+    "true_when_written": 98491,
+    "gone_stale": 2679
+   },
+   "agent/command": {
+    "projects": 1206,
+    "true_when_written": 12437,
+    "gone_stale": 221
+   },
+   "agent/version": {
+    "projects": 597,
+    "true_when_written": 1776,
+    "gone_stale": 155
+   },
+   "doc/path": {
+    "projects": 1190,
+    "true_when_written": 26664,
+    "gone_stale": 679
+   },
+   "doc/command": {
+    "projects": 732,
+    "true_when_written": 4828,
+    "gone_stale": 101
+   },
+   "doc/version": {
+    "projects": 374,
+    "true_when_written": 864,
+    "gone_stale": 45
+   }
+  },
+  "S2c": {
+   "agent/path": {
+    "projects": 4196,
+    "true_when_written": 240046,
+    "gone_stale": 5419
+   },
+   "agent/command": {
+    "projects": 3130,
+    "true_when_written": 37202,
+    "gone_stale": 613
+   },
+   "agent/version": {
+    "projects": 1597,
+    "true_when_written": 5083,
+    "gone_stale": 756
+   },
+   "doc/path": {
+    "projects": 2713,
+    "true_when_written": 46019,
+    "gone_stale": 1130
+   },
+   "doc/command": {
+    "projects": 1574,
+    "true_when_written": 9374,
+    "gone_stale": 173
+   },
+   "doc/version": {
+    "projects": 832,
+    "true_when_written": 1851,
+    "gone_stale": 131
+   }
+  },
+  "S3a": {
+   "agent/path": {
+    "projects": 3499,
+    "true_when_written": 198320,
+    "gone_stale": 4593
+   },
+   "agent/command": {
+    "projects": 2593,
+    "true_when_written": 30821,
+    "gone_stale": 491
+   },
+   "agent/version": {
+    "projects": 1304,
+    "true_when_written": 4111,
+    "gone_stale": 575
+   },
+   "doc/path": {
+    "projects": 2267,
+    "true_when_written": 39235,
+    "gone_stale": 941
+   },
+   "doc/command": {
+    "projects": 1319,
+    "true_when_written": 8114,
+    "gone_stale": 159
+   },
+   "doc/version": {
+    "projects": 696,
+    "true_when_written": 1565,
+    "gone_stale": 105
+   }
+  },
+  "S3b": {
+   "agent/path": {
+    "projects": 3546,
+    "true_when_written": 199795,
+    "gone_stale": 4627
+   },
+   "agent/command": {
+    "projects": 2626,
+    "true_when_written": 31041,
+    "gone_stale": 492
+   },
+   "agent/version": {
+    "projects": 1323,
+    "true_when_written": 4213,
+    "gone_stale": 592
+   },
+   "doc/path": {
+    "projects": 2300,
+    "true_when_written": 39595,
+    "gone_stale": 944
+   },
+   "doc/command": {
+    "projects": 1341,
+    "true_when_written": 8189,
+    "gone_stale": 161
+   },
+   "doc/version": {
+    "projects": 710,
+    "true_when_written": 1591,
+    "gone_stale": 107
+   }
+  },
+  "S3c": {
+   "agent/path": {
+    "projects": 3652,
+    "true_when_written": 203355,
+    "gone_stale": 4676
+   },
+   "agent/command": {
+    "projects": 2704,
+    "true_when_written": 31763,
+    "gone_stale": 498
+   },
+   "agent/version": {
+    "projects": 1344,
+    "true_when_written": 4292,
+    "gone_stale": 602
+   },
+   "doc/path": {
+    "projects": 2354,
+    "true_when_written": 40405,
+    "gone_stale": 958
+   },
+   "doc/command": {
+    "projects": 1372,
+    "true_when_written": 8378,
+    "gone_stale": 166
+   },
+   "doc/version": {
+    "projects": 732,
+    "true_when_written": 1642,
+    "gone_stale": 113
+   }
+  },
+  "S5a": {
+   "agent/path": {
+    "projects": 3529,
+    "true_when_written": 199113,
+    "gone_stale": 5249
+   },
+   "agent/command": {
+    "projects": 2613,
+    "true_when_written": 30950,
+    "gone_stale": 614
+   },
+   "agent/version": {
+    "projects": 1315,
+    "true_when_written": 4159,
+    "gone_stale": 662
+   },
+   "doc/path": {
+    "projects": 2290,
+    "true_when_written": 39339,
+    "gone_stale": 1015
+   },
+   "doc/command": {
+    "projects": 1333,
+    "true_when_written": 8145,
+    "gone_stale": 183
+   },
+   "doc/version": {
+    "projects": 705,
+    "true_when_written": 1581,
+    "gone_stale": 121
+   }
+  },
+  "S5b": {
+   "agent/path": {
+    "projects": 3529,
+    "true_when_written": 199113,
+    "gone_stale": 4619
+   },
+   "agent/command": {
+    "projects": 2613,
+    "true_when_written": 30950,
+    "gone_stale": 492
+   },
+   "agent/version": {
+    "projects": 1315,
+    "true_when_written": 4159,
+    "gone_stale": 583
+   },
+   "doc/path": {
+    "projects": 2290,
+    "true_when_written": 39339,
+    "gone_stale": 941
+   },
+   "doc/command": {
+    "projects": 1333,
+    "true_when_written": 8145,
+    "gone_stale": 159
+   },
+   "doc/version": {
+    "projects": 705,
+    "true_when_written": 1581,
+    "gone_stale": 107
+   }
+  },
+  "S6": {
+   "agent/path": {
+    "projects": 3483,
+    "true_when_written": 141929,
+    "gone_stale": 3337
+   },
+   "agent/command": {
+    "projects": 2539,
+    "true_when_written": 26676,
+    "gone_stale": 420
+   },
+   "agent/version": {
+    "projects": 1315,
+    "true_when_written": 4159,
+    "gone_stale": 583
+   },
+   "doc/path": {
+    "projects": 2248,
+    "true_when_written": 34581,
+    "gone_stale": 825
+   },
+   "doc/command": {
+    "projects": 1260,
+    "true_when_written": 7120,
+    "gone_stale": 136
+   },
+   "doc/version": {
+    "projects": 705,
+    "true_when_written": 1581,
+    "gone_stale": 107
+   }
+  },
+  "S7": {
+   "agent/path": {
+    "projects": 3519,
+    "true_when_written": 178069,
+    "gone_stale": 3568
+   },
+   "agent/command": {
+    "projects": 2613,
+    "true_when_written": 30950,
+    "gone_stale": 492
+   },
+   "agent/version": {
+    "projects": 1315,
+    "true_when_written": 4159,
+    "gone_stale": 583
+   },
+   "doc/path": {
+    "projects": 2278,
+    "true_when_written": 35593,
+    "gone_stale": 752
+   },
+   "doc/command": {
+    "projects": 1333,
+    "true_when_written": 8145,
+    "gone_stale": 159
+   },
+   "doc/version": {
+    "projects": 705,
+    "true_when_written": 1581,
+    "gone_stale": 107
+   }
+  },
+  "S8": {
+   "agent/path": {
+    "projects": 3529,
+    "true_when_written": 199113,
+    "gone_stale": 4619
+   },
+   "agent/command": {
+    "projects": 2613,
+    "true_when_written": 30950,
+    "gone_stale": 492
+   },
+   "agent/version": {
+    "projects": 1315,
+    "true_when_written": 4159,
+    "gone_stale": 583
+   },
+   "doc/path": {
+    "projects": 3306,
+    "true_when_written": 66953,
+    "gone_stale": 1524
+   },
+   "doc/command": {
+    "projects": 2187,
+    "true_when_written": 15324,
+    "gone_stale": 244
+   },
+   "doc/version": {
+    "projects": 1012,
+    "true_when_written": 2421,
+    "gone_stale": 195
+   }
+  },
+  "S9": {
+   "agent/path": {
+    "projects": 2852,
+    "true_when_written": 176716,
+    "gone_stale": 4320
+   },
+   "agent/command": {
+    "projects": 2193,
+    "true_when_written": 28193,
+    "gone_stale": 467
+   },
+   "agent/version": {
+    "projects": 1130,
+    "true_when_written": 3751,
+    "gone_stale": 569
+   },
+   "doc/path": {
+    "projects": 1923,
+    "true_when_written": 33270,
+    "gone_stale": 889
+   },
+   "doc/command": {
+    "projects": 1124,
+    "true_when_written": 7020,
+    "gone_stale": 143
+   },
+   "doc/version": {
+    "projects": 617,
+    "true_when_written": 1404,
+    "gone_stale": 102
+   }
+  },
+  "S10": {
+   "agent/path": {
+    "projects": 3463,
+    "true_when_written": 193331,
+    "gone_stale": 4518
+   },
+   "agent/command": {
+    "projects": 2550,
+    "true_when_written": 29979,
+    "gone_stale": 475
+   },
+   "agent/version": {
+    "projects": 1286,
+    "true_when_written": 4062,
+    "gone_stale": 570
+   },
+   "doc/path": {
+    "projects": 2237,
+    "true_when_written": 38733,
+    "gone_stale": 927
+   },
+   "doc/command": {
+    "projects": 1310,
+    "true_when_written": 8022,
+    "gone_stale": 159
+   },
+   "doc/version": {
+    "projects": 692,
+    "true_when_written": 1547,
+    "gone_stale": 104
+   }
+  },
+  "S14": {
+   "agent/path": {
+    "projects": 3493,
+    "true_when_written": 176945,
+    "gone_stale": 3768
+   },
+   "agent/command": {
+    "projects": 2553,
+    "true_when_written": 28028,
+    "gone_stale": 406
+   },
+   "agent/version": {
+    "projects": 1254,
+    "true_when_written": 3735,
+    "gone_stale": 503
+   },
+   "doc/path": {
+    "projects": 2290,
+    "true_when_written": 39339,
+    "gone_stale": 941
+   },
+   "doc/command": {
+    "projects": 1333,
+    "true_when_written": 8145,
+    "gone_stale": 159
+   },
+   "doc/version": {
+    "projects": 705,
+    "true_when_written": 1581,
+    "gone_stale": 107
+   }
+  },
+  "S15": {
+   "agent/path": {
+    "projects": 3529,
+    "true_when_written": 199113,
+    "gone_stale": 4619
+   },
+   "agent/command": {
+    "projects": 2613,
+    "true_when_written": 30950,
+    "gone_stale": 492
+   },
+   "agent/version": {
+    "projects": 1315,
+    "true_when_written": 4159,
+    "gone_stale": 583
+   },
+   "doc/path": {
+    "projects": 2290,
+    "true_when_written": 39339,
+    "gone_stale": 941
+   },
+   "doc/command": {
+    "projects": 1333,
+    "true_when_written": 8145,
+    "gone_stale": 159
+   },
+   "doc/version": {
+    "projects": 705,
+    "true_when_written": 1581,
+    "gone_stale": 107
+   }
+  },
+  "S16": {
+   "agent/path": {
+    "projects": 3529,
+    "true_when_written": 199113,
+    "gone_stale": 5607
+   },
+   "agent/command": {
+    "projects": 2613,
+    "true_when_written": 30950,
+    "gone_stale": 666
+   },
+   "agent/version": {
+    "projects": 1315,
+    "true_when_written": 4159,
+    "gone_stale": 583
+   },
+   "doc/path": {
+    "projects": 2290,
+    "true_when_written": 39339,
+    "gone_stale": 1030
+   },
+   "doc/command": {
+    "projects": 1333,
+    "true_when_written": 8145,
+    "gone_stale": 194
+   },
+   "doc/version": {
+    "projects": 705,
+    "true_when_written": 1581,
+    "gone_stale": 107
+   }
+  }
+ }
+}

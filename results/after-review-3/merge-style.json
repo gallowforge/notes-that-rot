@@ -1,0 +1,1011 @@
+{
+ "added": "added on 25 December 2026, after the results were known, in answer to a review (LOOKS-AFTER-REVIEW-3.md)",
+ "both": {
+  "statements": 13392,
+  "statements_whose_commit_is_gone": 0,
+  "commits": 4476,
+  "commits_gone": 0,
+  "mix_of_statements": {
+   "2025Q4": {
+    "direct": 0.4747,
+    "numbered": 0.3258,
+    "merge": 0.1994
+   },
+   "2026Q1": {
+    "direct": 0.4643,
+    "numbered": 0.3075,
+    "merge": 0.2282
+   },
+   "2026Q2": {
+    "direct": 0.4095,
+    "numbered": 0.3837,
+    "merge": 0.2068
+   },
+   "2026Q3": {
+    "direct": 0.4636,
+    "numbered": 0.3145,
+    "merge": 0.2218
+   },
+   "2026Q4": {
+    "direct": 0.2249,
+    "numbered": 0.5201,
+    "merge": 0.2549
+   }
+  },
+  "mix_of_commits": {
+   "2025Q4": {
+    "merge": 62,
+    "numbered": 110,
+    "direct": 138
+   },
+   "2026Q1": {
+    "merge": 153,
+    "numbered": 299,
+    "direct": 330
+   },
+   "2026Q2": {
+    "numbered": 366,
+    "direct": 332,
+    "merge": 207
+   },
+   "2026Q3": {
+    "numbered": 442,
+    "direct": 403,
+    "merge": 202
+   },
+   "2026Q4": {
+    "numbered": 769,
+    "direct": 365,
+    "merge": 298
+   }
+  },
+  "all": {
+   "by_quarter": {
+    "2025Q4": {
+     "n": 712,
+     "projects": 183,
+     "corrected": 0.3806
+    },
+    "2026Q1": {
+     "n": 2309,
+     "projects": 391,
+     "corrected": 0.4959
+    },
+    "2026Q2": {
+     "n": 2630,
+     "projects": 480,
+     "corrected": 0.551
+    },
+    "2026Q3": {
+     "n": 3246,
+     "projects": 516,
+     "corrected": 0.7067
+    },
+    "2026Q4": {
+     "n": 4495,
+     "projects": 621,
+     "corrected": 0.8529
+    }
+   },
+   "slopes": {
+    "n": 13392,
+    "projects": 1384,
+    "fitted": true,
+    "all projects": {
+     "points_per_quarter": 12.53,
+     "ci": [
+      10.17,
+      14.9
+     ],
+     "p": 0.0
+    },
+    "inside projects": {
+     "points_per_quarter": 11.76,
+     "ci": [
+      7.16,
+      16.35
+     ],
+     "p": 0.0
+    }
+   }
+  },
+  "within": {
+   "direct": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 338,
+      "projects": 78,
+      "corrected": 0.3787
+     },
+     "2026Q1": {
+      "n": 1072,
+      "projects": 156,
+      "corrected": 0.3218
+     },
+     "2026Q2": {
+      "n": 1077,
+      "projects": 175,
+      "corrected": 0.5153
+     },
+     "2026Q3": {
+      "n": 1505,
+      "projects": 200,
+      "corrected": 0.6213
+     },
+     "2026Q4": {
+      "n": 1011,
+      "projects": 199,
+      "corrected": 0.7557
+     }
+    },
+    "slopes": {
+     "n": 5003,
+     "projects": 597,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 11.87,
+      "ci": [
+       7.96,
+       15.78
+      ],
+      "p": 0.0
+     },
+     "inside projects": {
+      "points_per_quarter": 8.06,
+      "ci": [
+       -1.11,
+       17.23
+      ],
+      "p": 0.08493
+     }
+    }
+   },
+   "numbered": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 232,
+      "projects": 78,
+      "corrected": 0.444
+     },
+     "2026Q1": {
+      "n": 710,
+      "projects": 186,
+      "corrected": 0.607
+     },
+     "2026Q2": {
+      "n": 1009,
+      "projects": 215,
+      "corrected": 0.5639
+     },
+     "2026Q3": {
+      "n": 1021,
+      "projects": 249,
+      "corrected": 0.7444
+     },
+     "2026Q4": {
+      "n": 2338,
+      "projects": 306,
+      "corrected": 0.8661
+     }
+    },
+    "slopes": {
+     "n": 5310,
+     "projects": 675,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 10.75,
+      "ci": [
+       8.16,
+       13.34
+      ],
+      "p": 0.0
+     },
+     "inside projects": {
+      "points_per_quarter": 10.37,
+      "ci": [
+       6.11,
+       14.64
+      ],
+      "p": 0.0
+     }
+    }
+   },
+   "merge": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 142,
+      "projects": 46,
+      "corrected": 0.2817
+     },
+     "2026Q1": {
+      "n": 527,
+      "projects": 89,
+      "corrected": 0.7002
+     },
+     "2026Q2": {
+      "n": 544,
+      "projects": 136,
+      "corrected": 0.5974
+     },
+     "2026Q3": {
+      "n": 720,
+      "projects": 124,
+      "corrected": 0.8319
+     },
+     "2026Q4": {
+      "n": 1146,
+      "projects": 188,
+      "corrected": 0.9119
+     }
+    },
+    "slopes": {
+     "n": 3079,
+     "projects": 422,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 12.33,
+      "ci": [
+       8.13,
+       16.54
+      ],
+      "p": 0.0
+     },
+     "inside projects": {
+      "points_per_quarter": 10.74,
+      "ci": [
+       1.12,
+       20.36
+      ],
+      "p": 0.02869
+     }
+    }
+   },
+   "direct, and no merged pull request": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 312,
+      "projects": 66,
+      "corrected": 0.375
+     },
+     "2026Q1": {
+      "n": 990,
+      "projects": 133,
+      "corrected": 0.3051
+     },
+     "2026Q2": {
+      "n": 904,
+      "projects": 150,
+      "corrected": 0.5022
+     },
+     "2026Q3": {
+      "n": 1361,
+      "projects": 170,
+      "corrected": 0.601
+     },
+     "2026Q4": {
+      "n": 752,
+      "projects": 161,
+      "corrected": 0.7247
+     }
+    },
+    "slopes": {
+     "n": 4319,
+     "projects": 502,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 11.32,
+      "ci": [
+       6.96,
+       15.69
+      ],
+      "p": 0.0
+     },
+     "inside projects": {
+      "points_per_quarter": 7.3,
+      "ci": [
+       -2.49,
+       17.1
+      ],
+      "p": 0.14402
+     }
+    }
+   }
+  },
+  "with_indicators_for_the_style": {
+   "all projects": {
+    "points_per_quarter": 11.68,
+    "ci": [
+     9.39,
+     13.96
+    ]
+   },
+   "inside projects": {
+    "points_per_quarter": 10.61,
+    "ci": [
+     5.96,
+     15.26
+    ]
+   }
+  },
+  "share_if_the_mix_had_stayed": {
+   "2025Q4": 0.3806,
+   "2026Q1": 0.4901,
+   "2026Q2": 0.5475,
+   "2026Q3": 0.7033,
+   "2026Q4": 0.8227
+  },
+  "outcome": "weakened"
+ },
+ "cohort": {
+  "statements": 5829,
+  "statements_whose_commit_is_gone": 0,
+  "commits": 2254,
+  "commits_gone": 0,
+  "mix_of_statements": {
+   "2025Q4": {
+    "direct": 0.3648,
+    "numbered": 0.4541,
+    "merge": 0.1811
+   },
+   "2026Q1": {
+    "direct": 0.3196,
+    "numbered": 0.4134,
+    "merge": 0.267
+   },
+   "2026Q2": {
+    "direct": 0.2927,
+    "numbered": 0.5138,
+    "merge": 0.1934
+   },
+   "2026Q3": {
+    "direct": 0.3053,
+    "numbered": 0.5395,
+    "merge": 0.1552
+   },
+   "2026Q4": {
+    "direct": 0.1338,
+    "numbered": 0.6506,
+    "merge": 0.2156
+   }
+  },
+  "mix_of_commits": {
+   "2025Q4": {
+    "merge": 38,
+    "direct": 66,
+    "numbered": 78
+   },
+   "2026Q1": {
+    "merge": 83,
+    "numbered": 206,
+    "direct": 154
+   },
+   "2026Q2": {
+    "numbered": 224,
+    "direct": 124,
+    "merge": 97
+   },
+   "2026Q3": {
+    "numbered": 266,
+    "direct": 148,
+    "merge": 76
+   },
+   "2026Q4": {
+    "numbered": 442,
+    "direct": 121,
+    "merge": 131
+   }
+  },
+  "all": {
+   "by_quarter": {
+    "2025Q4": {
+     "n": 381,
+     "projects": 120,
+     "corrected": 0.4409
+    },
+    "2026Q1": {
+     "n": 1045,
+     "projects": 241,
+     "corrected": 0.5522
+    },
+    "2026Q2": {
+     "n": 1158,
+     "projects": 258,
+     "corrected": 0.601
+    },
+    "2026Q3": {
+     "n": 1153,
+     "projects": 267,
+     "corrected": 0.693
+    },
+    "2026Q4": {
+     "n": 2092,
+     "projects": 306,
+     "corrected": 0.8556
+    }
+   },
+   "slopes": {
+    "n": 5829,
+    "projects": 737,
+    "fitted": true,
+    "all projects": {
+     "points_per_quarter": 10.78,
+     "ci": [
+      7.5,
+      14.06
+     ],
+     "p": 0.0
+    },
+    "inside projects": {
+     "points_per_quarter": 7.48,
+     "ci": [
+      2.17,
+      12.8
+     ],
+     "p": 0.0058
+    }
+   }
+  },
+  "within": {
+   "direct": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 139,
+      "projects": 42,
+      "corrected": 0.5252
+     },
+     "2026Q1": {
+      "n": 334,
+      "projects": 73,
+      "corrected": 0.3683
+     },
+     "2026Q2": {
+      "n": 339,
+      "projects": 66,
+      "corrected": 0.6401
+     },
+     "2026Q3": {
+      "n": 352,
+      "projects": 69,
+      "corrected": 0.5852
+     },
+     "2026Q4": {
+      "n": 280,
+      "projects": 66,
+      "corrected": 0.7607
+     }
+    },
+    "slopes": {
+     "n": 1444,
+     "projects": 238,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 7.39,
+      "ci": [
+       0.8,
+       13.98
+      ],
+      "p": 0.02788
+     },
+     "inside projects": {
+      "points_per_quarter": 3.43,
+      "ci": [
+       -5.41,
+       12.27
+      ],
+      "p": 0.44669
+     }
+    }
+   },
+   "numbered": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 173,
+      "projects": 58,
+      "corrected": 0.4451
+     },
+     "2026Q1": {
+      "n": 432,
+      "projects": 132,
+      "corrected": 0.5324
+     },
+     "2026Q2": {
+      "n": 595,
+      "projects": 140,
+      "corrected": 0.5882
+     },
+     "2026Q3": {
+      "n": 622,
+      "projects": 156,
+      "corrected": 0.7074
+     },
+     "2026Q4": {
+      "n": 1361,
+      "projects": 183,
+      "corrected": 0.8714
+     }
+    },
+    "slopes": {
+     "n": 3183,
+     "projects": 422,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 11.87,
+      "ci": [
+       8.6,
+       15.15
+      ],
+      "p": 0.0
+     },
+     "inside projects": {
+      "points_per_quarter": 9.45,
+      "ci": [
+       4.48,
+       14.41
+      ],
+      "p": 0.00019
+     }
+    }
+   },
+   "merge": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 69,
+      "projects": 30,
+      "corrected": 0.2609
+     },
+     "2026Q1": {
+      "n": 279,
+      "projects": 50,
+      "corrected": 0.8029
+     },
+     "2026Q2": {
+      "n": 224,
+      "projects": 70,
+      "corrected": 0.5759
+     },
+     "2026Q3": {
+      "n": 179,
+      "projects": 62,
+      "corrected": 0.8547
+     },
+     "2026Q4": {
+      "n": 451,
+      "projects": 90,
+      "corrected": 0.867
+     }
+    },
+    "slopes": {
+     "n": 1202,
+     "projects": 212,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 9.61,
+      "ci": [
+       3.67,
+       15.55
+      ],
+      "p": 0.00151
+     },
+     "inside projects": {
+      "points_per_quarter": 3.92,
+      "ci": [
+       -9.67,
+       17.52
+      ],
+      "p": 0.57155
+     }
+    }
+   },
+   "direct, and no merged pull request": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 114,
+      "projects": 31,
+      "corrected": 0.5439
+     },
+     "2026Q1": {
+      "n": 305,
+      "projects": 56,
+      "corrected": 0.3836
+     },
+     "2026Q2": {
+      "n": 212,
+      "projects": 50,
+      "corrected": 0.5896
+     },
+     "2026Q3": {
+      "n": 278,
+      "projects": 52,
+      "corrected": 0.5324
+     },
+     "2026Q4": {
+      "n": 190,
+      "projects": 46,
+      "corrected": 0.7263
+     }
+    },
+    "slopes": {
+     "n": 1099,
+     "projects": 182,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 5.34,
+      "ci": [
+       -2.19,
+       12.87
+      ],
+      "p": 0.16457
+     },
+     "inside projects": {
+      "points_per_quarter": 1.44,
+      "ci": [
+       -6.26,
+       9.14
+      ],
+      "p": 0.71393
+     }
+    }
+   }
+  },
+  "with_indicators_for_the_style": {
+   "all projects": {
+    "points_per_quarter": 10.32,
+    "ci": [
+     6.93,
+     13.71
+    ]
+   },
+   "inside projects": {
+    "points_per_quarter": 7.17,
+    "ci": [
+     1.59,
+     12.76
+    ]
+   }
+  },
+  "share_if_the_mix_had_stayed": {
+   "2025Q4": 0.441,
+   "2026Q1": 0.5215,
+   "2026Q2": 0.6049,
+   "2026Q3": 0.6895,
+   "2026Q4": 0.8302
+  },
+  "outcome": "weakened"
+ },
+ "fresh": {
+  "statements": 7563,
+  "statements_whose_commit_is_gone": 0,
+  "commits": 2222,
+  "commits_gone": 0,
+  "mix_of_statements": {
+   "2025Q4": {
+    "direct": 0.6012,
+    "numbered": 0.1782,
+    "merge": 0.2205
+   },
+   "2026Q1": {
+    "direct": 0.5839,
+    "numbered": 0.2199,
+    "merge": 0.1962
+   },
+   "2026Q2": {
+    "direct": 0.5014,
+    "numbered": 0.2812,
+    "merge": 0.2174
+   },
+   "2026Q3": {
+    "direct": 0.5509,
+    "numbered": 0.1906,
+    "merge": 0.2585
+   },
+   "2026Q4": {
+    "direct": 0.3042,
+    "numbered": 0.4066,
+    "merge": 0.2892
+   }
+  },
+  "mix_of_commits": {
+   "2025Q4": {
+    "numbered": 32,
+    "merge": 24,
+    "direct": 72
+   },
+   "2026Q1": {
+    "direct": 176,
+    "merge": 70,
+    "numbered": 93
+   },
+   "2026Q2": {
+    "merge": 110,
+    "numbered": 142,
+    "direct": 208
+   },
+   "2026Q3": {
+    "direct": 255,
+    "numbered": 176,
+    "merge": 126
+   },
+   "2026Q4": {
+    "numbered": 327,
+    "direct": 244,
+    "merge": 167
+   }
+  },
+  "all": {
+   "by_quarter": {
+    "2025Q4": {
+     "n": 331,
+     "projects": 63,
+     "corrected": 0.3112
+    },
+    "2026Q1": {
+     "n": 1264,
+     "projects": 150,
+     "corrected": 0.4494
+    },
+    "2026Q2": {
+     "n": 1472,
+     "projects": 222,
+     "corrected": 0.5115
+    },
+    "2026Q3": {
+     "n": 2093,
+     "projects": 249,
+     "corrected": 0.7143
+    },
+    "2026Q4": {
+     "n": 2403,
+     "projects": 315,
+     "corrected": 0.8506
+    }
+   },
+   "slopes": {
+    "n": 7563,
+    "projects": 647,
+    "fitted": true,
+    "all projects": {
+     "points_per_quarter": 14.22,
+     "ci": [
+      11.47,
+      16.98
+     ],
+     "p": 0.0
+    },
+    "inside projects": {
+     "points_per_quarter": 16.82,
+     "ci": [
+      12.95,
+      20.7
+     ],
+     "p": 0.0
+    }
+   }
+  },
+  "within": {
+   "direct": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 199,
+      "projects": 36,
+      "corrected": 0.2764
+     },
+     "2026Q1": {
+      "n": 738,
+      "projects": 83,
+      "corrected": 0.3008
+     },
+     "2026Q2": {
+      "n": 738,
+      "projects": 109,
+      "corrected": 0.458
+     },
+     "2026Q3": {
+      "n": 1153,
+      "projects": 131,
+      "corrected": 0.6323
+     },
+     "2026Q4": {
+      "n": 731,
+      "projects": 133,
+      "corrected": 0.7538
+     }
+    },
+    "slopes": {
+     "n": 3559,
+     "projects": 359,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 14.02,
+      "ci": [
+       10.05,
+       18.0
+      ],
+      "p": 0.0
+     },
+     "inside projects": {
+      "points_per_quarter": 13.65,
+      "ci": [
+       4.0,
+       23.29
+      ],
+      "p": 0.00555
+     }
+    }
+   },
+   "numbered": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 59,
+      "projects": 20,
+      "corrected": 0.4407
+     },
+     "2026Q1": {
+      "n": 278,
+      "projects": 54,
+      "corrected": 0.723
+     },
+     "2026Q2": {
+      "n": 414,
+      "projects": 75,
+      "corrected": 0.529
+     },
+     "2026Q3": {
+      "n": 399,
+      "projects": 93,
+      "corrected": 0.802
+     },
+     "2026Q4": {
+      "n": 977,
+      "projects": 123,
+      "corrected": 0.8588
+     }
+    },
+    "slopes": {
+     "n": 2127,
+     "projects": 253,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 8.91,
+      "ci": [
+       4.63,
+       13.19
+      ],
+      "p": 4e-05
+     },
+     "inside projects": {
+      "points_per_quarter": 12.39,
+      "ci": [
+       5.48,
+       19.3
+      ],
+      "p": 0.00044
+     }
+    }
+   },
+   "merge": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 73,
+      "projects": 16,
+      "corrected": 0.3014
+     },
+     "2026Q1": {
+      "n": 248,
+      "projects": 39,
+      "corrected": 0.5847
+     },
+     "2026Q2": {
+      "n": 320,
+      "projects": 66,
+      "corrected": 0.6125
+     },
+     "2026Q3": {
+      "n": 541,
+      "projects": 62,
+      "corrected": 0.8244
+     },
+     "2026Q4": {
+      "n": 695,
+      "projects": 98,
+      "corrected": 0.941
+     }
+    },
+    "slopes": {
+     "n": 1877,
+     "projects": 210,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 14.97,
+      "ci": [
+       10.95,
+       19.0
+      ],
+      "p": 0.0
+     },
+     "inside projects": {
+      "points_per_quarter": 17.17,
+      "ci": [
+       12.06,
+       22.29
+      ],
+      "p": 0.0
+     }
+    }
+   },
+   "direct, and no merged pull request": {
+    "by_quarter": {
+     "2025Q4": {
+      "n": 198,
+      "projects": 35,
+      "corrected": 0.2778
+     },
+     "2026Q1": {
+      "n": 685,
+      "projects": 77,
+      "corrected": 0.2701
+     },
+     "2026Q2": {
+      "n": 692,
+      "projects": 100,
+      "corrected": 0.4754
+     },
+     "2026Q3": {
+      "n": 1083,
+      "projects": 118,
+      "corrected": 0.6187
+     },
+     "2026Q4": {
+      "n": 562,
+      "projects": 115,
+      "corrected": 0.7242
+     }
+    },
+    "slopes": {
+     "n": 3220,
+     "projects": 320,
+     "fitted": true,
+     "all projects": {
+      "points_per_quarter": 13.43,
+      "ci": [
+       9.19,
+       17.67
+      ],
+      "p": 0.0
+     },
+     "inside projects": {
+      "points_per_quarter": 13.33,
+      "ci": [
+       3.12,
+       23.55
+      ],
+      "p": 0.01053
+     }
+    }
+   }
+  },
+  "with_indicators_for_the_style": {
+   "all projects": {
+    "points_per_quarter": 13.03,
+    "ci": [
+     10.4,
+     15.66
+    ]
+   },
+   "inside projects": {
+    "points_per_quarter": 14.9,
+    "ci": [
+     10.67,
+     19.13
+    ]
+   }
+  },
+  "share_if_the_mix_had_stayed": {
+   "2025Q4": 0.3112,
+   "2026Q1": 0.4386,
+   "2026Q2": 0.5047,
+   "2026Q3": 0.7048,
+   "2026Q4": 0.8137
+  },
+  "outcome": "stands"
+ }
+}

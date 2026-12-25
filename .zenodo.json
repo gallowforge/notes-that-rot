@@ -1,0 +1,28 @@
+{
+ "title": "Notes that rot: how statements in the notes for coding agents go stale, and which rule catches them",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "version": "1.0",
+ "creators": [
+  {
+   "name": "Husain, Ali"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "description": "<p>Paper (short and full version), programs, labels, results and records of a study of how often file paths, commands and versions in the notes for coding agents go stale, and which rule for checking them catches it. A program followed 234,222 statements in 3,575 public projects. The labels were made by language models, and no person checked any of them. Not peer reviewed. The code is under the MIT licence, the text and data under CC BY 4.0.</p>",
+ "keywords": [
+  "coding agents",
+  "AGENTS.md",
+  "outdated documentation",
+  "mining software repositories",
+  "survival analysis"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/gallowforge/notes-that-rot-protocol/releases/tag/v1.2",
+   "relation": "cites",
+   "scheme": "url"
+  }
+ ]
+}

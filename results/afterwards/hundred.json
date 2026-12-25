@@ -1,0 +1,1975 @@
+{
+ "added": "25 December 2026, after the results were known",
+ "plan": "not part of it: no prediction, no verdict",
+ "grammar": "1.1",
+ "history_rules": "3",
+ "repositories_analysed": 3802,
+ "states": [
+  "still there and true",
+  "taken out before it was wrong",
+  "corrected in that commit",
+  "wrong for a while",
+  "still wrong"
+ ],
+ "kinds": {
+  "path": {
+   "claims": 199113,
+   "repositories": 3529,
+   "90": {
+    "followed_that_long": 98799,
+    "repositories_followed_that_long": 2759,
+    "still there and true": {
+     "est": 0.75934,
+     "ci": [
+      0.73443,
+      0.78144
+     ]
+    },
+    "taken out before it was wrong": {
+     "est": 0.18262,
+     "ci": [
+      0.16344,
+      0.20284
+     ]
+    },
+    "corrected in that commit": {
+     "est": 0.03791,
+     "ci": [
+      0.03323,
+      0.04282
+     ]
+    },
+    "wrong for a while": {
+     "est": 0.01161,
+     "ci": [
+      0.00905,
+      0.01476
+     ]
+    },
+    "still wrong": {
+     "est": 0.00852,
+     "ci": [
+      0.00751,
+      0.00966
+     ]
+    },
+    "of the second state": {
+     "the line was taken out or changed while true": {
+      "est": 0.13834,
+      "ci": [
+       0.12288,
+       0.15499
+      ]
+     },
+     "the whole note ended while the claim was true": {
+      "est": 0.03027,
+      "ci": [
+       0.0236,
+       0.03922
+      ]
+     },
+     "the whole note ended in the commit that made the claim wrong": {
+      "est": 0.01401,
+      "ci": [
+       0.00794,
+       0.02246
+      ]
+     }
+    },
+    "whole_statements": {
+     "still there and true": 76,
+     "taken out before it was wrong": 18,
+     "corrected in that commit": 4,
+     "wrong for a while": 1,
+     "still wrong": 1
+    }
+   },
+   "180": {
+    "followed_that_long": 63457,
+    "repositories_followed_that_long": 2342,
+    "still there and true": {
+     "est": 0.66803,
+     "ci": [
+      0.64273,
+      0.69295
+     ]
+    },
+    "taken out before it was wrong": {
+     "est": 0.25744,
+     "ci": [
+      0.23583,
+      0.27939
+     ]
+    },
+    "corrected in that commit": {
+     "est": 0.04887,
+     "ci": [
+      0.04364,
+      0.05438
+     ]
+    },
+    "wrong for a while": {
+     "est": 0.01609,
+     "ci": [
+      0.01315,
+      0.01953
+     ]
+    },
+    "still wrong": {
+     "est": 0.00957,
+     "ci": [
+      0.00827,
+      0.0109
+     ]
+    },
+    "of the second state": {
+     "the line was taken out or changed while true": {
+      "est": 0.18644,
+      "ci": [
+       0.16862,
+       0.20515
+      ]
+     },
+     "the whole note ended while the claim was true": {
+      "est": 0.05158,
+      "ci": [
+       0.04201,
+       0.06355
+      ]
+     },
+     "the whole note ended in the commit that made the claim wrong": {
+      "est": 0.01942,
+      "ci": [
+       0.01236,
+       0.02921
+      ]
+     }
+    },
+    "whole_statements": {
+     "still there and true": 67,
+     "taken out before it was wrong": 26,
+     "corrected in that commit": 5,
+     "wrong for a while": 1,
+     "still wrong": 1
+    }
+   },
+   "365": {
+    "followed_that_long": 14121,
+    "repositories_followed_that_long": 881,
+    "still there and true": {
+     "est": 0.53604,
+     "ci": [
+      0.50555,
+      0.56631
+     ]
+    },
+    "taken out before it was wrong": {
+     "est": 0.36321,
+     "ci": [
+      0.33789,
+      0.39047
+     ]
+    },
+    "corrected in that commit": {
+     "est": 0.06765,
+     "ci": [
+      0.05984,
+      0.07654
+     ]
+    },
+    "wrong for a while": {
+     "est": 0.02311,
+     "ci": [
+      0.01923,
+      0.0278
+     ]
+    },
+    "still wrong": {
+     "est": 0.00999,
+     "ci": [
+      0.00803,
+      0.01205
+     ]
+    },
+    "of the second state": {
+     "the line was taken out or changed while true": {
+      "est": 0.25777,
+      "ci": [
+       0.23578,
+       0.28052
+      ]
+     },
+     "the whole note ended while the claim was true": {
+      "est": 0.08022,
+      "ci": [
+       0.06626,
+       0.09655
+      ]
+     },
+     "the whole note ended in the commit that made the claim wrong": {
+      "est": 0.02522,
+      "ci": [
+       0.01719,
+       0.03564
+      ]
+     }
+    },
+    "whole_statements": {
+     "still there and true": 54,
+     "taken out before it was wrong": 36,
+     "corrected in that commit": 7,
+     "wrong for a while": 2,
+     "still wrong": 1
+    }
+   },
+   "confirmed_by_the_model_readers": {
+    "k": 28,
+    "n": 30,
+    "wilson95": [
+     0.7868,
+     0.9815
+    ]
+   },
+   "gone_stale_per_100_claim_months": {
+    "as_the_program_reads_it": 0.51997,
+    "corrected_with_the_labels": {
+     "est": 0.46254,
+     "ci": [
+      0.43685,
+      1.26769
+     ]
+    }
+   }
+  },
+  "command": {
+   "claims": 30950,
+   "repositories": 2613,
+   "90": {
+    "followed_that_long": 18896,
+    "repositories_followed_that_long": 2000,
+    "still there and true": {
+     "est": 0.83563,
+     "ci": [
+      0.81174,
+      0.85457
+     ]
+    },
+    "taken out before it was wrong": {
+     "est": 0.12427,
+     "ci": [
+      0.10834,
+      0.14242
+     ]
+    },
+    "corrected in that commit": {
+     "est": 0.02712,
+     "ci": [
+      0.022,
+      0.03287
+     ]
+    },
+    "wrong for a while": {
+     "est": 0.00679,
+     "ci": [
+      0.00442,
+      0.00942
+     ]
+    },
+    "still wrong": {
+     "est": 0.0062,
+     "ci": [
+      0.00414,
+      0.00892
+     ]
+    },
+    "of the second state": {
+     "the line was taken out or changed while true": {
+      "est": 0.09926,
+      "ci": [
+       0.08527,
+       0.11461
+      ]
+     },
+     "the whole note ended while the claim was true": {
+      "est": 0.01812,
+      "ci": [
+       0.01414,
+       0.02295
+      ]
+     },
+     "the whole note ended in the commit that made the claim wrong": {
+      "est": 0.00689,
+      "ci": [
+       0.00303,
+       0.01256
+      ]
+     }
+    },
+    "whole_statements": {
+     "still there and true": 83,
+     "taken out before it was wrong": 12,
+     "corrected in that commit": 3,
+     "wrong for a while": 1,
+     "still wrong": 1
+    }
+   },
+   "180": {
+    "followed_that_long": 13711,
+    "repositories_followed_that_long": 1644,
+    "still there and true": {
+     "est": 0.77475,
+     "ci": [
+      0.7512,
+      0.79532
+     ]
+    },
+    "taken out before it was wrong": {
+     "est": 0.17254,
+     "ci": [
+      0.15449,
+      0.19182
+     ]
+    },
+    "corrected in that commit": {
+     "est": 0.03646,
+     "ci": [
+      0.02995,
+      0.04382
+     ]
+    },
+    "wrong for a while": {
+     "est": 0.00967,
+     "ci": [
+      0.00693,
+      0.01277
+     ]
+    },
+    "still wrong": {
+     "est": 0.00658,
+     "ci": [
+      0.00479,
+      0.00875
+     ]
+    },
+    "of the second state": {
+     "the line was taken out or changed while true": {
+      "est": 0.13505,
+      "ci": [
+       0.11932,
+       0.15157
+      ]
+     },
+     "the whole note ended while the claim was true": {
+      "est": 0.02956,
+      "ci": [
+       0.02363,
+       0.03576
+      ]
+     },
+     "the whole note ended in the commit that made the claim wrong": {
+      "est": 0.00793,
+      "ci": [
+       0.00398,
+       0.01341
+      ]
+     }
+    },
+    "whole_statements": {
+     "still there and true": 77,
+     "taken out before it was wrong": 17,
+     "corrected in that commit": 4,
+     "wrong for a while": 1,
+     "still wrong": 1
+    }
+   },
+   "365": {
+    "followed_that_long": 4161,
+    "repositories_followed_that_long": 611,
+    "still there and true": {
+     "est": 0.6622,
+     "ci": [
+      0.63512,
+      0.69079
+     ]
+    },
+    "taken out before it was wrong": {
+     "est": 0.26325,
+     "ci": [
+      0.23857,
+      0.28812
+     ]
+    },
+    "corrected in that commit": {
+     "est": 0.05261,
+     "ci": [
+      0.04343,
+      0.06308
+     ]
+    },
+    "wrong for a while": {
+     "est": 0.01474,
+     "ci": [
+      0.01121,
+      0.01873
+     ]
+    },
+    "still wrong": {
+     "est": 0.00721,
+     "ci": [
+      0.0035,
+      0.01283
+     ]
+    },
+    "of the second state": {
+     "the line was taken out or changed while true": {
+      "est": 0.20682,
+      "ci": [
+       0.18495,
+       0.22805
+      ]
+     },
+     "the whole note ended while the claim was true": {
+      "est": 0.04613,
+      "ci": [
+       0.03751,
+       0.05541
+      ]
+     },
+     "the whole note ended in the commit that made the claim wrong": {
+      "est": 0.01029,
+      "ci": [
+       0.00601,
+       0.01574
+      ]
+     }
+    },
+    "whole_statements": {
+     "still there and true": 66,
+     "taken out before it was wrong": 26,
+     "corrected in that commit": 5,
+     "wrong for a while": 2,
+     "still wrong": 1
+    }
+   },
+   "confirmed_by_the_model_readers": {
+    "k": 15,
+    "n": 20,
+    "wilson95": [
+     0.5313,
+     0.8881
+    ]
+   },
+   "gone_stale_per_100_claim_months": {
+    "as_the_program_reads_it": 0.2709,
+    "corrected_with_the_labels": {
+     "est": 0.23383,
+     "ci": [
+      0.218,
+      0.98831
+     ]
+    }
+   }
+  },
+  "version": {
+   "claims": 4159,
+   "repositories": 1315,
+   "90": {
+    "followed_that_long": 2213,
+    "repositories_followed_that_long": 907,
+    "still there and true": {
+     "est": 0.7367,
+     "ci": [
+      0.7107,
+      0.76425
+     ]
+    },
+    "taken out before it was wrong": {
+     "est": 0.12643,
+     "ci": [
+      0.10567,
+      0.14565
+     ]
+    },
+    "corrected in that commit": {
+     "est": 0.04518,
+     "ci": [
+      0.03573,
+      0.05607
+     ]
+    },
+    "wrong for a while": {
+     "est": 0.02512,
+     "ci": [
+      0.01778,
+      0.0334
+     ]
+    },
+    "still wrong": {
+     "est": 0.06658,
+     "ci": [
+      0.0558,
+      0.07925
+     ]
+    },
+    "of the second state": {
+     "the line was taken out or changed while true": {
+      "est": 0.10114,
+      "ci": [
+       0.08412,
+       0.11864
+      ]
+     },
+     "the whole note ended while the claim was true": {
+      "est": 0.02126,
+      "ci": [
+       0.01531,
+       0.02808
+      ]
+     },
+     "the whole note ended in the commit that made the claim wrong": {
+      "est": 0.00403,
+      "ci": [
+       0.00106,
+       0.00814
+      ]
+     }
+    },
+    "whole_statements": {
+     "still there and true": 74,
+     "taken out before it was wrong": 13,
+     "corrected in that commit": 4,
+     "wrong for a while": 2,
+     "still wrong": 7
+    }
+   },
+   "180": {
+    "followed_that_long": 1429,
+    "repositories_followed_that_long": 684,
+    "still there and true": {
+     "est": 0.59825,
+     "ci": [
+      0.56586,
+      0.63328
+     ]
+    },
+    "taken out before it was wrong": {
+     "est": 0.18134,
+     "ci": [
+      0.15793,
+      0.2056
+     ]
+    },
+    "corrected in that commit": {
+     "est": 0.08041,
+     "ci": [
+      0.06624,
+      0.09591
+     ]
+    },
+    "wrong for a while": {
+     "est": 0.05571,
+     "ci": [
+      0.04501,
+      0.06712
+     ]
+    },
+    "still wrong": {
+     "est": 0.08429,
+     "ci": [
+      0.07111,
+      0.09841
+     ]
+    },
+    "of the second state": {
+     "the line was taken out or changed while true": {
+      "est": 0.1425,
+      "ci": [
+       0.12186,
+       0.16375
+      ]
+     },
+     "the whole note ended while the claim was true": {
+      "est": 0.03399,
+      "ci": [
+       0.02564,
+       0.0435
+      ]
+     },
+     "the whole note ended in the commit that made the claim wrong": {
+      "est": 0.00484,
+      "ci": [
+       0.00155,
+       0.00905
+      ]
+     }
+    },
+    "whole_statements": {
+     "still there and true": 60,
+     "taken out before it was wrong": 18,
+     "corrected in that commit": 8,
+     "wrong for a while": 6,
+     "still wrong": 8
+    }
+   },
+   "365": {
+    "followed_that_long": 250,
+    "repositories_followed_that_long": 166,
+    "still there and true": {
+     "est": 0.35196,
+     "ci": [
+      0.31076,
+      0.39353
+     ]
+    },
+    "taken out before it was wrong": {
+     "est": 0.28716,
+     "ci": [
+      0.25459,
+      0.3229
+     ]
+    },
+    "corrected in that commit": {
+     "est": 0.16109,
+     "ci": [
+      0.13612,
+      0.18891
+     ]
+    },
+    "wrong for a while": {
+     "est": 0.1103,
+     "ci": [
+      0.09208,
+      0.12899
+     ]
+    },
+    "still wrong": {
+     "est": 0.08949,
+     "ci": [
+      0.06979,
+      0.11155
+     ]
+    },
+    "of the second state": {
+     "the line was taken out or changed while true": {
+      "est": 0.23105,
+      "ci": [
+       0.19965,
+       0.26657
+      ]
+     },
+     "the whole note ended while the claim was true": {
+      "est": 0.04744,
+      "ci": [
+       0.03705,
+       0.05847
+      ]
+     },
+     "the whole note ended in the commit that made the claim wrong": {
+      "est": 0.00867,
+      "ci": [
+       0.00322,
+       0.01548
+      ]
+     }
+    },
+    "whole_statements": {
+     "still there and true": 35,
+     "taken out before it was wrong": 29,
+     "corrected in that commit": 16,
+     "wrong for a while": 11,
+     "still wrong": 9
+    }
+   },
+   "confirmed_by_the_model_readers": {
+    "k": 10,
+    "n": 10,
+    "wilson95": [
+     0.7225,
+     1.0
+    ]
+   },
+   "gone_stale_per_100_claim_months": {
+    "as_the_program_reads_it": 3.00478,
+    "corrected_with_the_labels": {
+     "est": 2.7043,
+     "ci": [
+      2.33314,
+      4.19443
+     ]
+    }
+   }
+  }
+ },
+ "samples": {
+  "cohort": {
+   "path": {
+    "claims": 100622,
+    "repositories": 1783,
+    "90": {
+     "followed_that_long": 59810,
+     "repositories_followed_that_long": 1688,
+     "still there and true": {
+      "est": 0.79402,
+      "ci": [
+       0.75746,
+       0.82645
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.1618,
+      "ci": [
+       0.13387,
+       0.19058
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.03003,
+      "ci": [
+       0.02414,
+       0.03727
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.00733,
+      "ci": [
+       0.00472,
+       0.01132
+      ]
+     },
+     "still wrong": {
+      "est": 0.00681,
+      "ci": [
+       0.00561,
+       0.00812
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.11636,
+       "ci": [
+        0.09444,
+        0.14097
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.03124,
+       "ci": [
+        0.02398,
+        0.03925
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.0142,
+       "ci": [
+        0.00737,
+        0.0244
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 79,
+      "taken out before it was wrong": 16,
+      "corrected in that commit": 3,
+      "wrong for a while": 1,
+      "still wrong": 1
+     }
+    },
+    "180": {
+     "followed_that_long": 43606,
+     "repositories_followed_that_long": 1607,
+     "still there and true": {
+      "est": 0.70968,
+      "ci": [
+       0.67317,
+       0.74382
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.23289,
+      "ci": [
+       0.20464,
+       0.2647
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.03811,
+      "ci": [
+       0.03168,
+       0.04539
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.01079,
+      "ci": [
+       0.00798,
+       0.01492
+      ]
+     },
+     "still wrong": {
+      "est": 0.00853,
+      "ci": [
+       0.00702,
+       0.01
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.16201,
+       "ci": [
+        0.13841,
+        0.1902
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.05189,
+       "ci": [
+        0.04049,
+        0.06582
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.01899,
+       "ci": [
+        0.0117,
+        0.02996
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 71,
+      "taken out before it was wrong": 23,
+      "corrected in that commit": 4,
+      "wrong for a while": 1,
+      "still wrong": 1
+     }
+    },
+    "365": {
+     "followed_that_long": 11115,
+     "repositories_followed_that_long": 685,
+     "still there and true": {
+      "est": 0.58224,
+      "ci": [
+       0.54229,
+       0.61687
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.33763,
+      "ci": [
+       0.30636,
+       0.37338
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.05467,
+      "ci": [
+       0.04656,
+       0.06291
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.01589,
+      "ci": [
+       0.0128,
+       0.02025
+      ]
+     },
+     "still wrong": {
+      "est": 0.00956,
+      "ci": [
+       0.00772,
+       0.01164
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.23028,
+       "ci": [
+        0.2027,
+        0.26245
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.0814,
+       "ci": [
+        0.06651,
+        0.09978
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.02595,
+       "ci": [
+        0.01717,
+        0.03752
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 58,
+      "taken out before it was wrong": 34,
+      "corrected in that commit": 5,
+      "wrong for a while": 2,
+      "still wrong": 1
+     }
+    }
+   },
+   "command": {
+    "claims": 18513,
+    "repositories": 1407,
+    "90": {
+     "followed_that_long": 13276,
+     "repositories_followed_that_long": 1293,
+     "still there and true": {
+      "est": 0.86684,
+      "ci": [
+       0.83919,
+       0.89218
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.10062,
+      "ci": [
+       0.07945,
+       0.12312
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.0219,
+      "ci": [
+       0.01595,
+       0.02809
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.00553,
+      "ci": [
+       0.00259,
+       0.00891
+      ]
+     },
+     "still wrong": {
+      "est": 0.0051,
+      "ci": [
+       0.00341,
+       0.00731
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.07319,
+       "ci": [
+        0.05566,
+        0.09198
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.01876,
+       "ci": [
+        0.01315,
+        0.02472
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.00866,
+       "ci": [
+        0.00285,
+        0.01602
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 87,
+      "taken out before it was wrong": 10,
+      "corrected in that commit": 2,
+      "wrong for a while": 1,
+      "still wrong": 0
+     }
+    },
+    "180": {
+     "followed_that_long": 10565,
+     "repositories_followed_that_long": 1182,
+     "still there and true": {
+      "est": 0.81062,
+      "ci": [
+       0.78225,
+       0.83815
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.14636,
+      "ci": [
+       0.12336,
+       0.1699
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.02935,
+      "ci": [
+       0.02218,
+       0.03723
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.00783,
+      "ci": [
+       0.00454,
+       0.01168
+      ]
+     },
+     "still wrong": {
+      "est": 0.00584,
+      "ci": [
+       0.00412,
+       0.00794
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.10649,
+       "ci": [
+        0.08706,
+        0.12707
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.03021,
+       "ci": [
+        0.02306,
+        0.03846
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.00966,
+       "ci": [
+        0.00388,
+        0.01692
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 81,
+      "taken out before it was wrong": 15,
+      "corrected in that commit": 3,
+      "wrong for a while": 1,
+      "still wrong": 0
+     }
+    },
+    "365": {
+     "followed_that_long": 3603,
+     "repositories_followed_that_long": 488,
+     "still there and true": {
+      "est": 0.70256,
+      "ci": [
+       0.6702,
+       0.7353
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.23438,
+      "ci": [
+       0.20399,
+       0.26334
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.04556,
+      "ci": [
+       0.03548,
+       0.05654
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.01261,
+      "ci": [
+       0.00879,
+       0.01649
+      ]
+     },
+     "still wrong": {
+      "est": 0.00488,
+      "ci": [
+       0.00278,
+       0.00746
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.17546,
+       "ci": [
+        0.15053,
+        0.20121
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.04719,
+       "ci": [
+        0.03715,
+        0.05924
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.01174,
+       "ci": [
+        0.00558,
+        0.01924
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 70,
+      "taken out before it was wrong": 23,
+      "corrected in that commit": 5,
+      "wrong for a while": 1,
+      "still wrong": 1
+     }
+    }
+   },
+   "version": {
+    "claims": 2383,
+    "repositories": 718,
+    "90": {
+     "followed_that_long": 1378,
+     "repositories_followed_that_long": 577,
+     "still there and true": {
+      "est": 0.72114,
+      "ci": [
+       0.68721,
+       0.75255
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.12687,
+      "ci": [
+       0.10208,
+       0.1546
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.04546,
+      "ci": [
+       0.0336,
+       0.05945
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.03203,
+      "ci": [
+       0.02178,
+       0.0429
+      ]
+     },
+     "still wrong": {
+      "est": 0.0745,
+      "ci": [
+       0.06075,
+       0.08909
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.09351,
+       "ci": [
+        0.07263,
+        0.11733
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.02796,
+       "ci": [
+        0.01859,
+        0.03796
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.0054,
+       "ci": [
+        0.00091,
+        0.01169
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 72,
+      "taken out before it was wrong": 13,
+      "corrected in that commit": 5,
+      "wrong for a while": 3,
+      "still wrong": 7
+     }
+    },
+    "180": {
+     "followed_that_long": 925,
+     "repositories_followed_that_long": 467,
+     "still there and true": {
+      "est": 0.57358,
+      "ci": [
+       0.5379,
+       0.6092
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.18368,
+      "ci": [
+       0.15463,
+       0.21438
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.08391,
+      "ci": [
+       0.067,
+       0.10318
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.06656,
+      "ci": [
+       0.05325,
+       0.08045
+      ]
+     },
+     "still wrong": {
+      "est": 0.09227,
+      "ci": [
+       0.07595,
+       0.10895
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.13407,
+       "ci": [
+        0.10889,
+        0.15958
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.043,
+       "ci": [
+        0.03108,
+        0.05682
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.00662,
+       "ci": [
+        0.00139,
+        0.01313
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 57,
+      "taken out before it was wrong": 18,
+      "corrected in that commit": 9,
+      "wrong for a while": 7,
+      "still wrong": 9
+     }
+    },
+    "365": {
+     "followed_that_long": 180,
+     "repositories_followed_that_long": 125,
+     "still there and true": {
+      "est": 0.32462,
+      "ci": [
+       0.2846,
+       0.36664
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.2737,
+      "ci": [
+       0.23688,
+       0.31052
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.17396,
+      "ci": [
+       0.14421,
+       0.2083
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.12678,
+      "ci": [
+       0.10545,
+       0.14725
+      ]
+     },
+     "still wrong": {
+      "est": 0.10094,
+      "ci": [
+       0.07631,
+       0.12742
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.21007,
+       "ci": [
+        0.1784,
+        0.2429
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.05461,
+       "ci": [
+        0.04039,
+        0.06909
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.00902,
+       "ci": [
+        0.00288,
+        0.01631
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 33,
+      "taken out before it was wrong": 27,
+      "corrected in that commit": 17,
+      "wrong for a while": 13,
+      "still wrong": 10
+     }
+    }
+   }
+  },
+  "fresh": {
+   "path": {
+    "claims": 98491,
+    "repositories": 1746,
+    "90": {
+     "followed_that_long": 38989,
+     "repositories_followed_that_long": 1071,
+     "still there and true": {
+      "est": 0.71858,
+      "ci": [
+       0.69169,
+       0.7453
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.20775,
+      "ci": [
+       0.18348,
+       0.23249
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.04677,
+      "ci": [
+       0.03963,
+       0.05488
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.01645,
+      "ci": [
+       0.01214,
+       0.02151
+      ]
+     },
+     "still wrong": {
+      "est": 0.01044,
+      "ci": [
+       0.00874,
+       0.01232
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.1648,
+       "ci": [
+        0.14492,
+        0.18733
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.02921,
+       "ci": [
+        0.0182,
+        0.04547
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.01375,
+       "ci": [
+        0.00551,
+        0.02667
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 72,
+      "taken out before it was wrong": 21,
+      "corrected in that commit": 5,
+      "wrong for a while": 1,
+      "still wrong": 1
+     }
+    },
+    "180": {
+     "followed_that_long": 19851,
+     "repositories_followed_that_long": 735,
+     "still there and true": {
+      "est": 0.61242,
+      "ci": [
+       0.57588,
+       0.64894
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.29164,
+      "ci": [
+       0.261,
+       0.32421
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.06268,
+      "ci": [
+       0.05319,
+       0.07261
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.02225,
+      "ci": [
+       0.01707,
+       0.0282
+      ]
+     },
+     "still wrong": {
+      "est": 0.011,
+      "ci": [
+       0.00866,
+       0.0134
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.21823,
+       "ci": [
+        0.19291,
+        0.24626
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.05325,
+       "ci": [
+        0.03527,
+        0.07585
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.02016,
+       "ci": [
+        0.00898,
+        0.0378
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 61,
+      "taken out before it was wrong": 29,
+      "corrected in that commit": 7,
+      "wrong for a while": 2,
+      "still wrong": 1
+     }
+    },
+    "365": {
+     "followed_that_long": 3006,
+     "repositories_followed_that_long": 196,
+     "still there and true": {
+      "est": 0.45855,
+      "ci": [
+       0.41003,
+       0.50841
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.4075,
+      "ci": [
+       0.36704,
+       0.44746
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.08927,
+      "ci": [
+       0.07067,
+       0.11438
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.03297,
+      "ci": [
+       0.02436,
+       0.044
+      ]
+     },
+     "still wrong": {
+      "est": 0.01171,
+      "ci": [
+       0.00751,
+       0.01805
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.30302,
+       "ci": [
+        0.27016,
+        0.33703
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.08134,
+       "ci": [
+        0.0526,
+        0.11821
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.02313,
+       "ci": [
+        0.01138,
+        0.04094
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 46,
+      "taken out before it was wrong": 41,
+      "corrected in that commit": 9,
+      "wrong for a while": 3,
+      "still wrong": 1
+     }
+    }
+   },
+   "command": {
+    "claims": 12437,
+    "repositories": 1206,
+    "90": {
+     "followed_that_long": 5620,
+     "repositories_followed_that_long": 707,
+     "still there and true": {
+      "est": 0.78173,
+      "ci": [
+       0.74789,
+       0.81157
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.16538,
+      "ci": [
+       0.13902,
+       0.1944
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.03571,
+      "ci": [
+       0.02535,
+       0.04788
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.00885,
+      "ci": [
+       0.00541,
+       0.01284
+      ]
+     },
+     "still wrong": {
+      "est": 0.00833,
+      "ci": [
+       0.00408,
+       0.01416
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.14501,
+       "ci": [
+        0.1205,
+        0.17245
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.01657,
+       "ci": [
+        0.01092,
+        0.0232
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.00379,
+       "ci": [
+        0.00185,
+        0.00611
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 78,
+      "taken out before it was wrong": 16,
+      "corrected in that commit": 4,
+      "wrong for a while": 1,
+      "still wrong": 1
+     }
+    },
+    "180": {
+     "followed_that_long": 3146,
+     "repositories_followed_that_long": 462,
+     "still there and true": {
+      "est": 0.70754,
+      "ci": [
+       0.67152,
+       0.7404
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.22123,
+      "ci": [
+       0.19323,
+       0.25189
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.05008,
+      "ci": [
+       0.03601,
+       0.066
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.01298,
+      "ci": [
+       0.00812,
+       0.01874
+      ]
+     },
+     "still wrong": {
+      "est": 0.00817,
+      "ci": [
+       0.00421,
+       0.01395
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.18771,
+       "ci": [
+        0.16035,
+        0.2163
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.0286,
+       "ci": [
+        0.02007,
+        0.03834
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.00492,
+       "ci": [
+        0.00256,
+        0.00797
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 71,
+      "taken out before it was wrong": 22,
+      "corrected in that commit": 5,
+      "wrong for a while": 1,
+      "still wrong": 1
+     }
+    },
+    "365": {
+     "followed_that_long": 558,
+     "repositories_followed_that_long": 123,
+     "still there and true": {
+      "est": 0.56545,
+      "ci": [
+       0.51673,
+       0.61518
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.32992,
+      "ci": [
+       0.28864,
+       0.37535
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.06774,
+      "ci": [
+       0.04862,
+       0.09378
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.01886,
+      "ci": [
+       0.0118,
+       0.02699
+      ]
+     },
+     "still wrong": {
+      "est": 0.01803,
+      "ci": [
+       0.00263,
+       0.04918
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.27562,
+       "ci": [
+        0.23229,
+        0.31742
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.04538,
+       "ci": [
+        0.02826,
+        0.0677
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.00891,
+       "ci": [
+        0.00398,
+        0.01542
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 56,
+      "taken out before it was wrong": 33,
+      "corrected in that commit": 7,
+      "wrong for a while": 2,
+      "still wrong": 2
+     }
+    }
+   },
+   "version": {
+    "claims": 1776,
+    "repositories": 597,
+    "90": {
+     "followed_that_long": 835,
+     "repositories_followed_that_long": 330,
+     "still there and true": {
+      "est": 0.76191,
+      "ci": [
+       0.72166,
+       0.80582
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.1241,
+      "ci": [
+       0.09543,
+       0.15519
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.04511,
+      "ci": [
+       0.02992,
+       0.06334
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.01358,
+      "ci": [
+       0.00664,
+       0.0221
+      ]
+     },
+     "still wrong": {
+      "est": 0.05531,
+      "ci": [
+       0.0368,
+       0.07622
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.11145,
+       "ci": [
+        0.0847,
+        0.13964
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.01077,
+       "ci": [
+        0.00541,
+        0.01778
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.00188,
+       "ci": [
+        0.0,
+        0.00427
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 76,
+      "taken out before it was wrong": 12,
+      "corrected in that commit": 5,
+      "wrong for a while": 1,
+      "still wrong": 6
+     }
+    },
+    "180": {
+     "followed_that_long": 504,
+     "repositories_followed_that_long": 217,
+     "still there and true": {
+      "est": 0.64127,
+      "ci": [
+       0.58075,
+       0.70318
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.17505,
+      "ci": [
+       0.13653,
+       0.2186
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.07439,
+      "ci": [
+       0.05008,
+       0.10258
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.03766,
+      "ci": [
+       0.02321,
+       0.05335
+      ]
+     },
+     "still wrong": {
+      "est": 0.07163,
+      "ci": [
+       0.04825,
+       0.099
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.15421,
+       "ci": [
+        0.1213,
+        0.19274
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.01896,
+       "ci": [
+        0.01028,
+        0.03039
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.00188,
+       "ci": [
+        0.0,
+        0.00427
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 64,
+      "taken out before it was wrong": 18,
+      "corrected in that commit": 7,
+      "wrong for a while": 4,
+      "still wrong": 7
+     }
+    },
+    "365": {
+     "followed_that_long": 70,
+     "repositories_followed_that_long": 41,
+     "still there and true": {
+      "est": 0.40894,
+      "ci": [
+       0.30591,
+       0.5168
+      ]
+     },
+     "taken out before it was wrong": {
+      "est": 0.32565,
+      "ci": [
+       0.23949,
+       0.419
+      ]
+     },
+     "corrected in that commit": {
+      "est": 0.12173,
+      "ci": [
+       0.08428,
+       0.16802
+      ]
+     },
+     "wrong for a while": {
+      "est": 0.08396,
+      "ci": [
+       0.05255,
+       0.11636
+      ]
+     },
+     "still wrong": {
+      "est": 0.05972,
+      "ci": [
+       0.03184,
+       0.09538
+      ]
+     },
+     "of the second state": {
+      "the line was taken out or changed while true": {
+       "est": 0.27963,
+       "ci": [
+        0.19388,
+        0.3729
+       ]
+      },
+      "the whole note ended while the claim was true": {
+       "est": 0.03545,
+       "ci": [
+        0.02155,
+        0.05206
+       ]
+      },
+      "the whole note ended in the commit that made the claim wrong": {
+       "est": 0.01057,
+       "ci": [
+        0.00056,
+        0.03012
+       ]
+      }
+     },
+     "whole_statements": {
+      "still there and true": 41,
+      "taken out before it was wrong": 33,
+      "corrected in that commit": 12,
+      "wrong for a while": 8,
+      "still wrong": 6
+     }
+    }
+   }
+  }
+ }
+}
