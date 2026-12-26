@@ -332,7 +332,7 @@ Two things move. <<H2d>> still has no answer, but it comes nearer to *alike*: wi
 
 <<table:repaired>>
 
-: Each main number with the program of the plan and with the repaired one {#tab:repaired .page note="Both samples together, to compare the two programs; where the samples differ in size the plan gives no common size. In brackets 95% intervals, for ratios before the factor of the controls. At most: the records do not say when the added stale statements were corrected, so they count as stale to the last day."}
+: Each main number with the program of the plan and with the repaired one {#tab:repaired .page note="Both samples together, to compare the two programs; where the samples differ in size the plan gives no common size. In brackets 95% intervals, for ratios before the factor of the controls. The rates per 100 statement-months stand before that factor too, so their intervals can be a little narrower than those in @tab:rates. At most: the records do not say when the added stale statements were corrected, so they count as stale to the last day."}
 
 The records leave three gaps. A new wording that had stood in the note before cannot be told from an old one. A path that opened only through a link when it was written stays false. And a path whose folder became a link is followed to that commit and no further.
 
@@ -438,7 +438,7 @@ Before the run, two language models got <<17|number of questions in the forecast
 
 <<table:choices_rates>>
 
-: Results about truth and going stale, and each choice under which one leaves its interval or changes its conclusion {#tab:choices .page note="In brackets 95% intervals, before the factor of the controls. Where the samples differ in size, the main analysis is not to be read as a common size; the rows for each sample alone stand beside it. The share false at the newest commit is shown because the plan asks for it, and we make no statement from it; where the upper end is more than three times the lower, only the interval stands, as the plan wants."}
+: Results about truth and going stale, and each choice under which one leaves its interval or changes its conclusion {#tab:choices .page note="In brackets 95% intervals, before the factor of the controls, so those of the rates can be a little narrower than in @tab:rates. Where the samples differ in size, the main analysis is not to be read as a common size; the rows for each sample alone stand beside it. The share false at the newest commit is shown because the plan asks for it, and we make no statement from it; where the upper end is more than three times the lower, only the interval stands, as the plan wants."}
 
 <<table:choices_repair>>
 
@@ -446,4 +446,4 @@ Before the run, two language models got <<17|number of questions in the forecast
 
 <<table:choices_rules>>
 
-: The same for the rules {#tab:choices-rules .page note="In brackets 95% intervals, before the factor of the controls. The other side: the interval lies on the other side of the value at which nothing differs, or of the margin."}
+: The same for the rules {#tab:choices-rules .page note="In brackets 95% intervals, before the factor of the controls, so they can be a little narrower than those in @sec:rules and @tab:predictions. The other side: the interval lies on the other side of the value at which nothing differs, or of the margin."}

@@ -502,6 +502,10 @@
 - Hypotheses carry the names of the plan.
 - Without intervals; the released tables have them.
 - In brackets #% intervals, before the factor of the controls.
+- In brackets #% intervals, before the factor of the controls, so those of the rates can be a little narrower than in (tab rates).
+- In brackets #% intervals, before the factor of the controls, so they can be a little narrower than those in (sec rules) and (tab predictions).
+- The intervals stand before the factor of the controls ((sec controls)), so they can be a little narrower than those in (sec rules) and (tab predictions).
+- The rates per # statement-months stand before that factor too, so their intervals can be a little narrower than those in (tab rates).
 - Where the samples differ in size, the main analysis is not to be read as a common size; the rows for each sample alone stand beside it.
 - The other side: the interval lies on the other side of the value at which nothing differs, or of the margin.
 - Notes for coding agents, such as AGENTS.md, name file paths, commands and versions that can go out of date.
