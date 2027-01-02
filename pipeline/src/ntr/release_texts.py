@@ -19,6 +19,8 @@ Notes for coding agents (`AGENTS.md`, `CLAUDE.md` and the like) name file paths,
 
 **The labels were made by language models, and no person checked any of them.** The two samples stand for no wider population. We count only what a program can look up: a command is looked up, not run, and advice in prose that goes out of date is not measured. We watched files, not agents: what a stale statement does to an agent's work was not measured here.
 
+**Interest:** the author maintains Holdfast, an open tool that checks a statement in agents' notes when it is used. The paper advises such a check for paths. That advice is inferred from the price of a check and was not tested.
+
 ## The plan came first
 
 The plan was public before the first new project was opened: [notes-that-rot-protocol, version 1.2]({plan}/releases/tag/v1.2). `PROTOCOL.md` is the same text. `DEVIATIONS.md` says what went otherwise, and `results/held-out/JUDGED.md` puts each prediction beside its answer.
@@ -93,7 +95,7 @@ python3 paper/test_paper.py
 
 ## Who, and which interest
 
-By Ali Husain, [gallowforge.dev](https://gallowforge.dev/). The author set the goals and directed the study; language models wrote the programs and the text and made the labels. The paper says which model did what. The author maintains Holdfast, an open tool that is built on one of the rules compared here.
+By Ali Husain, [gallowforge.dev](https://gallowforge.dev/). The author set the goals and directed the study; language models wrote the programs and the text and made the labels. The paper says which model did what. The author maintains Holdfast, an open tool that checks a statement in agents' notes when it is used.
 
 Code: MIT (`LICENSE-CODE.txt`). Text, data and figures: CC BY 4.0. Parts by others: `LICENSE-TEXT.txt`. To cite: `CITATION.cff`.
 
