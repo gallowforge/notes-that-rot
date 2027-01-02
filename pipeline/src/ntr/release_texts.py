@@ -14,7 +14,7 @@ Notes for coding agents (`AGENTS.md`, `CLAUDE.md` and the like) name file paths,
 ## The answer
 
 1. By our estimate {path} in 100 file paths and {version} in 100 versions that were true when written are stale a year later; statements of all dates are mixed, few could be followed for a full year, and by our labels paths could go stale more than twice as fast as counted. Within a year a later commit breaks about 10 in 100 paths and 36 in 100 versions; most of these are no longer wrong in the notes at the year's end. This estimate is not in the plan: it was added after the results were known.
-2. The commit that breaks a path now mostly corrects it in the notes ({first} at the end of 2025, {last} at the end of 2026), but inside projects this rise is not shown for single direct commits or for paths written before October 2025, and it is smaller if later corrections count too.
+2. The commit that breaks a path now mostly corrects it in the notes ({first} at the end of 2025, {last} at the end of 2026), but inside projects this rise is not shown for single direct commits or for paths written before October 2025, and it is smaller if later corrections count too. "Corrected" includes a line that the commit took out.
 3. A check of a path after its file or the notes changed finds what a check every 7 days misses, for at most 2 more checks per 100 later commits: shown in one of two samples, and in both if each project counts equally.
 
 **The labels were made by language models, and no person checked any of them.** The two samples stand for no wider population. We watched files, not agents: what a stale statement does to an agent's work was not measured here.
