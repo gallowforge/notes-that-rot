@@ -74,7 +74,7 @@ python3 paper/test_paper.py
 
 | Folder or file | What it is |
 |---|---|
-| `paper/` | Both versions, their source (`src/`), and `SENTENCES.md`: every sentence with the search for what contradicts it. `EDITS-AFTER-READERS.md`: each change after the reading by five language models. `LIMITS-OF-THE-SHORT-VERSION.md`: where each limit stands |
+| `paper/` | Both versions, their source (`src/`), and `SENTENCES.md`: every sentence with the search for what contradicts it. `EDITS-AFTER-READERS.md`: each change after seven readings by language models. `LIMITS-OF-THE-SHORT-VERSION.md`: where each limit stands |
 | `paper-kit/` | The program that sets the paper and checks it |
 | `results/held-out/` | The planned results; `TABLES.md` has the tables |
 | `results/afterwards/` | Analyses added after the results were known |

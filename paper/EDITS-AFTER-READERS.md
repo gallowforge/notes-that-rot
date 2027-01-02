@@ -1,4 +1,4 @@
-# Changes of both texts after four readers
+# Changes of both texts after seven readings
 
 25 December 2026. Four language models read the finished text: a critic (REVIEW-3), a check against the records (CHECK), a check of the cited works (CITATIONS) and a newcomer (READER). This list holds each change of the sources in `paper/src/` that followed, with the words before and after. `{{name}}` is a number that the build puts in. Decisions are those on the answers to the critic. *Room* means that the short version had to fit its pages. Tables are filled by programs: `tables.py` got three new tables (scales, kinds of commits, the repaired program) and one by quarter of writing, and gives only the interval for two shares, as the plan asks. Figure 2 was drawn anew with the true paths beside the broken ones.
 
