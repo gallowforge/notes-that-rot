@@ -9,7 +9,7 @@
 | The rise in the abstract has its limits in the same sentence: single direct commits, and now also paths written before October 2025 | abstract; 4.2; What follows |
 | The price of a check after a change is shown in one of two samples by use, in both by project | abstract; 4.3; Table 2; What follows |
 | The labels come from language models, no person checked any | abstract; 1; 4.2; Limits; Statements |
-| Statements could go stale faster than counted: 2.4 times for paths, 3.6 for commands, 1.4 for versions; for paths this rests on 2 of 50 labels | abstract; 1 |
+| Statements could go stale faster than counted: 2.4 times for paths, 3.6 for commands, 1.4 for versions; for paths this rests on 2 of 50 labels. The 2.4 comes from 2,000 random draws; with 300,000 draws it is 2.35, so what holds is "more than twice" | abstract; 1 |
 | If later corrections count too, the rise is smaller | abstract; 4.2; Table 1 |
 | Old paths: a part of the rise may come from statements and projects that enter later | 4.2 |
 | What the program cannot check is left out | 1 |

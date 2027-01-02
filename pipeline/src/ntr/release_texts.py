@@ -13,7 +13,7 @@ Notes for coding agents (`AGENTS.md`, `CLAUDE.md` and the like) name file paths,
 
 ## The answer
 
-1. By our estimate {path} in 100 file paths and {version} in 100 versions that were true when written are stale a year later; few statements could be followed for a full year, and by our labels paths could go stale up to {times} times as fast as counted.
+1. By our estimate {path} in 100 file paths and {version} in 100 versions that were true when written are stale a year later; few statements could be followed for a full year, and by our labels paths could go stale more than twice as fast as counted.
 2. The commit that breaks a path now mostly corrects it in the notes ({first} at the end of 2025, {last} at the end of 2026), but inside projects this rise is not shown for single direct commits or for paths written before October 2025, and it is smaller if later corrections count too.
 3. A check of a path after its file or the notes changed finds what a check every 7 days misses, for at most 2 more checks per 100 later commits: shown in one of two samples, and in both if each project counts equally.
 
