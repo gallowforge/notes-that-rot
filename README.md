@@ -10,7 +10,7 @@ Notes for coding agents (`AGENTS.md`, `CLAUDE.md` and the like) name file paths,
 2. The commit that breaks a path now mostly corrects it in the notes (38% at the end of 2025, 85% at the end of 2026), but inside projects this rise is not shown for single direct commits or for paths written before October 2025, and it is smaller if later corrections count too. "Corrected" includes a line that the commit took out.
 3. A check of a path after its file or the notes changed finds what a check every 7 days misses, for at most 2 more checks per 100 later commits: shown in one of two samples, and in both if each project counts equally. It misses nothing by construction, since "stale" means that this check fails. Only its price is a finding.
 
-**The labels were made by language models, and no person checked any of them.** The two samples stand for no wider population. We watched files, not agents: what a stale statement does to an agent's work was not measured here.
+**The labels were made by language models, and no person checked any of them.** The two samples stand for no wider population. We count only what a program can look up: a command is looked up, not run, and advice in prose that goes out of date is not measured. We watched files, not agents: what a stale statement does to an agent's work was not measured here.
 
 ## The plan came first
 
