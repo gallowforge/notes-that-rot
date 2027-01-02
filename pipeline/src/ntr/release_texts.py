@@ -68,7 +68,7 @@ python3 paper/test_paper.py
 - **One list of the first sample** (`full_cohort.jsonl`): it has fields from the package of Ghimire and Damian, which carries no licence. Its names are in `sample/full_cohort.txt`. For the same reason those fields are not in the records.
 - `HELD-BACK.sha256` has the hash of every file that is held back.
 
-**What you cannot do without them:** label the items again from this folder (each has its project, file and commit, so they can be read at GitHub as long as the project exists), run the second program (`pipeline/independent/`), or repeat the comparison with the true paths beside the broken ones (`ntr.placebo`), which needs the lines. The collection itself would find other data today, because projects change and vanish.
+**What you cannot do without them:** label the items again from this folder (each has its project, file and commit, so they can be read at GitHub as long as the project exists), run the second program (`pipeline/independent/`), or repeat the comparison with the true paths beside the broken ones (`ntr.placebo`), which needs the lines. The split by kind of commit cannot be computed again from the records either: it needs answers of GitHub about each commit, which are not in them. The collection itself would find other data today, because projects change and vanish.
 
 ## What is where
 
